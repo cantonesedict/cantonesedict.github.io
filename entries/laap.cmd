@@ -43,3 +43,31 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~226 #2: 臘(9)]]
+    ==
+    - To sacrifice after the winter solstice;
+    - to dry flesh;
+    - _l(a/)p(9) (u:)t(9)_
+        [[laap6 jyut6]]
+        the twelfth month;
+    - _l(a/)p(9) (a/)p(8)_
+        [[laap6 aap3]]
+        dried ducks;
+    - _l(a/)p(9) (1)kon_
+        [[laap6 gon1]],
+        to jerk meat;
+    - _l(a/)p(9) m(i/)(6)_
+        [[laap6 mei6-2]]
+        cured meats;
+    - _(1)Chan l(a/)p(9) kwok(8)_
+        [[zan1 laap6 gwok3]]
+        Cambodia.
+    ==
+  ====
+$$
+##>
