@@ -76,3 +76,59 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~225 before #6: 立(9)]]
+    --
+    (This is often pronounced _l(a/)p_ [[laap]].)
+    --
+  - [[Page~225 #6: 立(9)]]
+    ==
+    - To stand erect, to stand;
+    - established, erect, fixed, upright;
+    - to establish, to found, to set up, to institute, to perfect;
+    - to agree upon, to settle, to fix, to effect;
+    - to place in order, to arrange;
+    - the 117th~radical [[U+2F74 ⽴ "stand"]];
+    - soon, presently, the arrival of the time of;
+    - _(2)h(i/) lap(9)_
+        [[hei2 lap6]]
+        stand up;
+    - _lap(9) ~~h(a/)k(7)~~ ``hak(7)``_
+        [[lap6 hak1]]
+        instantly;
+    - _lap(9) (1)ch(')un_
+        [[lap6 ceon1]],
+        it is now spring---one of the 24~terms;
+    - _lap(9) (i/)(3)_ [[lap6 ji3]]
+        or
+      _lap(9) (1)sam_ [[lap6 sam1]],
+        to resolve on, determined;
+    - _lap(9) (1)kung_
+        [[lap6 gung1]],
+        to establish one's fame;
+    - _(5)n(i/) lap(9) k(e/)uk(8) m(i/)(6) (2)wan_
+        [[nei5 lap6 goek3 mei6 wan2]],
+        have you just entered upon these duties?
+    - _lap(9) l(u:)n(6)_
+        [[lap6 lyun6]]
+        in disorder, all in confusion;
+    - _lap(9) ts(')(i/)p(8)_
+        [[lap6 cip3]]
+        to take a concubine;
+    - _lap(9) (2)pan_
+        [[lap6 ban2]],
+        to reform, sown his wild oats;
+    - _lap(9) shat(7)_
+        [[lap6 sat1]]
+        to set up a house, to marry;
+    - _lap(9) ting(6) k(e/)uk(8)_
+        [[lap6 ding6 goek3]]
+        engaged to stay.
+    ==
+  ====
+$$
+##>
