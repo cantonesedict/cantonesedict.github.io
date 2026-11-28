@@ -21,3 +21,25 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~225 #7: 㧜(8); here normalised to 擸]]
+    --
+    A colloquial word;
+    --
+    ==
+    - to take up a number of things in the arms;
+    - to lump or take all together;
+    - _l(a/)p(8) (4)m(a/)i (1)chai ~~ko(3)~~ ``(2)ko`` ch(')(u:)(3)_
+        [[laap3 maai4 zai1 go2 cyu3]]
+        take and put them all there;
+    - _l(a/)p(8) (4)m(a/)i (5)yau (2)k(i/) (1)to_
+        [[laap3 maai4 jau5 gei2 do1]],
+        how many are there in all?
+    ==
+  ====
+$$
+##>
