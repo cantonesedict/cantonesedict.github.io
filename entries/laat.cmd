@@ -26,6 +26,36 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~226 #6: 剌(9)]]
+    ==
+    - Intractable, wicked;
+    - inhuman, harsh;
+    - to cut in twain, to mangle;
+    - a row of things with interstices between them;
+    - _(2)p(i/) (1)t(o\) l(a/)t(9) (1)hoi_
+        [[bei2 dou1 laat6 hoi1]],
+        cut it open;
+    - _chung(3) (1)hoi yat(7) l(a/)t(9) l(a/)t(9)_
+        [[zung3 hoi1 jat1 laat6 laat6]]
+        plant them in open rows;
+    - _(1)kw(a/)i l(a/)t(9)_
+        [[gwaai1 laat6]]
+        perverse, cross-grained;
+    - _(1)k(a/)u (2)ch(')(i/) l(a/)t(9)_
+        [[gaau1 ci2 laat6]]
+        a dovetail.
+    ==
+    --
+    Often confounded with 刺 _ts(')z'(3)_ [[ci3]].
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~226 #5: 辣(9)]]
     ==
     - Biting, piquant, hot, pungent, acrid, taste, like pepper;
