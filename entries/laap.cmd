@@ -48,6 +48,42 @@ $$
 $$
 W
   ====
+  - [[Page~226 #3: 蠟(9)]]
+    ==
+    - Wax, beeswax;
+    - waxy, waxed, glazed;
+    - _p(a/)k(9) l(a/)p(9)_
+        [[baak6 laap6]]
+        insect wax obtained from bugs
+        on the _l(a/)p(9) sh(u:)(6)_ [[laap6 syu6]]
+        or wax-tree;
+    - _(1)fung l(a/)p(9)_
+        [[fung1 laap6]]
+        beeswax;
+    - _l(a/)p(9) (4)(u:)n_
+        [[laap6 jyun4-2]],
+        waxen pills;
+    - _l(a/)p(9) shek(9)_
+        [[laap6 sek6]]
+        yellow or greasy quartz;
+    - _l(a/)p(9) (2)ch(i/)_
+        [[laap6 zi2]],
+        paper smoothed with a soaped stone;
+    - _l(a/)p(9) (2)peng_
+        [[laap6 beng2]],
+        wax tapers;
+    - _l(a/)p(9) (2)tsui_
+        [[laap6 zeoi2]],
+        a hawfinch (the _Coccothraustes melanura_.)
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~226 #2: 臘(9)]]
     ==
     - To sacrifice after the winter solstice;
