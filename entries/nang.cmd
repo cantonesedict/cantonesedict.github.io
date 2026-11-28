@@ -21,3 +21,17 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~225 #2: _Lang(3)_ (lang3); here assigned to 褦]]
+    ==
+    - A lot of things tied together is called
+        _kw(a/)ng(3) lang(3)_
+        [[gwaang3 lang3]].
+    ==
+  ====
+$$
+##>
