@@ -59,3 +59,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~225 #5: 苙(7)]]
+    ==
+    - Similar to the last [[笠]];
+    - a pen or inclosure;
+    - a basket for carrying game;
+    - _(1)ch(u:) lap(7)_
+        [[zyu1 lap1]]
+        a basket to carry pigs in.
+    ==
+  ====
+$$
+##>
