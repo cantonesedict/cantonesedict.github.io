@@ -81,6 +81,30 @@ $$
 $$
 W
   ====
+  - [[Page~721 #4: _Lap(9)_ (lap6).; here assigned to 㕸]]
+    --
+    A colloquial word.
+    --
+    ==
+    - To repeat, to reiterate;
+    - _lap(9) tap(7) (2)kong_
+        [[lap6 dap1 gong2]],
+        a needless repetition;
+    - _lap(9) lap(9) t(i/)(6)_
+        [[lap6 lap6 dei6-2]]
+        a little ailing;
+    - _lap(9) lap(9) tap(7) tap(7)_
+        [[lap6 lap6 dap1 dap1]]
+        dirty, sordid, begrimed.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~225 before #6: 立(9)]]
     --
     (This is often pronounced _l(a/)p_ [[laap]].)
