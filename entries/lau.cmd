@@ -834,6 +834,25 @@ $$
 $$
 W
   ====
+  - [[Page~721 #5: 瘺(6)瘻(6)]]
+    ==
+    - A scrofulous swelling on the neck;
+    - running ulcers of long standing;
+    - _(5)l(o\) (2)sh(u:) lau(6)_
+        [[lou5 syu2 lau6]]
+        gangrenous ulcers, thought to proceed from eating rats;
+    - _(1)k(o\)m (1)ting ch(i/)(6) lau(6)_
+        [[gam1 ding1 zi6 lau6]]
+        syphilis, buboes, piles``,`` and scrofula [are external ailments].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~229 #5: 陋(6)]]
     ==
     - A narrow, dirty residence, a vile place;
