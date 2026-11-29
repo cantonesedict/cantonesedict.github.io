@@ -172,6 +172,23 @@ $$
 $$
 W
   ====
+  - [[Page~228 #7: (4)旒]]
+    ==
+    - Pendents of a crown, hung before and behind;
+    - _(5)m(i/)n (4)lau_
+        [[min5 lau4]],
+        crown pendents;
+        the narrow pendents attached to a banner,
+        called _(4)k(')(i/) t(a/)i(3)_ [[kei4 daai3]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #12: (4)榴]]
     ==
     - The pomegranate tree;
