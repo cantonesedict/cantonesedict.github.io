@@ -702,3 +702,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~229 #2: (5)簍]]
+    ==
+    - A bamboo basket or hamper;
+    - _yat(7) (5)lau t(')(a/)n(3)_
+        [[jat1 lau5 taan3]]
+        a hamper of coals.
+    ==
+  ====
+$$
+##>
