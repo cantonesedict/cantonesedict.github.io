@@ -172,6 +172,27 @@ $$
 $$
 W
   ====
+  - [[Page~227 #12: (4)榴]]
+    ==
+    - The pomegranate tree;
+    - _shek(9) (4)lau_
+        [[sek6 lau4-2]],
+        the pomegranate;
+    - _(2)fo shek(9) (4)lau_
+        [[fo2 sek6 lau4-2]],
+        the flowering pomegranate;
+    - _(1)f(a/)n shek(9) (4)lau_
+        [[faan1 sek6 lau4-2]],
+        a guava.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #6: (4)樓]]
     ==
     - A loft, a staging or tower;
