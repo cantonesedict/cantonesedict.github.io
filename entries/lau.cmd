@@ -258,7 +258,7 @@ W
     - _(5)m(a/) (1)lau_
         [[maa5 lau4-1]]
         ~~_(|_or_^ (1)lau)_~~,
-        a monkey;
+        a monkey; <# TODO: normalise to $騮lau4 #>
     - _(5)m(a/) (4)lau (2)tsai_
         [[maa5 lau4-1 zai2]],
         a nickname for children.
@@ -409,6 +409,21 @@ W
     - _(4)lau (4)lau_
         [[lau4 lau4]],
         waving in the wind.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
+  - [[Page~228 #5: (4)騮]]
+    ==
+    - A chestnut or bay horse, with black mane and tail;
+    - _(2)tsz' (4)lau_
+        [[zi2 lau4]],
+        a sorrel horse with dark mane.
     ==
   ====
 $$
