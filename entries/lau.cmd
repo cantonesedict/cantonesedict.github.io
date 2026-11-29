@@ -750,6 +750,24 @@ $$
 $$
 W
   ====
+  - [[Page~229 #7: 溜(6)]]
+    ==
+    - A river in Kw(a/)ngs(i/) [[廣西]];
+    - to flow;
+    - to issue;
+    - a gutter under eaves;
+    - _~~w(a/)t(8)~~ ``w(a/)t(9)`` lau(6)_
+        [[waat6 lau6]]
+        glossy, smooth.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~229 #6: 漏(6)]]
     ==
     - To drip, to drop on;
