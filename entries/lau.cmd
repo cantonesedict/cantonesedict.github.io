@@ -401,6 +401,21 @@ $$
 
 <##
 $$
+W
+  ====
+  - [[Page~228 #3: (4)飀]]
+    ==
+    - The sighing or breathing of the wind;
+    - _(4)lau (4)lau_
+        [[lau4 lau4]],
+        waving in the wind.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 V
   ==
   - lou4 (common)
