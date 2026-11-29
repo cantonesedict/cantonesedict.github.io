@@ -226,3 +226,15 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #7: (4)艛]]
+    ==
+    - A kind of vessel, with high stern galleries or frames made in stories.
+    ==
+  ====
+$$
+##>
