@@ -358,6 +358,23 @@ $$
 $$
 W
   ====
+  - [[Page~228 #11: (4)瀏]]
+    ==
+    - Clear, limpid, deep water;
+    - _(4)Lau (4)y(e/)ung (1)kong_
+        [[lau4 joeng4 gong1]],
+        a river in H(u/)n(a/)n [[湖南]];
+    - a strong wind;
+    - rustling of trees.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~228 #1: (4){𤠑=⿰犭留}]]
     ==
     - A kind of bamboo rat;
