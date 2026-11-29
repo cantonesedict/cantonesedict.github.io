@@ -722,6 +722,22 @@ $$
 $$
 W
   ====
+  - [[Page~229 #4: (5)綹]]
+    ==
+    - A skein or knot of thread, of a hundred lengths;
+    - a fob or pocket;
+    - _(2)ts(i/)n (5)lau k(e/)(3)_
+        [[zin2 lau5 ge3]]
+        a cutpurse, a pickpocket.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~229 #3: (5)罶]]
     ==
     - A trap or net of bamboo for taking fish or crabs, made like a seine.
