@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Index of Cantonese terms by Jyutping
-* %date-modified --> 2026-11-26
+* %date-modified --> 2026-11-29
 * %copyright-prior-years --> 2023--
 * %meta-description --> searchable index of Cantonese terms by Jyutping
 
@@ -88,6 +88,9 @@ window.onload = applyFilter;
     , a4
     , [呀~(particle)](/entries/aa#cantonese-呀-particle)
   //
+    , a6 maa5
+    , [啊嘛](/entries/aa#cantonese-啊嘛)
+  //
     , aa1
     , [吖](/entries/aa#cantonese-吖)
   //
@@ -108,6 +111,9 @@ window.onload = applyFilter;
   //
     , aa6
     , [呀~(ten)](/entries/aa#cantonese-呀-ten)
+  //
+    , aa6 maa5
+    , [啊嘛](/entries/aa#cantonese-啊嘛)
   //
     , aai3
     , [嗌](/entries/aai#cantonese-嗌)

@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aa
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-11-29
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -262,6 +262,7 @@ P
 S
   ==
   - $啊aa3
+  - $啊aa6
   ==
 $$
 
@@ -629,6 +630,7 @@ E
 S
   ==
   - ($啊aa1)
+  - $啊aa6
   ==
 $$
 
@@ -782,6 +784,7 @@ $$
 <nav class="sideways characters">
 =={.modern}
 - $呀6
+- $啊6
 ==
 </nav>
 <## /tone-6-characters ##>
@@ -821,6 +824,9 @@ W
         [[sei3 aa6 cin4 四呀錢]],
         forty cash.
     ==
+    --
+    [[Otherwise, an alternative form of 啊 (Cantonese). **See $啊aa6 for the canonical entry.**]]
+    --
   ====
 E
   ====
@@ -846,5 +852,44 @@ S
   - ($呀aa3)
   - $呀aa4
   - $呀ngaa4
+  ==
+$$
+
+###+ 啊6 | _(A/)(6)_ [[aa6]]
+
+$$
+R
+  ⼝ + 8
+U
+  U+554A
+A
+  ==
+  - $呀6 (Cantonese)
+  ==
+V
+  ==
+  - a6 (shorter syllable)
+  ==
+F
+  [[Not present]]
+W
+  [[Not present]]
+E
+  ====
+  - 【啊嘛】 (a6 maa5, aa6 maa5)
+    ++
+    1. A final rhetorical particle of disbelief.
+       ==
+       - 唔係啊嘛 (m4 hai6 a6 maa5): "[That can] not be!" (i.e. how is that acceptable?).
+       ==
+    ++
+  ====
+  --
+  The spelling 啊嘛 is arbitrary.
+  --
+S
+  ==
+  - ($啊aa1)
+  - $啊aa3
   ==
 $$
