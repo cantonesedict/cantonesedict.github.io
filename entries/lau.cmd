@@ -130,3 +130,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #4: (4)慺]]
+    ==
+    - Diligent;
+    - contented, joyous, gay;
+    - to be pleased;
+    - _(4)lau (4)lau (1)ch(i/) (1)sam_
+        [[lau4 lau4 zi1 sam1]],
+        a sedulous disposition.
+    ==
+  ====
+$$
+##>
