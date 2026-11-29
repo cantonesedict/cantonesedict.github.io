@@ -117,6 +117,23 @@ $$
 $$
 W
   ====
+  - [[Page~228 #10: (4)劉]]
+    ==
+    - To kill, to slaughter;
+    - a kind of sword;
+    - to arrange, to set in order, to lay out;
+    - _(4)Lau P(i/)(6)_
+        [[lau4 bei6-2]]
+        a famous general of the Three States.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #2: (4)婁]]
     ==
     - The 16th~zodiacal constellation, it is in the head of Aries;
