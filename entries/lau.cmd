@@ -329,6 +329,33 @@ $$
 $$
 W
   ====
+  - [[Page~228 #2: (4)瘤]]
+    ==
+    - A tumor, excrescence, wen, or swelling of any kind;
+    - _yuk(9) (4)lau_
+        [[juk6 lau4-2]],
+        a tumor;
+    - _h(u:)t(8) (4)lau_
+        [[hyut3 lau4-2]],
+        bloody tumor;
+    - _(2)h(o\)m tak(7) ko(3) (4)lau_
+        [[ham2 dak1 go3 lau4-2]],
+        made the swelling by a knock;
+    - _h(i/)(3) (4)lau_
+        [[hei3 lau4-2]],
+        swellings in the neck from anger;
+    - _(2)fan (4)lau_
+        [[fan2 lau4-2]],
+        a sloughing tumor.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #7: (4)艛]]
     ==
     - A kind of vessel, with high stern galleries or frames made in stories.
