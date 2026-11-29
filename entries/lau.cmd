@@ -750,6 +750,53 @@ $$
 $$
 W
   ====
+  - [[Page~229 #6: 漏(6)]]
+    ==
+    - To drip, to drop on;
+    - a clepsydra;
+    - to leak, to ooze out;
+    - to lose;
+    - to disclose, to blab;
+    - to evade, to escape from;
+    - to forget, to lose sight of or let slip;
+    - to moisten;
+    - a crack, an aperture, a leak;
+    - _sham(3) lau(6)_
+        [[sam3 lau6]]
+        it leaks;
+    - _chap(7) lau(6)_
+        [[zap1 lau6]]
+        to mend a leak;
+    - _lau(6) l(a/)(3)_
+        [[lau6 laa3]]
+        an oversight, forgotten;
+    - _ts(i/)p(8) lau(6)_
+        [[zip3 lau6]]
+        catch the water;
+    - _lau(6) (2)k(a/)m (4)t(')i(u/) sh(o\)(3)_
+        [[lau6 gaam2 tiu4 sou3]]
+        forgot to enter in the account;
+    - _s(i/)t(8) lau(6)_
+        [[sit3 lau6]]
+        to let out a secret;
+    - _lau(6) h(i/)(3)_
+        [[lau6 hei3]]
+        waste of breath;
+    - _lau(6) (1)hi(u/)_
+        [[lau6 hiu1]],
+        leaky;
+    - _(4)m(o\) ko(3) tai(3) lau(6)_
+        [[mou4 go3 dai3 lau6]]
+        no such good news as that.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~229 #5: 陋(6)]]
     ==
     - A narrow, dirty residence, a vile place;
