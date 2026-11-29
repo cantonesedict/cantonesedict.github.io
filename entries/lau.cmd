@@ -271,6 +271,29 @@ $$
 $$
 W
   ====
+  - [[Page~228 #6: (4)琉]]
+    ==
+    - A pearl;
+    - a vitreous, glassy substance;
+    - _(4)lau (4)l(i/)_
+        [[lau4 lei4]],
+        glassy, shining, like a new mat or ice;
+        also cups for water lamps;
+    - _(4)lau (4)k(')au kwok(8)_
+        [[lau4 kau4 gwok3]]
+        the Lewchew~Is.;
+    - _(4)lau (4)l(i/) (5)ng(a/)_
+        [[lau4 lei4 ngaa5]],
+        glazed tiles, used on temples.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #11: (4)畱(4)留]]
     ==
     - To detain, to stop a guest;
