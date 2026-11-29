@@ -269,6 +269,78 @@ $$
 $$
 W
   ====
+  - [[Page~228 #8: (4)流]]
+    ==
+    - The flowing of water;
+    - to pass along, to go from one place to another;
+    - to circulate, as news;
+    - to spread, to diffuse itself;
+    - to descend in life, to cast off restraint;
+    - to get into``;``
+    - _(4)lau (5)ng(a/)n lui(6)_
+        [[lau4 ngaan5 leoi6]]
+        to shed tears;
+    - _(4)lau (4)man_
+        [[lau4 man4]],
+        travelers, people from another province;
+    - _mat(7) k(o\)m(3) (4)lau (4)k(')au_
+        [[mat1 gam3 lau4 kau4]],
+        why are you so rude and unmannerly;
+    - _(4)lau h(u:)t(8)_
+        [[lau4 hyut3]]
+        to bleed;
+    - _(4)lau (4)(i/)n_
+        [[lau4 jin4]],
+        rumor;
+    - _yat(7) (4)lau (4)m(o\) peng(6)_
+        [[jat1 lau4-2 mou4 beng6]]
+        I've never before been sick;
+    - _(4)ch(')(e/)ung (4)lau_
+        [[coeng4 lau4]],
+        continual, everflowing;
+    - _(u:)n(6) (4)lau (4)k(')(i/) h(u:)t(8)_
+        [[jyun6 lau4 kei4 hyut3]]
+        willingly shed his bad habits;
+    - to shed;
+    - flowing out;
+    - to seek, to select;
+    - to beg, to intreat;
+    - a class, a low set, the vicious, low-life people;
+    - roving, vagrant;
+    - shifting, floating;
+    - to be transported;
+    - _(4)lau (4)l(i/) shat(7) (2)sho_
+        [[lau4 lei4 sat1 so2]],
+        vagrant, without a home;
+    - _pat(7) (4)lau (1)t(o\) hai(6) (2)k(o\)m_
+        [[bat1 lau4-1 dou1 hai6 gam2]],
+        it is ever so, this is usually the way;
+    - _yat(7) (4)lau (4)yan_
+        [[jat1 lau4 jan4]],
+        a class of men;
+    - _(5)n(u:) (4)lau_
+        [[neoi5 lau4]],
+        females;
+    - blood;
+    - _(4)lau h(a/)(6)_ [[lau4 haa6]]
+        and
+      _(4)lau (5)sh(e/)ung_ [[lau4 soeng5]],
+        ebb and flood tide;
+    - _(2)kau (4)lau_
+        [[gau2 lau4]],
+        the nine professions;
+    - _(4)lau (4)man_
+        [[lau4 man4]],
+        vagrants, vagabonds.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~228 #1: (4){𤠑=⿰犭留}]]
     ==
     - A kind of bamboo rat;
