@@ -93,3 +93,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #2: (4)婁]]
+    ==
+    - The 16th~zodiacal constellation, it is in the head of Aries;
+    - a surname;
+    - an ox tied up;
+    - a troublesome number;
+    - frequent, many;
+    - a mound;
+    - simple, stupid.
+    ==
+  ====
+$$
+##>
