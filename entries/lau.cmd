@@ -433,3 +433,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~228 #4: (4)鶹]]
+    ==
+    - A kind of owl, called _(4)lau (4)l(i/)_ [[lau4 lei4]],
+      which eats birds and mice.
+    ==
+  ====
+$$
+##>
