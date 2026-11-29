@@ -717,3 +717,15 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~229 #3: (5)罶]]
+    ==
+    - A trap or net of bamboo for taking fish or crabs, made like a seine.
+    ==
+  ====
+$$
+##>
