@@ -98,6 +98,37 @@ $$
 $$
 W
   ====
+  - [[Page~229 #1: 㩅(3); here normalised to 㨨]]
+    ==
+    - To take up earth and daub it on, when building a wall;
+    - to level with the hand. <# TODO: $㨨lau6 #>
+    ==
+    --
+    A colloquial word;
+    --
+    ==
+    - to toss in the arms;
+    - to shake in the arms;
+    - to toy with;
+    - to fuss over;
+    - _lau(3) ~~h(a/)(6)~~ ``(5)h(a/)`` (5)k(')(u:)_
+        [[lau3 haa5 keoi5]],
+        dandle him, as a babe;
+    - _lau(3) (2)fo (4)l(o\)_
+        [[lau3 fo2 lou4]],
+        make a fire;
+    - _lau(3) (4)wan (5)k(')(u:)_
+        [[lau3 wan4 keoi5]],
+        shake them up thoroughly.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #3: (4)僂]]
     ==
     - Crooked, curved;
