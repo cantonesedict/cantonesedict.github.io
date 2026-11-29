@@ -21,3 +21,52 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+V
+W
+  ====
+  - [[Page~226 #7: ::(1)蔞~~(1)蒟~~::]]
+    ==
+    - The leaf of the betel-pepper _(Piper betle);_
+    - a plant used to catch fish;
+    - _(1)lau (i/)p(9)_
+        [[lau1 jip6]]
+        betel leaf;
+    - _(1)ts(')ing (1)lau_
+        [[cing1 lau1]],
+        fresh pepper leaves;
+    - _(2)Hoi (1)fung (1)lau_
+        [[hoi2 fung1 lau1]],
+        leaves from H(a/)ifung hien [[海豐縣]].
+    ==
+    --
+    A colloquial word;
+    --
+    ==
+    - to throw or wear over the shoulders; <# TODO: normalise to $摟lau1 #>
+    - a cloak; <# TODO: normalise to $褸lau1 #>
+    - to hang down, as a shawl does;
+    - _(1)lau (4)yam m(u/)i(6)_
+        [[lau1 jam4 mui6-1]]
+        a girl whose hair covers her forehead;
+    - _t(a/)i(6) (1)lau_
+        [[daai6 lau1]],
+        a cloak;
+    - _(1)lau pok(8) (1)kan_
+        [[lau1 bok3 gan1]],
+        to wear a shawl;
+    - _(1)lau ts(')o(3) (4)yan (4)p(')(i/)_
+        [[lau1 co3 jan4 pei4]],
+        false, only the skin of a man;
+    - _(1)lau (4)yan ch(')ut(7) (1)k(a/)i_
+        [[lau1 jan4 ceot1 gaai1]],
+        constantly asking him to go out;
+    - _(2)hau (2)shui (1)lau_
+        [[hau2 seoi2 lau1]],
+        a bib.
+    ==
+  ====
+$$
+##>
