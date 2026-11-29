@@ -273,3 +273,23 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+V
+  ==
+  - lou4 (common)
+  ==
+W
+  ====
+  - [[Page~227 #10: (4)髏]]
+    ==
+    - A skull without skin or flesh;
+    - _(1)f(u/) (4)lau_ [[fu1 lau4]]
+        or
+      _tuk(9) (4)lau_ [[duk6 lau4]],
+        a skull, the upper bones of the skull.
+    ==
+  ====
+$$
+##>
