@@ -257,3 +257,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #9: (4)䝏]]
+    ==
+    - A sow in heat;
+    - _(4)lau (1)ch(u:)_
+        [[lau4 zyu1]],
+        a sow;
+    - a certain wild beast.
+    ==
+  ====
+$$
+##>
