@@ -599,6 +599,25 @@ $$
 $$
 W
   ====
+  - [[Page~229 #8: 遛(6) _Lau(6)_ (lau6); here corrected to _(4)Lau_ (lau4)]]
+    ==
+    - Lingering, stopping on a journey;
+    - _tau(6) ~~lau(6)~~ ``(4)lau``_
+        [[dau6 lau4]]
+        loitering, lurking about.
+    ==
+  ====
+S
+  ==
+  - $遛lau6 (TODO)
+  ==
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~228 #3: (4)飀]]
     ==
     - The sighing or breathing of the wind;
