@@ -98,6 +98,25 @@ $$
 $$
 W
   ====
+  - [[Page~227 #3: (4)僂]]
+    ==
+    - Crooked, curved;
+    - hunchback, stooping;
+    - _(4)lau (1)chau (4)yan_
+        [[lau4 zau1 jan4]],
+        a beggarly fellow;
+    - _(4)lau (2)ch(i/)_
+        [[lau4 zi2]],
+        to bend the fingers.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #2: (4)婁]]
     ==
     - The 16th~zodiacal constellation, it is in the head of Aries;
