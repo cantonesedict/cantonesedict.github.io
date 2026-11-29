@@ -252,6 +252,25 @@ $$
 $$
 W
   ====
+  - [[Page~228 #1: (4){𤠑=⿰犭留}]]
+    ==
+    - A kind of bamboo rat;
+    - _(5)m(a/) (1)lau_
+        [[maa5 lau4-1]]
+        ~~_(|_or_^ (1)lau)_~~,
+        a monkey;
+    - _(5)m(a/) (4)lau (2)tsai_
+        [[maa5 lau4-1 zai2]],
+        a nickname for children.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #11: (4)畱(4)留]]
     ==
     - To detain, to stop a guest;
