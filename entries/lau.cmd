@@ -147,3 +147,23 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #5: (4)摟]]
+    ==
+    - To drag, to draw or pull;
+    - to carry off, to elope with;
+    - to embrace, to hug; <# TODO: $摟lau5 (?) #>
+    - _(4)lau (5)p(')(o\)_
+        [[lau4 pou5]],
+        to fall on the neck;
+    - _(4)lau ch(u:)(6)_
+        [[lau4 zyu6]]
+        to hold in one's embrace.
+    ==
+  ====
+$$
+##>
