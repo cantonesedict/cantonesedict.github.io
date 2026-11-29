@@ -745,3 +745,31 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~229 #5: 陋(6)]]
+    ==
+    - A narrow, dirty residence, a vile place;
+    - a strait;
+    - low, rude, rustic, vulgar;
+    - ugly, ill-favored;
+    - uninformed, unacquainted, obscure, ignorant of things;
+    - _(2)ch(')au lau(6)_
+        [[cau2 lau6]]
+        horrid-looking;
+    - _lau(6) (1)kw(')ai_
+        [[lau6 kwai1]],
+        hush-money;
+    - _lau(6) ~~l(u:)t(8)~~ ``l(u:)t(9)``_
+        [[lau6 lyut6]]
+        vile-looking, useless;
+    - _tsoi(6) lau(6) hong(6)_
+        [[zoi6 lau6 hong6]]
+        in my poor lane---affected talk.
+    ==
+  ====
+$$
+##>
