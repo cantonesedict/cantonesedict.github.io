@@ -24,6 +24,29 @@ OrdinaryDictionaryReplacement: #.properties-override
 
 <##
 $$
+W
+  ====
+  - [[Page~227 #1: (1)嘍]]
+    ==
+    - Loquacity;
+    - troublesome and talkative;
+    - _(1)lau (4)loi (1)lau h(u:)(3)_
+        [[lau1 loi4 lau1 heoi3]]
+        urging, to talk much to get an end;
+    - _(1)lau (4)yan (5)m(a/)i_
+        [[lau1 jan4 maai5]],
+        to urge one to buy.
+    ==
+  ====
+S
+  ==
+  - $嘍lau4 (TODO)
+  ==
+$$
+##>
+
+<##
+$$
 V
 W
   ====
