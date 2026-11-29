@@ -624,3 +624,48 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~228 #12: (5)柳]]
+    ==
+    - The willow;
+    - a groove;
+    - brindled, striped;
+    - _met._ pleasure, dissipation;
+    - slender, wasp-like;
+    - arched, crescents;
+    - _(4)shui (1)sz' (5)lau_
+        [[seoi4 si1 lau5]],
+        the tamarix;
+    - _(1)f(a/) (5)lau t``(i/)``(6) (1)fong_
+        [[faa1 lau5 dei6 fong1]],
+        places of dissipation;
+    - _(5)lau (4)t(')i(u/) (1)shan_
+        [[lau5 tiu4-2 san1]],
+        a slender person;
+    - _(5)lau (4)m(i/)_
+        [[lau5 mei4]],
+        arched eye-brows;
+    - the 24th~constellation, it is in Hydra;
+    - _i(u/)(3) yap(9) (5)lau_
+        [[jiu3 jap6 lau5]],
+        it must be grooved;
+    - _(5)lau (5)s(u:)_
+        [[lau5 seoi5]],
+        willow catkins;
+    - _~~ko(3)~~ ``(2)ko`` (5)lau (2)shau_
+        [[go2 lau5 sau2]],
+        that affair---a slang phrase;
+    - _(5)lau (4)t(')i(u/) p(o\)(3)_
+        [[lau5 tiu4-2 bou3]]
+        a kind of striped cloth;
+    - _(2)h(i/) (5)lau_
+        [[hei2 lau5]],
+        to make a groove.
+    ==
+  ====
+$$
+##>
