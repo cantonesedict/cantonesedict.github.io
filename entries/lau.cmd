@@ -468,6 +468,23 @@ $$
 $$
 W
   ====
+  - [[Page~228 #9: (4)硫]]
+    ==
+    - _(4)Lau (4)wong ~~m(u/)t(8)~~ ``m(u/)t(9)``_
+        [[lau4 wong4 mut6]]
+        sulphur, flowers of sulphur;
+    - _(4)lau (4)wong_
+        [[lau4 wong4]],
+        brimstone.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #7: (4)艛]]
     ==
     - A kind of vessel, with high stern galleries or frames made in stories.
