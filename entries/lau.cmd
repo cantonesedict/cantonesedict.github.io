@@ -231,6 +231,64 @@ $$
 $$
 W
   ====
+  - [[Page~227 #11: (4)畱(4)留]]
+    ==
+    - To detain, to stop a guest;
+    - to hold on to, or keep by one, to keep back;
+    - to delay, to procrastinate;
+    - remaining;
+    - dilatory, slow;
+    - a long time;
+    - _(4)lau p(i/)t(9)_
+        [[lau4 bit6]]
+        a keepsake, a parting gift;
+    - _(4)lau lok(9)_
+        [[lau4 lok6]]
+        detained in a place by poverty;
+        left by mistake;
+        handed down from ancestors;
+    - _(4)lau (5)k(')(u:) (4)'m ch(u:)(6)_
+        [[lau4 keoi5 m4 zyu6]]
+        could not keep him;
+    - _(4)lau (1)f(a/)n_
+        [[lau4 faan1]],
+        to keep for future use;
+    - _(4)'m (4)lau (1)sam_
+        [[m4 lau4 sam1]],
+        ~~giveing~~ ``giving`` no heed to, careless;
+    - _(4)lau yam(6)_
+        [[lau4 jam6]]
+        to keep in office or place longer;
+    - _(5)w(a/)n (4)lau_
+        [[waan5 lau4]],
+        to take by the arm to stop;
+    - _(2)ts(')ing (4)lau p(o\)(6)_
+        [[cing2 lau4 bou6]]
+        don't trouble yourself to come out---said by a visitor;
+    - _(4)lau h(a/)(6)_
+        [[lau4 haa6]]
+        to leave with one for a while, to relinquish;
+    - _(4)m(o\) (2)f(i/) (4)lau_
+        [[mou4 fei2 lau4]],
+        no murderers remain;
+    - _(4)lau t(a/)m(6) h(i/)(3)_
+        [[lau4 daam6 hei3]]
+        keep in your breath;
+    - _pat(7) ~~(1)t(')ing~~ ``(4)t(')ing`` (4)lau_
+        [[bat1 ting4 lau4]],
+        not to stop a single moment;
+    - _(4)lau (4)(u:) t(i/)(6)_
+        [[lau4 jyu4 dei6]],
+        leave a little space, don't be too hard.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #7: (4)艛]]
     ==
     - A kind of vessel, with high stern galleries or frames made in stories.
