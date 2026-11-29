@@ -167,3 +167,62 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~227 #6: (4)樓]]
+    ==
+    - A loft, a staging or tower;
+    - the upper floor or story of buildings;
+    - a peak;
+    - a layer;
+    - storied, in stories;
+    - to assemble;
+    - _(5)sh(e/)ung (1)k(o\) (4)lau_
+        [[soeng5 gou1 lau4]],
+        to go to an eating-room, to tiffin;
+    - _(4)lau sh(e/)ung(6) (4)lau_
+        [[lau4 soeng6 lau4]],
+        two-storied;
+    - _(2)h(o\) (2)ts(')oi, (4)lau sh(e/)ung(6) (4)lau_
+        [[hou2 coi2, lau4 soeng6 lau4]],
+        good, I'm in for luck!
+    - _(1)k(a/)ng (4)lau_
+        [[gaang1 lau4]],
+        a watchtower;
+    - _(5)'ng (4)ts(')ang (4)lau (1)ch(u:) yuk(9)_
+        [[ng5 cang4 lau4 zyu1 juk6]]
+        the loin of pork;
+    - _(4)lau chan(6)_
+        [[lau4 zan6]]
+        sleepers of a floor;
+    - _mong(6) (4)lau_
+        [[mong6 lau4]],
+        a lookout tower;
+    - _(4)lau sh(e/)ung(6)_
+        [[lau4 soeng6]]
+        up-stairs;
+    - _(4)w(a/)ng (4)lau_
+        [[waang4 lau4]],
+        green flower-boats;
+    - _(1)ts(')ing (4)lau_
+        [[cing1 lau4]],
+        brothels;
+    - _(2)h(i/) (4)lau k(o\)m(3) (2)h(i/)_
+        [[hei2 lau4-2 gam3 hei2]],
+        hard to do;
+    - _(4)sheng (4)lau_
+        [[seng4 lau4]],
+        gateway towers;
+    - _(1)chung (4)lau_
+        [[zung1 lau4]],
+        a belfry;
+    - _(5)'Ng (4)ts(')ang (4)Lau_
+        [[ng5 cang4 lau4]],
+        the Five-storied Pagoda in the city of Canton.
+    ==
+  ====
+$$
+##>
