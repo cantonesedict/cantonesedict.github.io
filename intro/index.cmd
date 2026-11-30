@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Introduction.
-* %date-modified --> 2026-09-13
+* %date-modified --> 2026-11-30
 * %copyright-prior-years --> 2023--
 * %meta-description --> Williams' introduction
 
@@ -1367,7 +1367,7 @@ see [vowel shift chart].)
 
 22.{#final-order-22}
   _Sui_,
-  a combination of _u_ in the preceding order with _i_; there is
+  a combination of _u_ in the [preceding order](#final-order-21) with _i_; there is
   no similar sound in English. Words under the [4th~final](#final-order-4)
   commencing with _s_, _l_ or _n_,
   easily run into this, and some of those placed here,
@@ -1471,7 +1471,7 @@ see [vowel shift chart].)
   _Ch(e/)_,
   like _may_, _lay_, _they_, _yea_;
   it has few aberrations,
-  and most of those are mispronunciations from the 3d~order,
+  and most of those are mispronunciations from the [3d~order](#final-order-3),
   under a few initials.
   _(Yay, ya, se-ay.)_
 
