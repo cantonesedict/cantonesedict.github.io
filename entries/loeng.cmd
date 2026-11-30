@@ -54,3 +54,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~230 #4: (4)樑]]
+    ==
+    - A mast of a boat;
+    - used for the preceding [[梁]];
+    - _(5)sh(e/)ung (4)l(e/)ung t(a/)i(6) kat(7)_
+        [[soeng5 loeng4 daai6 gat1]]
+        good luck to raising the ridge-pole---a sentence written on it.
+    ==
+  ====
+$$
+##>
