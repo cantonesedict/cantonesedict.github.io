@@ -135,6 +135,52 @@ $$
 $$
 W
   ====
+  - [[Page~230 #8: (4)良]]
+    ==
+    - Goodhearted, gentle, liberal, mild, benignant;
+    - excellent of its kind, valuable, perfect, superior;
+    - a term of praise;
+    - loyal, obedient;
+    - capable, skillful;
+    - a long time;
+    - past midnight;
+    - _(4)l(e/)ung (4)yan_
+        [[loeng4 jan4]],
+        my goodman;
+        my good wife;
+    - _(4)l(e/)ung sh(i/)n(6)_
+        [[loeng4 sin6]]
+        good;
+    - _(4)l(e/)ung (1)sam_
+        [[loeng4 sam1]],
+        devout, desirous of doing right;
+    - _(5)m(o\) (4)l(e/)ung (1)sam_
+        [[mou5 loeng4 sam1]],
+        oppressive, bad, hardhearted;
+    - _(4)l(e/)ung (2)kau_
+        [[loeng4 gau2]],
+        a long time;
+    - _(4)l(e/)ung (4)t(')(i/)n_
+        [[loeng4 tin4]],
+        a fertile field;
+    - _(4)l(e/)ung (4)man_
+        [[loeng4 man4]],
+        the loyal people;
+    - _(4)l(e/)ung (1)k(e/)ung_
+        [[loeng4 goeng1]],
+        galangal;
+    - _(4)l(e/)ung (4)shan_
+        [[loeng4 san4]],
+        a fortunate hour or day.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~230 #7: (4)踉]]
     ==
     - To jump;
