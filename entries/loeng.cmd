@@ -402,3 +402,55 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~231 #9: 量(6)]]
+    ==
+    - To measure, to judge, to estimate;
+    - to keep an account of;
+    - a measure, a capacity, a limit, a determinate point or quantity;
+    - ability to eat or drink, appetite;
+    - an enlarged, liberal mind, good feeling;
+    - opinion, views of the mind;
+    - _mat(7) k(o\)m(3) l(e/)ung(6) kwai(3)_
+        [[mat1 gam3 loeng6 gwai3]]
+        why do you drink so little?
+        can't you stand much wine?
+    - _(5)ngo l(e/)ung(6) ch(u:)t(8)_
+        [[ngo5 loeng6 zyut3]]
+        I don't drink much;
+    - _(2)k(u/) l(e/)ung(6)_
+        [[gu2 loeng6]]
+        to guess;
+    - _kuk(9) l(e/)ung(6) t(a/)i(6)_
+        [[guk6 loeng6 daai6]]
+        a shrewd observer of men, astute;
+    - _(5)m(o\) tik(7) l(e/)ung(6)_
+        [[mou5 dik1 loeng6]]
+        no capacity;
+    - _h(a/)n(6) l(e/)ung(6) (2)k(i/) (1)to_
+        [[haan6 loeng6 gei2 do1]],
+        what is the limited quantity?
+    - _pat(7) tsz'(6) l(e/)ung(6)_
+        [[bat1 zi6 loeng6]]
+        an over-estimate of one's self.
+    ==
+    --
+    Read _(4)l(e/)ung_ [[loeng4]]_;_
+    --
+    ==
+    - to measure;
+    - to deliberate upon;
+    - _(1)sh(e/)ung (4)l(e/)ung_
+        [[soeng1 loeng4]],
+        to consult upon;
+    - _(2)p(i/) (2)tau (4)l(e/)ung_
+        [[bei2 dau2 loeng4]],
+        measure it with a _(2)tau_ [[dau2]], or peck.
+    ==
+  ====
+$$
+##>
