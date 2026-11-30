@@ -233,3 +233,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~231 #2: (2)両 _(2)L(e/)ung_ (loeng2)]]
+    ==
+    - A common contraction for the next [[兩]],
+      when meaning a tael or Chinese ounce,
+      equal to 1⅓~_oz.~av._, or 579{84/100}~_grs.~tr.;_
+    - the highest Chinese nominal money, worth $1.38, or 6_s._~8_d._;
+    - _(4)ngan (2)l(e/)ung_
+        [[ngan4 loeng5-2]],
+        money, cash.
+    ==
+  ====
+$$
+##>
