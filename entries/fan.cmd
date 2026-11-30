@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fan
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-11-30
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -2789,6 +2789,10 @@ E
        ==
        - 兩份飲 (loeng5 fan6-2 jam2): "Drink [it] between [the] two [of us]."
        ==
+    ++
+  - 【孖份】 (maa1 fan6-2)
+    ++
+    1. In partnership.
     ++
   ====
 S

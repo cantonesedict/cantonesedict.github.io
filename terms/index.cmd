@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Index of Cantonese terms by Jyutping
-* %date-modified --> 2026-11-29
+* %date-modified --> 2026-11-30
 * %copyright-prior-years --> 2023--
 * %meta-description --> searchable index of Cantonese terms by Jyutping
 
@@ -972,6 +972,9 @@ window.onload = applyFilter;
   //
     , m4 seon3 ce4-2
     , [唔信邪](/entries/ce#cantonese-唔信邪)
+  //
+    , maa1 fan6-2
+    , [孖份](/entries/fan#cantonese-孖份)
   //
     , maa4 zoek3
     , [麻雀](/entries/zoek#cantonese-麻雀)
