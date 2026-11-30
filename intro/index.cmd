@@ -1348,8 +1348,8 @@ see [vowel shift chart].)
   _Tsun_, _tsut_,
   like the _u_ in _put_, _nuisance_, the sound lying
   between the vowel sounds in _fun_ and _fool_,
-  in the [8th](#final-order-8) and [27th orders](#final-order-27);
-  the [8th](#final-order-8), [21st](#final-order-21) and [27th finals](#final-order-27) _pan_, _tsun_, _k(u/)n_,
+  in the [8th](#final-order-8) and [27th](#final-order-27) orders;
+  the [8th](#final-order-8), [21st](#final-order-21) and [27th](#final-order-27) finals _pan_, _tsun_, _k(u/)n_,
   are kept very distinct by the Chinese, and must not be confounded. It is not
   easy to distinguish the _u_ in this order
   from the _u_ in _tung_, _tuk_, as
@@ -1388,7 +1388,7 @@ see [vowel shift chart].)
   like _law_, _saw_, _taw_,
   not _lo_, _no_, _two_;
   the _o_ as in _long_, _sawn_,
-  as in the [10th](#final-order-10) and [30th orders](#final-order-30).
+  as in the [10th](#final-order-10) and [30th](#final-order-30) orders.
   This final undergoes no changes, that are worth noticing.
   _(Waw, h(o/), l(a/)w, hō.)_
 
