@@ -256,6 +256,21 @@ $$
 $$
 W
   ====
+  - [[Page~231 #6: (5)倆]]
+    ==
+    - Clever at, skilled in;
+    - _(5)n(i/) mat(7) k(i/)(6) (5)l(e/)ung_
+        [[nei5 mat1 gei6 loeng5]],
+        what have you practiced, what can you do?
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~231 #3: (5)兩(5)两]]
     ==
     - Two, a couple, a pair;
