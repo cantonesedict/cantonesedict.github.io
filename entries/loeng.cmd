@@ -214,6 +214,36 @@ $$
 $$
 W
   ====
+  - [[Page~721 #6: (4)莨]]
+    --
+    A colloquial word.
+    --
+    ==
+    - A tuber used to dye dark red;
+    - _(4)sh(u:) (4)l(e/)ung_
+        [[syu4 loeng4]],
+        a brown dyestuff, used instead of gambier;
+    - _(4)sh(u:) (4)l(e/)ung ~~k(o\)m(3)~~ ``(2)k(o\)m`` (4)t(')au_
+        [[syu4 loeng4 gam2 tau4]],
+        ugly as a potato.
+    ==
+    --
+    Read _long(6)_ [[long6]]_;_
+    --
+    ==
+    - a kind of rush or sedgy grass;
+    - _long(6) tong(6)_
+        [[long6 dong6]]
+        scammony or cumfry, whose seeds are said to craze people.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~230 #7: (4)踉]]
     ==
     - To jump;
