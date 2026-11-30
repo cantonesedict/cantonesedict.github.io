@@ -292,6 +292,21 @@ $$
 
 <##
 $$
+W
+  ====
+  - [[Page~231 #5: (5)魎]]
+    ==
+    - An elf or gnome, like a small child;
+    - _(5)mong (5)l(e/)ung_
+        [[mong5 loeng5]],
+        a sprite.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 V
 W
   ====
