@@ -251,3 +251,41 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~231 #3: (5)兩(5)两]]
+    ==
+    - Two, a couple, a pair;
+    - both, doubled, twice, again;
+    - _(5)l(e/)ung (2)l(e/)ung ~~(5)^chung~~ ``(5)ch(')ung``_
+        [[loeng5 loeng5-2 cung5]]
+        two taels' weight;
+    - _(5)l(e/)ung (1)ch(i/) (4)wai_
+        [[loeng5 zi1 wai4]],
+        two masts;
+    - _(5)l(e/)ung (2)fan (1)fan_
+        [[loeng5 fan6-2 fan1]],
+        divide it equally;
+    - _(4)'m (1)s(a/)m (2)kau (5)l(e/)ung_
+        [[m4 saam1 gau2 loeng5]]
+        undignified, degrading;
+    - _(1)s(a/)m (1)s(a/)m (5)l(e/)ung (5)l(e/)ung_
+        [[saam1 saam1 loeng5 loeng5]],
+        in small groups.
+    ==
+    --
+    Read _l(e/)ung(6)_ [[loeng6]]
+    --
+    ==
+    - a classifier of chariots;
+    - a car, a chariot.
+    ==
+    --
+    The next [[輛]] is now used in this sense.
+    --
+  ====
+$$
+##>
