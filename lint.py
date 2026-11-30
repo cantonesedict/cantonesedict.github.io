@@ -1572,13 +1572,13 @@ INDEXING_PAGE_LINK_PATTERN = re.compile(
 INDEXING_PAGE_LINK_REPL = r'\g<jyutping>'
 
 INDEXING_ENTRY_LINK_PATTERN = re.compile(
-    pattern=r'[$] (?P<headword> \S ) (?P<jyutping> [a-z]+ ) (?P<tone_number> [1-6] )',
+    pattern=r'[$] (?P<headword> [^\s0-9] ) (?P<jyutping> [a-z]+ ) (?P<tone_number> [1-6] )',
     flags=re.VERBOSE,
 )
 INDEXING_ENTRY_LINK_REPL = r'\g<headword> \g<jyutping>\g<tone_number>'
 
 INDEXING_LOCAL_ENTRY_LINK_PATTERN = re.compile(
-    pattern=r'[$] (?P<headword> \S ) (?P<tone_number> [1-6] )',
+    pattern=r'[$] (?P<headword> [^\s0-9] ) (?P<tone_number> [1-6] )',
     flags=re.VERBOSE,
 )
 INDEXING_LOCAL_ENTRY_LINK_REPL = r'\g<headword>'
