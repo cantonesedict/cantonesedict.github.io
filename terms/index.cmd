@@ -700,6 +700,9 @@ window.onload = applyFilter;
     , gaan3 cek3-2
     , [間尺](/entries/cek#cantonese-間尺)
   //
+    , gaap3 fan6-2
+    , [夾份](/entries/fan#cantonese-夾份)
+  //
     , gaat6 zaat6
     , [曱甴](/entries/zaat#cantonese-曱甴)
   //

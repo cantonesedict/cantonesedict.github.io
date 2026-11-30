@@ -2783,6 +2783,13 @@ E
        - 冇佢份 (mou5 keoi5 fan6-2): "There's no part [for] him" (i.e. he is excluded).
        ==
     ++
+  - 【夾份】 (gaap3 fan6-2)
+    ++
+    1. Contributing jointly.
+       ==
+       - 夾份買 (gaap3 fan6-2 maai5): "Buying together."
+       ==
+    ++
   - 【兩份】 (loeng5 fan6-2)
     ++
     1. Shared between two.
