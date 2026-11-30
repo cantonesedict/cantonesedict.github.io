@@ -130,3 +130,27 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~230 #7: (4)踉]]
+    ==
+    - To jump;
+    - _t(')i(u/)(3) (4)l(e/)ung_
+        [[tiu3 loeng4]],
+        to dance and hop about.
+    ==
+    --
+    Also read _(4)long_ [[long4]],
+    --
+    ==
+    - to go;
+    - _(4)long (4)p(')ong_
+        [[long4 pong4]],
+        ready to go, starting.
+    ==
+  ====
+$$
+##>
