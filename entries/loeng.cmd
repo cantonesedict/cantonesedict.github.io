@@ -289,3 +289,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+V
+W
+  ====
+  - [[Page~231 #4: 輛(6)]]
+    ==
+    - A classifier of carriages;
+    - a car;
+    - a pair of wheels.
+    ==
+  ====
+$$
+##>
