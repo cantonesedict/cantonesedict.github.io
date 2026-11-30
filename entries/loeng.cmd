@@ -87,3 +87,46 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~230 #6: (4)糧(4)粮]]
+    ==
+    - Food, provision, victuals;
+    - rations or pay of soldiers;
+    - land taxes in kind;
+    - _(4)ts(')(i/)n (4)l(e/)ung_
+        [[cin4 loeng4]]
+        taxes or their commutation;
+        pay;
+    - _shik(9) (4)l(e/)ung_
+        [[sik6 loeng4]],
+        in government pay, a soldier;
+    - _(1)kon (4)l(e/)ung_
+        [[gon1 loeng4]]
+        provender for a journey;
+    - _(4)l(e/)ung t(o\)(6)_
+        [[loeng4 dou6]]
+        commissioner of the land-tax;
+    - _k(a/)k(8) (4)l(e/)ung_
+        [[gaak3 loeng4]],
+        to stop the rations;
+    - _n(a/)p(9) (4)l(e/)ung_
+        [[naap6 loeng4]],
+        to pay in taxes;
+    - _(1)kw(a/)n (4)l(e/)ung_
+        [[gwaan1 loeng4]],
+        to receive rations;
+    - _(4)l(e/)ung (2)ts(')(o\)_
+        [[loeng4 cou2]],
+        rations and provender;
+        food, eatables;
+    - _k(i/)p(8) (4)l(e/)ung_
+        [[gip3 loeng4]],
+        to forage.
+    ==
+  ====
+$$
+##>
