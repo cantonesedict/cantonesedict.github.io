@@ -75,6 +75,39 @@ $$
 $$
 W
   ====
+  - [[Page~231 #1: (4)凉(4)涼]]
+    ==
+    - Cool, fresh;
+    - pleasant;
+    - refreshing;
+    - cool, distant, as manners;
+    - little of, sparing;
+    - in need of, straitened;
+    - a prefecture in K(a/)nsuh [[甘肅]];
+    - _(4)l(e/)ung (1)fung_
+        [[loeng4 fung1]],
+        a fresh breeze;
+    - _(4)shing (4)l(e/)ung_
+        [[sing4 loeng4]],
+        to take the air;
+    - _(4)l(e/)ung (2)shong_
+        [[loeng4 song2]],
+        cool and pleasant;
+    - _(4)l(e/)ung (4)p(')(a/)ng_
+        [[loeng4 paang4]],
+        an awning of mats;
+    - _(4)l(e/)ung kwo(3) (5)h(a/) ch(a/)(3)_
+        [[loeng4 gwo3 haa5 zaa3]]
+        cooling off a little.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~230 #5: (4)粱]]
     ==
     - Large grained millet, a species of Holcus,
