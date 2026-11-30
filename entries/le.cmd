@@ -52,3 +52,25 @@ $$
 ##>
 
 <## TODO: 哩{𠺪=⿰口氣} le2 he3 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~229 #11: 唎(3)]]
+    ==
+    - A final and colloquial particle, implying an order;
+    - a mere final sound;
+    - _h(u:)(3) l(e/)(3)_
+        [[heoi3 le3]]
+        gone;
+    - _mat(7) (5)y(e/) l(e/)(3)_
+        [[mat1 je5 le3]]
+        what is it?
+    - _hai(6) (2)k(o\)m l(e/)(3) ~~p(e/)(3)~~ ``p(e/)(6)``_
+        [[hai6 gam2 le3 be6]]
+        let it be so.
+    ==
+  ====
+$$
+##>
