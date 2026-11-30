@@ -1484,7 +1484,7 @@ see [vowel shift chart].)
 30.{#final-order-30}
   _Kon_, _kot_,
   like _lawn_, _brawn_, _fought_, _sought_;
-  there are very few characters under final, and in the mouths of many persons
+  there are very few characters under this final, and in the mouths of many persons
   some of them, as _on_ and _ngon_
   are heard like _ong_ and _ngong_.
   _(Hoan, kon, (o/)n, kōt.)_
