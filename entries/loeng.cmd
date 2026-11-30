@@ -322,6 +322,43 @@ $$
 
 <##
 $$
+W
+  ====
+  - [[Page~231 #7: 亮(6)]]
+    ==
+    - Clear, bright, like the sun or moon;
+    - lustrous;
+    - transparent;
+    - lighted, illumined;
+    - trusting in, believing---in which senses it is used with the next [[諒]];
+    - _l(e/)ung(6) (1)sh(a/)_
+        [[loeng6 saa1]],
+        transparent gauze;
+    - _(1)kwong l(e/)ung(6)_
+        [[gwong1 loeng6]]
+        lighted up, not obscure, as a room;
+    - _(1)t(')(i/)n l(e/)ung(6)_
+        [[tin1 loeng6]]
+        daylight.
+    ==
+    --
+    A colloquial word;
+    --
+    ==
+    - loud noise, distant sounds;
+    - _(1)shing (1)yam (4)li(u/) l(e/)ung(6)_
+        [[sing1 jam1 liu4 loeng6]]
+        the music is sweet;
+    - _k(o\)m(3) (2)h(e/)ung l(e/)ung(6)_
+        [[gam3 hoeng2 loeng6]]
+        such a loud noise.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 V
 W
   ====
