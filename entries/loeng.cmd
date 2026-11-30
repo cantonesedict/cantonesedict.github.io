@@ -70,3 +70,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~230 #5: (4)粱]]
+    ==
+    - Large grained millet, a species of Holcus,
+      of which there are yellow, green``,`` and white varieties;
+    - spirits are distilled from it;
+    - _(1)k(o\) (4)l(e/)ung_
+        [[gou1 loeng4]],
+        the Barbadoes or tall millet.
+    ==
+  ====
+$$
+##>
