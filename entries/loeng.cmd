@@ -359,6 +359,37 @@ $$
 
 <##
 $$
+W
+  ====
+  - [[Page~231 #8: 諒(6)]]
+    ==
+    - Sincere words, faithful, veracious;
+    - to believe in, to accredit, trusting to;
+    - to know certainly;
+    - to suppose, to guess, to conjecture;
+    - to aid, to assist;
+    - _k(i/)n(3) l(e/)ung(6)_
+        [[gin3 loeng6]]
+        to excuse, to make allowances for;
+    - _pat(7) (4)nang k(i/)n(3) l(e/)ung(6)_
+        [[bat1 nang4 gin3 loeng6]]
+        inexcusable;
+    - _l(e/)ung(6) p(i/)t(7) hai(6) (2)k(o\)m_
+        [[loeng6 bit1 hai6 gam2]],
+        I am pretty certain of it;
+    - _l(e/)ung(6) pat(7) (5)ngo kw(a/)i(3)_
+        [[loeng6 bat1 ngo5 gwaai3]]
+        I think he will not blame me;
+    - _(4)'m (2)p(i/) (5)k(')(u:) l(e/)ung(6) (2)t(o\)_
+        [[m4 bei2 keoi5 loeng6 dou2]],
+        I shall not do as he supposes.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 V
 W
   ====
