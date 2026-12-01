@@ -53,6 +53,7 @@ $$
 - $媸1
 - $差1
 - $摛1
+- ($攡1)
 - $疵1
 - ($痴1)
 - $癡1
@@ -236,7 +237,7 @@ H
   depending on the font.
 A
   ==
-  - 攡
+  - $攡1
   ==
 V
   ==
@@ -264,6 +265,31 @@ C
 S
   ==
   - ($摛lei4) (TODO)
+  ==
+$$
+
+###+ 攡1 | _(1)Ch(')(i/)_ [[ci1]]
+
+$$.
+  <# vigilance: [禸] #>
+R
+  ⼿ + 19
+U
+  U+6521
+H
+  May appear with 禸 having 4~strokes (+18) or 5~strokes (+19 assumed here),
+  depending on the font.
+F
+  [[Not present]]
+W
+  [[Not present]]
+P
+  ++
+  1. Alternative form of 摛. **See $摛ci1 for the canonical entry.**
+  ++
+S
+  ==
+  - ($攡lei4) (TODO)
   ==
 $$
 
