@@ -41,6 +41,35 @@ $$
 $$
 W
   ====
+  - [[Page~232 #4: (4)籬]]
+    ==
+    - A fence or wattle of bamboo;
+    - to fence, to inclose;
+    - a small basket tray;
+    - _(4)f(a/)n (4)l(i/)_
+        [[faan4 lei4]],
+        a bamboo hedge;
+    - _chuk(7) (4)l(i/)_
+        [[zuk1 lei4-1]],
+        a bamboo tray;
+    - _ch(a/)u(3) (4)l(i/)_
+        [[zaau3 lei4-1]],
+        a strainer, an open ladle for taking out cakes;
+    - _tau(6) (4)l(i/)_
+        [[dau6-2 lei4-1]],
+        a trellice for beans to run on;
+    - _(4)l(i/) (1)p(a/)_
+        [[lei4 baa1]],
+        a hedge.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~219 #3: 酈(6) _Lai(6)_ (lai6); here normalised to _(4)L(i/)_ (lei4)]]
     ==
     - Name of a place in the state L(u/) [[魯]],
