@@ -50,3 +50,62 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~232 #3: (4)離]]
+    ==
+    - A yellow bird of a beautiful plumage;
+    - to retire, to disperse, to scatter, to dismiss, to separate or go from;
+    - to leave, to part from;
+    - distant, absent, parted;
+    - dispersed, scattered;
+    - to divide, to cut in two;
+    - to arrange or divide off;
+    - in pairs;
+    - the 5th~diagram;
+    - _pat(7) (4)l(i/)_
+        [[bat1 lei4]],
+        engaged in, attached to, employed upon;
+    - _(4)l(i/) (4)ming_
+        [[lei4 ming4]],
+        the morning;
+    - _(4)l(i/) (1)hoi_
+        [[lei4 hoi1]],
+        parted;
+    - _(4)l(i/) (1)s(u:)n_
+        [[lei4 syun1]],
+        a sister's grandchild;
+    - _(4)l(i/) (4)t(')oi_
+        [[lei4 toi4]],
+        to get up from table;
+    - _lat(7) lat(7) (4)l(i/) (4)l(i/)_
+        [[lat1 lat1 lei4 lei4]],
+        coming off, very loose;
+    - _(4)l(i/) (2)h(o\) ~~(2)(u:)n~~ ``(5)(u:)n``_
+        [[lei4 hou2 jyun5]],
+        very far off;
+    - _(4)l(i/) (4)kw(')an_
+        [[lei4 kwan4]],
+        to leave the company or group;
+    - _(4)l(i/) s(a/)n(3)_
+        [[lei4 saan3]]
+        to scatter, to disperse;
+    - _(4)l(i/) han(6)_
+        [[lei4 han6]]
+        sad from one's absence;
+    - _(4)l(i/) p(i/)t(9)_
+        [[lei4 bit6]]
+        to part from one;
+    - _(4)l(i/) (1)k(a/)_
+        [[lei4 gaa1]],
+        to go abroad;
+    - _pat(7) (4)l(i/) (1)f(i/) (5)ni(u/)_
+        [[bat1 lei4 fei1 niu5]],
+        [is still] nothing but a bird.
+    ==
+  ====
+$$
+##>
