@@ -226,10 +226,14 @@ $$
 ###+ 摛1 | _(1)Ch(')(i/)_ [[ci1]]
 
 $$
+  <# vigilance: [禸] #>
 R
   ⼿ + 11
 U
   U+645B
+H
+  May appear with 禸 having 4~strokes (+10) or 5~strokes (+11 assumed here),
+  depending on the font.
 A
   ==
   - 攡
@@ -712,10 +716,14 @@ $$
 ### 黐1 | _(1)Ch(')(i/)_ [[ci1]]
 
 $$
+  <# vigilance: [禸] #>
 R
   ⿉ + 11
 U
   U+9ED0
+H
+  May appear with 禸 having 4~strokes (+10) or 5~strokes (+11 assumed here),
+  depending on the font.
 A
   ==
   - ${𥼝=⿰米禽}1
