@@ -487,7 +487,7 @@ OrdinaryDictionaryReplacement: #.no-black-serif-note
 - $leoi (work in progress)
 - $leon (work in progress)
 - $leot (work in progress)
-- $li (work in progress)
+- $li
 - $lik (work in progress)
 - $lim (work in progress)
 - $lin (work in progress)
