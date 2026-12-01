@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Index of characters with 4-stroke radicals
-* %date-modified --> 2026-11-15
+* %date-modified --> 2026-12-01
 * %copyright-prior-years --> 2024--
 * %meta-description --> index of characters with 4-stroke radicals
 
@@ -528,6 +528,7 @@ For all radicals, see [Index of characters by radical](./).
       - $摷caau3
       - ($撦ce2)
       - $摧ceoi1, ($摧ceoi4)
+      - $摛ci1
       - $摵cik1
       - ${𢳉=⿱絇手}koe1
       - $摘zaak6

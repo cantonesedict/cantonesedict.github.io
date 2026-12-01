@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ci
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -52,6 +52,7 @@ $$
 - $嗤1
 - $媸1
 - $差1
+- $摛1
 - $疵1
 - ($痴1)
 - $癡1
@@ -219,6 +220,46 @@ S
   ==
   - $差caa1
   - $差caai1
+  ==
+$$
+
+###+ 摛1 | _(1)Ch(')(i/)_ [[ci1]]
+
+$$
+R
+  ⼿ + 11
+U
+  U+645B
+A
+  ==
+  - 攡
+  ==
+V
+  ==
+  - lei4 (per 《廣韻》吕支切 for 摛)
+  ==
+F
+  ==
+  - (F1.37 摛 _(4)L(i/)_ (lei4)) 舒布也
+  ==
+W
+  ====
+  - [[Page~232 #5: (4)攡 _(4)L(i/)_ (lei4); here normalised to 摛]]
+    ==
+    - To stretch or open out, to spread out [[Kangxi 摛: 舒也 etc.]], as wings;
+    - to place in order, for a display.
+    ==
+    --
+    Also read _~~(4)ch(')(i/)~~ ``(1)ch(')(i/)``_ [[ci1]].
+    --
+  ====
+C
+  ==
+  - Williams' "Also read [...]": Corrected _(4)ch(')(i/)_ (ci4) to _(1)ch(')(i/)_ (ci1).
+  ==
+S
+  ==
+  - ($摛lei4) (TODO)
   ==
 $$
 

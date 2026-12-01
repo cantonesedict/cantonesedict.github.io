@@ -11139,13 +11139,22 @@ OrdinaryDictionaryReplacement: #.properties-override
       ==
       </nav>
   //
-    ,{r=1} Page~232
+    ,{r=2} Page~232
     ,{#page-232-entry-1} #1
     ,{.williams} (1)唎
     ,
       <nav class="sideways">
       ==
       - $唎li1
+      ==
+      </nav>
+  //
+    ,{#page-232-entry-5} #5
+    ,{.williams} (4)攡
+    ,
+      <nav class="sideways">
+      ==
+      - $摛ci1
       ==
       </nav>
   //
