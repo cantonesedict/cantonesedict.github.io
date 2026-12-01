@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Entry pages by Jyutping
-* %date-modified --> 2026-11-22
+* %date-modified --> 2026-12-01
 * %copyright-prior-years --> 2023--
 * %meta-description --> index of entry pages by Jyutping
 
@@ -487,6 +487,7 @@ OrdinaryDictionaryReplacement: #.no-black-serif-note
 - $leoi (work in progress)
 - $leon (work in progress)
 - $leot (work in progress)
+- $li (work in progress)
 - $lik (work in progress)
 - $lim (work in progress)
 - $lin (work in progress)
