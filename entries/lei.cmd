@@ -840,6 +840,41 @@ $$
 $$
 W
   ====
+  - [[Page~235 #9: ::~~史~~``吏``(6)::]]
+    ==
+    - Officers, magistrates, rulers;
+    - deputies or secretaries in offices, any subordinate executive;
+    - to rule;
+    - _L(i/)(6) P(o\)(6)_
+        [[lei6 bou6]]
+        the Board of Civil Office;
+    - _l(i/)(6) (4)fong_
+        [[lei6 fong4]],
+        the department of a magistracy which receives officers;
+    - _(1)sh(u:) l(i/)(6)_
+        [[syu1 lei6]]
+        government writers;
+    - _(2)t(i/)n l(i/)(6)_
+        [[din2 lei6]]
+        head writers;
+    - _l(i/)(6) muk(9)_
+        [[lei6 muk6]]
+        the deputy in an inferior prefecture;
+    - _l(i/)(6) (4)(u:)n_
+        [[lei6 jyun4]],
+        official attendants;
+    - _(1)ti(u/) l(i/)(6)_
+        [[diu1 lei6]]
+        an oppressive officer.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~235 #4: 痢(6)]]
     ==
     - A dysentery or flux;
