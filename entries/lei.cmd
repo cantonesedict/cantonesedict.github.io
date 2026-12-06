@@ -955,3 +955,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~235 #8: 詈(6)]]
+    ==
+    - To scold about, to blame or be angry with;
+    - _l(i/)(6) m(a/)(6)_
+        [[lei6 maa6]]
+        to rail at, to abuse;
+    - _l(i/)(6) yuk(9)_
+        [[lei6 juk6]]
+        to disgrace by much obloquy.
+    ==
+  ====
+$$
+##>
