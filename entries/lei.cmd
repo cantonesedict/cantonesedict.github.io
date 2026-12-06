@@ -620,6 +620,33 @@ $$
 $$
 W
   ====
+  - [[Page~234 #5: (5)裡(5)裏]]
+    ==
+    - A lining, the inside of garments;
+    - inside, within, inner;
+    - home; <# TODO: normalise to $裏leoi5 #>
+    - _(2)pi(u/) (5)l(i/)_
+        [[biu2 lei5]],
+        false silk, burned in ancestral worship;
+    - _~~(5)l(i/)~~ ``(5)l(u:)`` m(i/)n(6)_ [[leoi5 min6]]
+        or
+      _~~(5)l(i/)~~ ``(5)l(u:)`` (2)tai_ [[leoi5 dai2]],
+        within, in;
+    - _(5)l(i/) p(o\)(3)_
+        [[lei5 bou3]]
+        coarse cotton lining;
+    - _tsoi(6) (1)k(a/) ~~(5)l(i/)~~ ``(5)l(u:)``_
+        [[zoi6 gaa1 leoi5]],
+        at home.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~233 #10: (5)里]]
     ==
     - A place of residence;
