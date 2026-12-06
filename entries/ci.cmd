@@ -61,6 +61,7 @@ $$
 - (${𥼝=⿰米禽}1)
 - ($胝1)
 - $蚩1
+- $螭1
 - ($褫1)
 - ($訾1)
 - $雌1
@@ -568,6 +569,39 @@ C
   ==
 $$
 
+###+ 螭1 | _(1)Ch(')(i/)_ [[ci1]]
+
+$$
+  <# vigilance: [禸] #>
+R
+  ⾍ + 11
+U
+  U+87AD
+H
+  May appear with 禸 having 4~strokes (+10) or 5~strokes (+11 assumed here),
+  depending on the font.
+V
+  ==
+  - lei4 (per Williams)
+  ==
+F
+  [[Not present]]
+W
+  ====
+  - [[Page~233 #1: (4)螭 _(4)L(i/)_ (lei4); here normalised to _(1)Ch(')(i/)_ (ci1)]]
+    ==
+    - A dragon without horns, just molted [[Kangxi: 若龍而黃北方謂之地螻或曰無角曰螭, 螭爲龍子]];
+    - a term applied to cruel men;
+    - _tsun(3) ~~(4)l(i/)~~ ``(1)ch(')(i/)``_
+        [[zeon3 ci1 駿螭]],
+        a spirited horse.
+    ==
+    --
+    [[Otherwise, an alternative form of 魑. **See $魑ci1 for the canonical entry.**]]
+    --
+  ====
+$$
+
 ### 褫1 | _(1)Ch(')(i/)_ [[ci1]]
 
 $$.
@@ -702,7 +736,7 @@ H
 A
   ==
   - 䄜
-  - 螭
+  - $螭1
   - 䬜
   ==
 V

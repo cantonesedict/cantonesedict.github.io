@@ -11167,6 +11167,16 @@ OrdinaryDictionaryReplacement: #.properties-override
       ==
       </nav>
   //
+    ,{r=1} Page~233
+    ,{#page-233-entry-1} #1
+    ,{.williams} (4)螭
+    ,
+      <nav class="sideways">
+      ==
+      - $螭ci1
+      ==
+      </nav>
+  //
     ,{r=3} Page~341
     ,{#page-341-entry-3} #3
     ,{.williams} (1)庵(1)菴
