@@ -387,6 +387,23 @@ $$
 $$
 W
   ====
+  - [[Page~233 #8: (4)驪]]
+    ==
+    - A fleet horse, a charger;
+    - a black horse;
+    - to drive a span of horses;
+    - _(4)l(i/) k(a/)(3)_
+        [[lei4 gaa3]]
+        a carriage and span.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~233 #7: (4)鸝]]
     ==
     - A yellow bird, the _(4)wong (4)l(i/)_ [[wong4 lei4]], or mango bird.
