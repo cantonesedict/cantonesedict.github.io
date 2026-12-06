@@ -745,6 +745,21 @@ $$
 $$
 W
   ====
+  - [[Page~235 #2: 俐(6)]]
+    ==
+    - Clever;
+    - _(4)m(a/) l(i/)(6)_
+        [[maa4 lei6]]
+        active, expert.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~235 #1: 利(6)]]
     ==
     - Sharp edge or point;
