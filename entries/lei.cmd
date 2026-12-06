@@ -41,6 +41,36 @@ $$
 $$
 W
   ====
+  - [[Page~233 #6: (4)梨]]
+    ==
+    - A pear;
+    - _tung(3) (4)l(i/)_
+        [[dung3 lei4-2]],
+        a face grimed with age;
+    - _s(u:)t(8) (4)l(i/)_
+        [[syut3 lei4]],
+        a russet pear from T(')ientsin [[天津]];
+    - _(1)sh(a/) (4)l(i/)_
+        [[saa1 lei4]],
+        native pear;
+    - _(4)l(i/) (4)(u:)n (2)tsz' tai(6)_
+        [[lei4 jyun4 zi2 dai6]]
+        play-actors;
+    - _s(u:)t(8) (4)l(i/) (1)k(o\)_
+        [[syut3 lei4 gou1]],
+        pear jam;
+    - _(1)f(a/) (4)l(i/) muk(9)_
+        [[faa1 lei4-2 muk6]]
+        rosewood.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #6: (4)漓; here normalised to 灕]]
     ==
     - Water dropping and soaking into the ground;
