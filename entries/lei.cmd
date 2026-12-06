@@ -382,3 +382,15 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~233 #7: (4)鸝]]
+    ==
+    - A yellow bird, the _(4)wong (4)l(i/)_ [[wong4 lei4]], or mango bird.
+    ==
+  ====
+$$
+##>
