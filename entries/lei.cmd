@@ -895,3 +895,19 @@ C
   ==
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~235 #5: 莉(6)]]
+    ==
+    - A flower, highly prized by the Chinese;
+    - _m(u/)t(9) l(i/)(6) (1)f(a/)_
+        [[mut6 lei6-2 faa1]],
+        the white jasmine;
+        also the name of a common song.
+    ==
+  ====
+$$
+##>
