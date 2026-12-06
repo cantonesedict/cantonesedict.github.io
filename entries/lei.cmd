@@ -411,3 +411,28 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~233 #9: (5)李]]
+    ==
+    - A prune or apricot;
+    - to get ready for a journey~~:~~``;``
+    - _(4)hang (5)l(i/)_
+        [[hang4 lei5]],
+        luggage;
+    - _(4)n(a/)m (4)w(a/) (5)l(i/)_
+        [[naam4 waa4 lei5]],
+        a yellow plum;
+    - _(4)t(')(o\) (5)l(i/) (1)chang (1)ch(')un_
+        [[tou4 lei5 zang1 ceon1]],
+        the peach and plum emulate each other at spring;
+    - _ts(i/)n(3) sz'(6) (4)(u:) (4)t(')(o\) (5)l(i/)_
+        [[zin3 si6 jyu4 tou4 lei5]],
+        to recommend a pupil as a plum or pear.
+    ==
+  ====
+$$
+##>
