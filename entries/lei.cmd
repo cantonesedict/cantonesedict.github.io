@@ -911,3 +911,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+V
+W
+  ====
+  - [[Page~235 #6: 蜊(6)]]
+    ==
+    - A sort of clam, called _k(o\)p(8) l(i/)(6)_ [[gap3 lei6]]
+      found on the coast of Fuhkien [[福建]],
+      and pickled by the people.
+    ==
+  ====
+$$
+##>
