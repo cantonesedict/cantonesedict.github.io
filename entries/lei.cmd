@@ -740,3 +740,83 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~235 #1: 利(6)]]
+    ==
+    - Sharp edge or point;
+    - acute, keen edged;
+    - advantageous, profitable, useful;
+    - smooth, fortunate, happy, beneficial;
+    - gain, profit;
+    - address, cleverness;
+    - smart, greedy for gain, covetous;
+    - trade;
+    - interest on money;
+    - to benefit others or one's self, to oblige;
+    - to nourish;
+    - _(4)mo l(i/)(6)_
+        [[mo4 lei6]]
+        to sharpen;
+    - _l(i/)(6) (5)sh(i/)_
+        [[lei6 si5]],
+        an advantageous market, prosperous;
+    - _l(i/)(6) h(i/)(3)_
+        [[lei6 hei3]]
+        cutlery, edged tools;
+    - _(1)fung l(i/)(6) (5)sh(i/)_
+        [[fung1 lei6 si5]],
+        (often pron. _lai(6) (5)sh(i/)_ [[lai6 si5]])
+        to give cash at newyear to children,
+        or a retaining fee to a physician,
+        or to funeral attendants;
+    - _l(i/)(6) sik(7)_ [[lei6 sik1]]
+        or
+      _l(i/)(6) (4)ts(')(i/)n_ [[lei6 cin4]],
+        interest;
+    - _n(a/)p(9) l(i/)(6)_
+        [[naap6 lei6]]
+        to pay interest;
+    - _pat(7) l(i/)(6)_
+        [[bat1 lei6]]
+        unlucky, disadvantageous, unsuccessful;
+    - _l(i/)(6) (2)hau_
+        [[lei6 hau2]],
+        fluent speech, pleasant tasted;
+    - _l(i/)(6) tuk(9)_
+        [[lei6 duk6]]
+        gluttonous, mean;
+    - _l(i/)(6) p(i/)n(6)_
+        [[lei6 bin6]]
+        convenient, at hand;
+    - _(1)k(a/) yat(7) l(i/)(6)_
+        [[gaa1 jat1 lei6]]
+        to get 10~per cent. per month;
+    - _(1)chan (1)chan l(i/)(6) hoi(6)_
+        [[zan1 zan1 lei6 hoi6]]
+        truly awful or formidable, stingy;
+    - _f(a/)i(3) l(i/)(6)_
+        [[faai3 lei6]]
+        keen edged;
+    - _l(i/)(6) k(i/)n(3) t(a/)i(6) (4)yan_
+        [[lei6 gin3 daai6 jan4]],
+        happy if Your Honor notices me;
+    - _(4)ming l(i/)(6) (5)l(e/)ung (4)t(')(o\)_
+        [[ming4 lei6 loeng5 tou4]]
+        two pursuits, letters and trade;
+    - _(5)m(o\) pat(7) shun(6) l(i/)(6)_
+        [[mou5 bat1 seon6 lei6]]
+        everything as he wished, always prosperous;
+    - _l(i/)(6) (2)tsui (1)f(a/) (4)ng(a/)_
+        [[lei6 zeoi2 faa1 ngaa4]],
+        talkative and specious;
+    - _l(i/)(6) l(i/)(6) (5)sh(i/) (5)sh(i/) (4)lai_
+        [[lei6 lei6 si5 si5 lai4]],
+        done carefully and willingly.
+    ==
+  ====
+$$
+##>
