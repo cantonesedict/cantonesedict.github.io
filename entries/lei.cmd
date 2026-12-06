@@ -149,6 +149,33 @@ $$
 $$
 W
   ====
+  - [[Page~233 #5: (4)罹]]
+    ==
+    - A string;
+    - sadness, sorrow;
+    - to encounter, to incur;
+    - to meet or happen to;
+    - _tsz'(6) (4)l(i/) ~~chung(6)~~ ``(5)ch(')ung`` kau(3)_
+        [[zi6 lei4 cung5 gau3]]
+        to incur great punishment;
+    - _(4)l(i/) (4)k(')(i/) (1)hung hoi(6)_
+        [[lei4 kei4 hung1 hoi6]]
+        suffered his deadly malice;
+    - _m(i/)t(9) (4)m(o\) (4)l(i/)_
+        [[mit6 mou4 lei4]],
+        without any sorrow;
+    - _(4)fung p(a/)k(8) (4)l(i/)_
+        [[fung4 baak3 lei4]],
+        afflicted with many griefs.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #10: (4)謧]]
     ==
     - Deceitful language, sportive jokes, bantering;
