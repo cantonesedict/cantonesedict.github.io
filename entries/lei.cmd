@@ -683,3 +683,24 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~234 #6: (5)鯉]]
+    ==
+    - The carp _(Cyprinidæ)_, the king of fishes,
+      and fabled to change into a dragon;
+    - _(1)sh(e/)ung (5)l(i/)_
+        [[soeng1 lei5]],
+        a letter;
+    - the _(1)kam (5)l(i/)_ [[gam1 lei5]], yellow carp,
+      is the most common at Canton;
+    - _(5)l(i/) f(a/)(3) (4)lung_
+        [[lei5 faa3 lung4]],
+        the carp has become a dragon, _met._ rapid promotion in office.
+    ==
+  ====
+$$
+##>
