@@ -465,6 +465,42 @@ $$
 $$
 W
   ====
+  - [[Page~234 #7: (5)履]]
+    ==
+    - A leather shoe;
+    - to put on a shoe;
+    - to tread on, to walk;
+    - to act, to walk in a way;
+    - actions, conduct;
+    - _met._ the body, the man;
+    - salary, a living, something to depend on, subsistence;
+    - _(5)l(i/) (2)tai_
+        [[lei5 dai2]],
+        the sole of a shoe;
+    - _(5)l(i/) lik(9)_
+        [[lei5 lik6]]
+        record of good acts;
+    - _(5)l(i/) (4)yan_
+        [[lei5 jan4]],
+        to do humane acts;
+    - _~~ts(i/)n(6)~~ ``(5)ts(')(i/)n`` (5)l(i/)_
+        [[cin5 lei5]],
+        to tread;
+    - _(5)l(i/) (4)hang_
+        [[lei5 hang4]],
+        to walk, the conduct;
+    - _(5)l(i/) (5)l(a/)m_
+        [[lei5 laam5]],
+        to go and see for one's self.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~234 #2: (5){𢃇=⿰巾里}]]
     ==
     - A mat sail;
