@@ -416,6 +416,29 @@ $$
 $$
 W
   ====
+  - [[Page~233 #11: (5)俚]]
+    ==
+    - Rustic, vulgar, gross, lowbred, vile;
+    - to protect, to support;
+    - a trust, protection, a resource;
+    - _(5)l(i/) (4)(i/)n_
+        [[lei5 jin4]],
+        low expressions, vulgar talk;
+    - _(5)m(o\) (2)sho (5)l(i/) l(a/)i(6)_
+        [[mou5 so2 lei5 laai6]]
+        nothing to look to, resourceless;
+    - _(5)l(i/) (2)tsz'_
+        [[lei5 zi2]]
+        a term for the people of W(u/)chau f(u/) [[梧州府]] in Kw(a/)ngs(i/) [[廣西]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~233 #9: (5)李]]
     ==
     - A prune or apricot;
