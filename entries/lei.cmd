@@ -26,6 +26,21 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~233 #4: (4)嫠]]
+    ==
+    - A widow;
+    - _(4)l(i/) (5)f(u/)_
+        [[lei4 fu5]],
+        a woman whose husband is dead.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #6: (4)漓; here normalised to 灕]]
     ==
     - Water dropping and soaking into the ground;
