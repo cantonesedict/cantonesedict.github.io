@@ -835,3 +835,39 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~235 #3: ::~~脷(3)~~``脷(6)``::]]
+    ==
+    - A colloquial word for the tongue,
+      used because the proper sound _sh(i/)t(9)_ [[sit6]] also means to lose;
+    - _(1)shan (4)t(')i(u/) l(i/)(6)_
+        [[san1 tiu4 lei6]]
+        put out your tongue;
+    - _(2)p(i/) l(i/)(6) (5)t(')(i/)m_
+        [[bei2 lei6 tim5]],
+        taste it;
+    - _l(i/)(6) (1)(i/)_
+        [[lei6 ji1]],
+        a furred tongue;
+    - _kot(8) l(i/)(6) (2)k(o\)m (1)sheng_
+        [[got3 lei6 gam2 seng1]],
+        thickmouthed;
+    - _l(i/)(6) (4)h(a/)i_
+        [[lei6 haai4]],
+        a strumous tongue;
+    - _l(i/)(6) (1)yam_
+        [[lei6 jam1]],
+        final particles.
+    ==
+  ====
+C
+  ==
+  - Williams misprints the headword tone marker ^(6) as ^(3); here corrected.
+    (The correct tone marker ^(6) appears against 脷 on Page~798 in the character index.)
+  ==
+$$
+##>
