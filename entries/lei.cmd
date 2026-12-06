@@ -105,6 +105,33 @@ $$
 
 <##
 $$
+  ⽷ + 11
+W
+  ====
+  - [[Page~232 #8: (4)褵(4)縭]]
+    ==
+    - An ornamented girdle, put on a bride by her mother;
+    - a sash;
+    - a perfumed veil worn by brides;
+    - to sew shoes;
+    - _(1)kam yat(9) k(i/)t(8) (4)l(i/)_
+        [[gam1 jat6 git3 lei4]],
+        she is married to-day.
+    ==
+    <del>
+    --
+    Read _(4)ch(')(i/)_ [[ci4]],
+    --
+    ==
+    - sharp, like a cold wind.
+    ==
+    </del>
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~219 #3: 酈(6) _Lai(6)_ (lai6); here normalised to _(4)L(i/)_ (lei4)]]
