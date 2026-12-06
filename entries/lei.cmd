@@ -914,6 +914,35 @@ $$
 
 <##
 $$
+W
+  ====
+  - [[Page~235 #7: 莅(6)涖(6); here normalised to 蒞]]
+    ==
+    - Water running down;
+    - water grasses, rushes;
+    - to come to, to descend towards, to arrive at;
+    - to enter upon or assume the duties of;
+    - to see;
+    - the seat or place where an officer acts;
+    - _l(i/)(6) yam(6)_
+        [[lei6 jam6]]
+        to go to an official post;
+    - _l(i/)(6) (4)man_
+        [[lei6 man4]],
+        to govern the people;
+    - _l(i/)(6) sz'(6)_
+        [[lei6 si6]]
+        attending to business, active;
+    - _l(i/)(6) (1)k(u/)n_
+        [[lei6 gun1]],
+        the rule or conduct of an officer.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 V
 W
   ====
