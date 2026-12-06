@@ -151,6 +151,45 @@ $$
 $$
 W
   ====
+  - [[Page~233 #3: ::(4)~~？~~``貍``(4)狸::]]
+    ==
+    - A name for many small animals, like the fox, raccoon, wild cat, &c.;
+    - _(5)y(e/) (4)l(i/)_
+        [[je5 lei4]],
+        a sort of wild-cat_;_
+    - _(4)(u/) (4)l(i/)_
+        [[wu4 lei4]],
+        the fox, thought by the Chinese to take a human shape;
+    - _(1)k(a/) (4)l(i/)_
+        [[gaa1 lei4]],
+        a cat;
+    - _(2)hoi (4)l(i/)_
+        [[hoi2 lei4]],
+        a seal;
+    - _(2)f(u/) (4)l(i/)_
+        [[fu2 lei4]],
+        a yellow fox;
+    - _(1)h(e/)ung (4)l(i/)_
+        [[hoeng1 lei4]],
+        the civet;
+    - _(4)(u/) (4)l(i/) (1)tsing_
+        [[wu4 lei4 zing1]],
+        a fox-fairy, a witch, a siren---a term of reproach;
+    - _t(')(i/)t(8) (4)l(i/) shik(7)_
+        [[tit3 lei4 sik1]]
+        an iron gray color;
+    - _(2)kwo (2)tsz' (4)l(i/)_
+        [[gwo2 zi2 lei4]],
+        a small civet-like animal, which is eaten.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~219 #3: 酈(6) _Lai(6)_ (lai6); here normalised to _(4)L(i/)_ (lei4)]]
     ==
     - Name of a place in the state L(u/) [[魯]],
