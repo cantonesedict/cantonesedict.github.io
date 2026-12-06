@@ -436,3 +436,44 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~233 #10: (5)里]]
+    ==
+    - A place of residence;
+    - a neighborhood, a village, originally of 25 or 50 families;
+    - a lane in village, a place or court in a town, a street;
+    - a measure of length of 360~paces, the Chinese mile;
+    - it is of various lengths,
+      usually 1897{1/2}~English feet,
+      or 27{4/5}~_l(i/)_ [[里]] to 10~Eng. miles;
+    - the geographical _l(i/)_ [[里]]
+      is the {1/250} of a degree or 1460.44~ft.,
+      or {1/10} of a French astronomical league;
+    - mournful, alas;
+    - the 166th~radical [[U+2FA5 ⾥ "village"]];
+    - _(5)ngo (1)h(e/)ung (5)l(i/)_
+        [[ngo5 hoeng1 lei5]],
+        my neighbor or townsman;
+    - _(4)lun (5)l(i/)_
+        [[leon4 lei5]],
+        a neighborhood;
+    - _(5)l(i/) (4)yan_
+        [[lei5 jan4]],
+        one of this place;
+    - _yat(7) (5)l(i/) l(o\)(6)_
+        [[jat1 lei5 lou6]]
+        one mile;
+    - _(1)ts(')(i/)n (5)l(i/) (5)m(a/)_
+        [[cin1 lei5 maa5]],
+        a courier;
+    - _(1)h(e/)ung (5)l(i/)_
+        [[hoeng1 lei5]],
+        the country, village places.
+    ==
+  ====
+$$
+##>
