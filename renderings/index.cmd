@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Index of literary renderings by Baxter notation
-* %date-modified --> 2026-11-12
+* %date-modified --> 2026-12-06
 * %copyright-prior-years --> 2025--
 * %meta-description --> searchable index of links to literary renderings by Baxter notation
 
@@ -5714,6 +5714,13 @@ window.onload = applyFilter;
     ,
       ==
       - (_noun-like_) fragrant-wine
+      ==
+  //
+    , `trhje`
+    , [魑](/entries/ci#rendering-魑)
+    ,
+      ==
+      - (_noun-like_) demon
       ==
   //
     , `trhjeX`

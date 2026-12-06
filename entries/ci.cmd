@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ci
-* %date-modified --> 2026-12-01
+* %date-modified --> 2026-12-06
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -65,6 +65,7 @@ $$
 - ($訾1)
 - $雌1
 - ($骴1)
+- $魑1
 - $鴟1
 - $黐1
 - $齝1
@@ -684,6 +685,57 @@ P
 S
   ==
   - $骴ci3
+  ==
+$$
+
+###+ 魑1 | _(1)Ch(')(i/)_ [[ci1]]
+
+$$
+  <# vigilance: [禸] #>
+R
+  ⿁ + 11
+U
+  U+9B51
+H
+  May appear with 禸 having 4~strokes (+10) or 5~strokes (+11 assumed here),
+  depending on the font.
+A
+  ==
+  - 䄜
+  - 螭
+  - 䬜
+  ==
+V
+  ==
+  - lei4 (per Fan Wan)
+  ==
+F
+  ==
+  - (F1.37 魑 _(4)L(i/)_ (lei4)) ::魑[魅]鬼也::
+  ==
+W
+  ====
+  - [[Page~232 #11: (4)魑 _(4)L(i/)_ (lei4); here normalised to _(1)Ch(')(i/)_ (ci1)]]
+    ==
+    - A mountain elf, a hobgoblin [[Kangxi: 鬼屬]],
+      called _~~(4)l(i/)~~ ``(1)ch(')(i/)`` m(i/)(6)_ [[ci1 mei6 魑魅]]^,
+      regarded as malicious.
+    ==
+  ====
+C
+  ==
+  - Fan Wan entry: Fixed missing component 厶 in 鬼.
+  ==
+L
+  ====
+  * 【魑】 (trhje)
+    ==
+    - (_noun-like_) demon
+    ==
+  ====
+S
+  ==
+  - ($魑lei4) (TODO)
   ==
 $$
 

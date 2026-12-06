@@ -3753,6 +3753,13 @@
 "text":"U+9AB4 May appear with 止 having 3 strokes (+5) or 4 strokes (+6 assumed here), depending on the font. 胔 ci1 (per common parsing of 音疵) ci4 (per 《廣韻》疾移切) zi6 (per 《廣韻》疾智切) (F2.35 骴) 殘骨 (Page 617 #3: 骴(3)) An old bone of men or beasts (Kangxi: 鳥獸殘骨曰骴, 謂死人骨也); putrid bones, having some flesh on them (Kangxi: 骨之尚有肉者, 肉腐曰胔, 有骨曰胔亦作骴)."
 }
 },
+"魑":{
+"ci1":{
+"isCanonical":true,
+"williams":"(1)ch(')(i/)",
+"text":"U+9B51 May appear with 禸 having 4 strokes (+10) or 5 strokes (+11 assumed here), depending on the font. 䄜 螭 䬜 lei4 (per Fan Wan) (F1.37 魑 _(4)L(i/)_ (lei4)) 魑魅鬼也 (Page 232 #11: (4)魑 _(4)L(i/)_ (lei4); here normalised to _(1)Ch(')(i/)_ (ci1)) A mountain elf, a hobgoblin (Kangxi: 鬼屬), called _~~(4)l(i/)~~ (1)ch(')(i/) m(i/)(6)_ (ci1 mei6 魑魅), regarded as malicious. Fan Wan entry: Fixed missing component 厶 in 鬼. 【魑】 (trhje) (_noun-like_) demon"
+}
+},
 "鴟":{
 "ci1":{
 "isCanonical":true,
