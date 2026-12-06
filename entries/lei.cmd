@@ -840,6 +840,30 @@ $$
 $$
 W
   ====
+  - [[Page~235 #4: 痢(6)]]
+    ==
+    - A dysentery or flux;
+    - _s(e/)(3) l(i/)(6)_
+        [[se3 lei6]]
+        a purging, a diarrhœa;
+    - _(4)hung l(i/)(6)_
+        [[hung4 lei6]]
+        a bloody flux;
+    - _(1)yau sik(7) l(i/)(6)_
+        [[jau1 sik1 lei6]]
+        a chronic diarrhœa;
+    - _kam(3) (2)hau l(i/)(6)_
+        [[gam3 hau2 lei6]]
+        cholera morbus.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~235 #3: ::~~脷(3)~~``脷(6)``::]]
     ==
     - A colloquial word for the tongue,
