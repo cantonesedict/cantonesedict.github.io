@@ -452,6 +452,44 @@ $$
 $$
 W
   ====
+  - [[Page~234 #2: (5){𢃇=⿰巾里}]]
+    ==
+    - A mat sail;
+    - any small sail;
+    - _(2)ch(')(e/) (5)l(i/)_
+        [[ce2 lei5]],
+        hoist sail;
+    - _(2)shai tsun(6) (5)l(i/)_
+        [[sai2 zeon6 lei5]],
+        set the whole sail;
+        _met._ to exert one's full power;
+    - _(2)ch(u:)n (5)l(i/)_
+        [[zyun2 lei5]],
+        to wear sail;
+    - _(5)l(i/) p(')(o\)(3)_
+        [[lei5 pou3]]
+        a sail-loft;
+    - _(5)l(i/) (4)t(')au_
+        [[lei5 tau4]],
+        the foot of the sail;
+    - _(5)l(i/) l(a/)m(6)_
+        [[lei5 laam6]]
+        halliards;
+    - _(2)k(a/)m (5)l(i/)_
+        [[gaam2 lei5]],
+        take in sail;
+    - _(2)k(a/)m (1)fung (4)'m (2)k(a/)m (5)l(i/)_
+        [[gaam2 fung1 m4 gaam2 lei5]],
+        is to profit one's self at other's expense.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~233 #9: (5)李]]
     ==
     - A prune or apricot;
