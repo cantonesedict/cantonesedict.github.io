@@ -148,6 +148,19 @@ $$
 $$
 W
   ====
+  - [[Page~232 #9: (4)醨]]
+    ==
+    - Thin, poor spirits;
+    - weak liquor.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #3: (4)離]]
     ==
     - A yellow bird of a beautiful plumage;
