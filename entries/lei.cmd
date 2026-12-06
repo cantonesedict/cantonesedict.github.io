@@ -71,6 +71,19 @@ $$
 $$
 W
   ====
+  - [[Page~234 #3: (5)梩 _(5)L(i/)_ (lei5); here normalised to _(4)L(i/)_ (lei4)]]
+    ==
+    - A basket or hod for carrying soil;
+    - a spade or narrow mattock, for lading in earth.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #6: (4)漓; here normalised to 灕]]
     ==
     - Water dropping and soaking into the ground;
