@@ -176,6 +176,45 @@ $$
 
 <##
 $$
+V
+W
+  ====
+  - [[Page~233 #2: (4)釐(4)厘(4){𭀖=⿷兀丶}]]
+    ==
+    - Used for _(5)l(i/)_ [[lei5]] 理,
+      to subject to, to cause to submit;
+    - to regulate;
+    - the 1000th~part of a tael,
+      nominally equivalent to the coin called a cash;
+    - the second term infractions, a hundredth;
+    - a very little, a grain, a hair's breadth;
+    - a pair;
+    - to give;
+    - _(4)l(i/) (2)tang_
+        [[lei4 dang2]],
+        a small money steelyard;
+    - _(5)m(o\) (4)l(i/) ts(')o(3)_
+        [[mou5 lei4 co3]]
+        no mistake at all;
+    - _(5)m(o\) (4)l(i/) (2)kan i(u/)(3)_
+        [[mou5 lei4 gan2 jiu3]]
+        not the least attention;
+    - _(5)m(o\) (4)l(i/) yung(6)_
+        [[mou5 lei4 jung6]]
+        useless;
+    - _(5)m(o\) (4)l(i/) sz'(6)_
+        [[mou5 lei4 si6]]
+        quite at leisure.
+    ==
+    --
+    The last form [[^{𭀖=⿷兀丶}]] is used only in numeration.
+    --
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~232 #3: (4)離]]
