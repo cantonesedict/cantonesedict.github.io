@@ -45,6 +45,24 @@ $$
 $$
 W
   ====
+  - [[Page~232 #7: (4)璃]]
+    ==
+    - A vitreous, translucent substance;
+    - _(4)lau (4)l(i/) (1)ch(u:)_
+        [[lau4 lei4 zyu1]],
+        glass beads;
+    - _(4)lau (4)l(i/) t(')(a/)p(8)_
+        [[lau4 lei4 taap3]]
+        a bedstead with glass in the sides.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #2: (4)离]]
     ==
     - Bright;
