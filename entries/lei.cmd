@@ -26,6 +26,25 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~232 #6: (4)漓; here normalised to 灕]]
+    ==
+    - Water dropping and soaking into the ground;
+    - the pattering of rain or hail;
+    - to instil by drops;
+    - thin and bad; <# TODO: keep under $漓lei4 #>
+    - _mak(9) (2)shui (4)lam (4)l(i/)_
+        [[mak6 seoi2 lam4 lei4]],
+        the letters dropped like rain from his pencil\
+        ---calligraphy, beautiful penmanship.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~232 #2: (4)离]]
     ==
     - Bright;
