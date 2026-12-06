@@ -527,6 +527,98 @@ $$
 <##
 $$
 W
+  ======
+  - [[Page~234 #4: (5)理]]
+    ====
+    - To work gems according to their veins;
+    - to polish, to burnish gems;
+    - veins or striæ;
+    - style;
+    - to govern, to regulate;
+    - to control, rule, manage, adjust, rectify, or put to rights,
+      as circumstances require;
+    - to meddle with;
+    - a match-maker;
+    - reason in man, right principles, nature``,`` rule of action,
+      that which is felt to be right or proper;
+    - the principle of organization or rules
+      by which matter is kept in its essence;
+    - _(5)l(i/)_ [[lei5]] follows some verbs,
+      showing that the first verb is done property, as
+      ==
+      - _(1)sau (5)l(i/)_
+          [[sau1 lei5]],
+          to repair;
+      - _(4)t(')ai (5)l(i/)_
+          [[tai4 lei5]],
+          to look to carefully;
+      ==
+    - _(1)t(')(i/)n (5)l(i/)_
+        [[tin1 lei5]],
+        heavenly reason, analogous to retribution or overruling Providence;
+    - _t(i/)(6) (5)l(i/) (4)t(')(o\)_
+        [[dei6 lei5 tou4]],
+        maps;
+    - _hon(3) t(i/)(6) (5)l(i/) (1)s(i/)n ~~(1)shang~~ ``(1)sh(a/)ng``_
+        [[hon3 dei6 lei5 sin1 saang1]],
+        a geomancer;
+    - _(4)t(')i(u/) (5)l(i/)_
+        [[tiu4 lei5]],
+        regulations;
+        the topography or capabilities of a place;
+    - _t(o\)(6) (5)l(i/)_
+        [[dou6 lei5]],
+        reason, the propriety of things;
+    - _(5)l(i/) lun(6)_
+        [[lei5 leon6]]
+        to reason, to debate;
+    - _(5)l(i/) sz'(6)_
+        [[lei5 si6]]
+        to attend to an affair;
+    - _(4)man (5)l(i/)_
+        [[man4 lei5]],
+        style of writing;
+    - _(5)l(i/) (u/)i(6)_
+        [[lei5 wui6]]
+        to comprehend;
+    - _(5)l(i/) f(a/)t(8)_
+        [[lei5 faat3]]
+        to dress the hair;
+    - _(5)l(i/) sh(o\)(3) hai(6) (2)k(o\)m_
+        [[lei5 sou3 hai6 gam2]],
+        it should be this way, this is the manner;
+    - _(5)l(i/) (4)'m t(o\)(3)_
+        [[lei5 m4 dou3-2]]
+        I have no time to see to it;
+    - _chi(u/)(3) (5)l(i/) (2)kong_
+        [[ziu3 lei5 gong2]],
+        to talk reasonably;
+    - _~~h(o/)p(8)~~ ``h(o\)p(9)`` (5)l(i/)_
+        [[hap6 lei5]],
+        reasonable;
+    - _(4)'m yap(9) (5)l(i/)_
+        [[m4 jap6 lei5]],
+        unreasonable;
+    - _(4)l(i/)n (5)l(i/) (2)ch(i/)_
+        [[lin4 lei5 zi2]],
+        a marriage alliance``;``
+    - _(5)ngo (5)(u/)i (2)t(a/) (5)l(i/)_
+        [[ngo5 wui5 daa2 lei5]],
+        I can manage it;
+    - _(5)n(i/) (5)l(i/) (1)p(')(i/)n_
+        [[nei5 lei5 pin1]],
+        you ~~was~~ ``were`` in the wrong;
+    - _(5)l(i/) chik(9) h(i/)(3) chong(3)_
+        [[lei5 zik6 hei3 zong3]]
+        reason is mild, anger is violent.
+    ====
+  ======
+$$
+##>
+
+<##
+$$
+W
   ====
   - [[Page~233 #10: (5)里]]
     ==
