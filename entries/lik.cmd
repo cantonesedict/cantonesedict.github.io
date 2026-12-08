@@ -35,3 +35,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #2: 礫(7)]]
+    ==
+    - Gravel, shingle, coarse sand, small broken stones or pebbles;
+    - _(1)t(a/)n lik(7)_
+        [[daan1 lik1]]
+        cinnabar or ore of quicksilver;
+    - _(5)ng(a/) lik(7)_
+        [[ngaa5 lik1]]
+        potsherds, broken pottery.
+    ==
+  ====
+$$
+##>
