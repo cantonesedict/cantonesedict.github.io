@@ -21,3 +21,17 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #1: 櫟(7)]]
+    ==
+    - A species of oak _(Quercus serrata?)_ hard and tough,
+      considered to be a useless wood, not even fit for fuel;
+    - employed as a depreciatory term for one's self.
+    ==
+  ====
+$$
+##>
