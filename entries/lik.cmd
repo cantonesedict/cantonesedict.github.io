@@ -208,3 +208,36 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+V
+W
+  ====
+  - [[Page~236 #9: 瀝(9)]]
+    ==
+    - A drop, a very little left in a cup;
+    - to drink the last drop;
+    - to drop or drip;
+    - _lik(9) h(u:)t(8)_
+        [[lik6 hyut3]]
+        to stab one's self;
+    - _chuk(7) lik(9)_
+        [[zuk1 lik6]]
+        bamboo sap, thought to be a febrifuge;
+    - _(2)yam tsun(6) (4)(u:) lik(9)_
+        [[jam2 zeon6 jyu4 lik6]]
+        drank the last drop;
+    - _lik(9) (4)ts(')ing (2)pan k(')au(3)_
+        [[lik6 cing4 ban2 kau3]]
+        humbly petition with the sincerest feelings;
+    - _yat(7) lik(9) ts(')oi(3)_
+        [[jat1 lik6 coi3]]
+        a row of vegetables;
+    - _(1)hoi yat(7) lik(9)_
+        [[hoi1 jat1 lik6]]
+        to make a furrow.
+    ==
+  ====
+$$
+##>
