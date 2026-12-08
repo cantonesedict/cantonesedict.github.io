@@ -130,6 +130,26 @@ $$
 $$
 W
   ====
+  - [[Page~237 #2: 艻(9) _Lik(9)_ (lik6); here normalised to _Lak(9)_ (lak6)]]
+    ==
+    - Interchanged with _lak(9)_ [[lak6]] 簕;
+    - spines on plants;
+    - prickly, spinous;
+    - _t(u/)i(3) m(i/)n(6) ~~lik(9)~~ ``lak(9)``_
+        [[deoi3 min6 lak6]]
+        the _Gardenia spinosa;_
+    - _(5)l(o\) (2)sh(u:) ~~lik(9)~~ ``lak(9)``_
+        [[lou5 syu2 lak6]]
+        a rough grass, the _Spinifex squarrosus_.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~220 #8: 勒(9)]]
     ==
     - A bridle-bit, a curb;
