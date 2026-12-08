@@ -21,3 +21,23 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~721 #7: _Lek(9)_ (lek6).; here assigned to 㔏]]
+    <del>
+    --
+    A colloquial word.
+    --
+    </del>
+    ==
+    - To rip open, to cut flesh apart;
+    - _lek(9) (1)hoi (1)p(i/)n_
+        [[lek6 hoi1 bin1]],
+        cut off a slice.
+    ==
+  ====
+$$
+##>
