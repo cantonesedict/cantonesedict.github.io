@@ -58,6 +58,29 @@ $$
 $$
 W
   ====
+  - [[Page~236 #4: 躒(7)]]
+    ==
+    - To move;
+    - motion;
+    - a step, a pace.
+    ==
+    --
+    Read _~~Lok(8)~~ ``Lok(9)``_ [[lok6]] <# TODO: normalise to $躒lok6 #>
+    --
+    ==
+    - to exceed;
+    - _ch(')(e/)uk(8) ~~lok(8)~~ ``lok(9)``_
+        [[coek3 lok6]]
+        extraordinary, surpassing.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~236 #3: 轢(7)]]
     ==
     - Crushed under a wheel;
