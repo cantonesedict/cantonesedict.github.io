@@ -53,3 +53,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #3: 轢(7)]]
+    ==
+    - Crushed under a wheel;
+    - a rut or path for wheels;
+    - _(4)kw(')ong (1)ch(')(e/) ~~ts(i/)n(6)~~ ``(5)ts(')(i/)n`` lik(7)_
+        [[kwong4 ce1 cin5 lik1]]
+        ridden over by the furious chariots.
+    ==
+  ====
+$$
+##>
