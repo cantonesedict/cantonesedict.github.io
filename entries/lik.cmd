@@ -153,3 +153,58 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #8: 歴(9); here normalised to 歷]]
+    ==
+    - To pass over, by, or to;
+    - to pass away, as generations do;
+    - to pass through, to experience one's self;
+    - to transgress, to overpass the laws;
+    - arranged orderly;
+    - next in order, successive;
+    - disordered, confused;
+    - to exhaust;
+    - to say all;
+    - retired, silent;
+    - wide apart, as teeth;
+    - _lik(9) (4)ch(')i(u/)_
+        [[lik6 ciu4]],
+        successive dynasties;
+    - _lik(9) toi(6)_
+        [[lik6 doi6]]
+        successive generations or ages;
+    - _lik(9) (4)loi_
+        [[lik6 loi4]],
+        from the first till now;
+    - _(4)loi lik(9)_
+        [[loi4 lik6]]
+        the antecedents of, notices of;
+    - _(5)y(a/) (4)ts(')ang (1)king ~~lik(7)~~ ``lik(9)``_
+        [[jaa5 cang4 ging1 lik6]]
+        gone by, passed;
+    - _lik(9) (2)kau_
+        [[lik6 gau2]],
+        long since gone;
+    - _lik(9) l(i/)n(6)_
+        [[lik6 lin6]]
+        experienced in;
+    - _lik(9) (4)n(i/)n_
+        [[lik6 nin4]],
+        for a series of years;
+    - _lik(9) lik(9) (2)ho (2)h(a/)u_
+        [[lik6 lik6 ho2 haau2]],
+        every item is trustworthy, all can be proven;
+    - _lik(9) tsun(6) (1)ts(')ai (4)l(e/)ung (2)king_
+        [[lik6 zeon6 cai1 loeng4 ging2]],
+        I have passed through all evils;
+    - _lik(9) ~~ltk(9)~~ ``lik(9)`` (2)ho (2)sh(o\)_
+        [[lik6 lik6 ho2 sou2]],
+        I can count all to this time, all can be accounted for.
+    ==
+  ====
+$$
+##>
