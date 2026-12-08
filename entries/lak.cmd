@@ -49,6 +49,23 @@ $$
 $$
 W
   ====
+  - [[Page~237 #1: 泐(9) _Lik(9)_ (lik6)]]
+    ==
+    - To split rocks;
+    - the veins or creases in rocks;
+    - to write, as
+        _(4)ming ling(6) lik(9)_ [[ming4 ling6 lik6]]
+        (or _lak(9)_ [[lak6]])
+      my name is written elsewhere,---a phrase used instead of a signature.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~221 #1: 簕(9)竻(9)]]
     ==
     - A spinous and thorny kind of bamboo, used for hedges;
