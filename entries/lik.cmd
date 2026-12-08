@@ -241,3 +241,27 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #10: 癧(9)]]
+    ==
+    - The scrofula;
+    - _(2)lo lik(9)_
+        [[lo2 lik6]]
+        the king^'s evil;
+    - _(2)lo lik(9) (5)ng(a/)n ~~tsat(7)~~ ``tsat(9)``_
+        [[lo2 lik6 ngaan5 zat6]]
+        rheumatic ophthalmia;
+    - _k(a/)p(8) (2)p(a/)n lik(9)_
+        [[gaap3 baan2 lik6]]
+        scrofula under both ears;
+    - _lik(9) k(o\)m(3) hing(3) h(u:)(3) ts(o\)(6)_
+        [[lik6 gam3 hing3 heoi3 zou6]]
+        ardent as the scrofula to do it.
+    ==
+  ====
+$$
+##>
