@@ -61,3 +61,30 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~237 #4: (4)㡘(4)簾]]
+    ==
+    - A screen of cloth or bamboo splints, hung before doors; <# TODO: split off $㡘lim4 (cloth) #>
+    - _chuk(7) (4)l(i/)m_
+        [[zuk1 lim4-2]],
+        bamboo blinds;
+    - _p(o\)(3) (4)l(i/)m_
+        [[bou3 lim4-2]],
+        cloth curtains;
+    - _muk(9) (2)p(a/)n (4)l(i/)m_
+        [[muk6 baan2 lim4]],
+        venetian blinds;
+    - _noi(6) (4)l(i/)m (1)k(u/)n_
+        [[noi6 lim4 gun1]],
+        examiners of essays appointed by the f(u/)yuen [[府院]];
+    - _(2)k(u:)n (4)l(i/)m_
+        [[gyun2 lim4]],
+        roll up the screen.
+    ==
+  ====
+$$
+##>
