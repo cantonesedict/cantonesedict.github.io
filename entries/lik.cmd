@@ -114,3 +114,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #6: 靂(7)]]
+    ==
+    - A clap;
+    - _p(')ik(7) lik(7)_
+        [[pik1 lik1]]
+        the crashing, splitting sound of thunder;
+        a name of the God of Thunder.
+    ==
+  ====
+$$
+##>
