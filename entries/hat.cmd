@@ -144,6 +144,22 @@ $$
 $$
 W
   ====
+  - [[Page~721 #9: 翮(9) _Lik(9)_ (lik6); here corrected to _Hat(9)_ (hat6)]]
+    --
+    Interchanged with 䰛 meaning the hollow legs of a tripod. <# TODO: normalise to $鬲lik6 #>
+    --
+    ==
+    - The quill or stem of a feather;
+    - a quill.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~75 覈(9)]]
     ==
     - To investigate, to ascertain the facts;
