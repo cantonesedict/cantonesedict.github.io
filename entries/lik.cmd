@@ -265,3 +265,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #11: 鬲(9)]]
+    ==
+    - An incense caldron, containing about six pecks, placed in temples;
+    - the 193d~radical [[U+2FC0 ⿀ "cauldron"]] of characters relating to boilers,
+      or food cooked in them.
+    ==
+  ====
+$$
+##>
