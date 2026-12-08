@@ -296,7 +296,7 @@ W
         humbly petition with the sincerest feelings;
     - _yat(7) lik(9) ts(')oi(3)_
         [[jat1 lik6 coi3]]
-        a row of vegetables;
+        a row of vegetables; <# TODO: normalise to $瀝lek6 #>
     - _(1)hoi yat(7) lik(9)_
         [[hoi1 jat1 lik6]]
         to make a furrow.
