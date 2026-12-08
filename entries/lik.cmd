@@ -135,6 +135,69 @@ $$
 $$
 W
   ====
+  - [[Page~236 #12: 力(9)]]
+    ==
+    - Strength, nerve, brawn, muscular power;
+    - the full use of any organ;
+    - force, power, vigor, spirit, energy of mind;
+    - divine help or succor;
+    - assiduous, smart, diligent, active;
+    - the properties or strength of a thing;
+    - the stiffness of a bow;
+    - the 19th~radical [[U+2F12 ⼒ "power"]] of characters relating to force;
+    - _yung(6) lik(9)_ [[jung6 lik6]]
+        or
+      _ch(')ut(7) lik(9)_ [[ceot1 lik6]]
+        exert yourself;
+    - _lik(9) (2)shi(u/)_
+        [[lik6 siu2]],
+        weakly;
+    - _Fat(9) lik(9)_
+        [[fat6 lik6]]
+        help of Budha;
+    - _peng(6) lik(9)_
+        [[beng6 lik6]]
+        dangerously sick;
+    - _lik(9) (1)ch(a/)ng_
+        [[lik6 zaang1]],
+        test of strength, to argue;
+    - _(2)tsau lik(9)_
+        [[zau2 lik6]]
+        the strength of wine;
+    - _lik(9) l(e/)ung(6)_
+        [[lik6 loeng6]]
+        bodily vigor, aptitude;
+    - _pat(7) lik(9)_
+        [[bat1 lik6]]
+        a nervous style;
+        heavy penmanship;
+    - _(2)shai (4)ng(a/) lik(9)_
+        [[sai2 ngaa4 lik6]]
+        ordering people, talkative and lazy;
+    - _(4)ts(')oi lik(9)_
+        [[coi4 lik6]]
+        trusting to his wealth;
+    - _(5)n(i/) (2)p(a/) (1)kung (2)k(i/) ko(3) lik(9)_
+        [[nei5 baa2 gung1 gei2 go3 lik6]]
+        how much (_i.~e._ in catties) is the strength of this bow?
+    - _cho(6) yat(7) p(i/)(3) (1)ch(i/) lik(9)_
+        [[zo6 jat1 bei3 zi1 lik6]]
+        to lend a band, to assist in anything;
+    - _lik(9) yam(6)_
+        [[lik6 jam6]]
+        to hold office beyond the usual period;
+    - _(5)ng(a/)n lik(9)_
+        [[ngaan5 lik6]]
+        sharpsighted.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~236 #7: {𪎗=⿸广⿱林日}(9); here normalised to 曆]]
     ==
     - The heavenly bodies;
