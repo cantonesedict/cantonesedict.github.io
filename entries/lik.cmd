@@ -130,3 +130,26 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~236 #7: {𪎗=⿸广⿱林日}(9); here normalised to 曆]]
+    ==
+    - The heavenly bodies;
+    - the course of the spheres;
+    - to calendar times and seasons;
+    - _lik(9) (1)sh(u:)_
+        [[lik6 syu1]],
+        an almanac;
+    - _lik(9) f(a/)t(8)_
+        [[lik6 faat3]]
+        astronomy.
+    ==
+    --
+    Interchanged with the next [[歴]].
+    --
+  ====
+$$
+##>
