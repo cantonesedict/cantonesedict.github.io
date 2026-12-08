@@ -40,6 +40,28 @@ $$
 $$
 W
   ====
+  - [[Page~236 #5: 櫪(7)]]
+    ==
+    - A sort of oak, of which the acorn is edible;
+    - a stable or cote for animals;
+    - _(4)ts(')(a/)m lik(7)_
+        [[caam4 lik1]]
+        frames for worms to weave their coccoons on;
+    - _(5)m(a/) ~~l(i/)k(7)~~ ``lik(7)``_
+        [[maa5 lik1]]
+        a stable;
+    - _lik(7) (1)sz'_
+        [[lik1 si1]]
+        to squeeze the fingers between sticks.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~236 #2: 礫(7)]]
     ==
     - Gravel, shingle, coarse sand, small broken stones or pebbles;
