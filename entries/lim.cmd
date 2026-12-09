@@ -26,6 +26,27 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~237 #11: (4)奩]]
+    ==
+    - A lady's dressing-case, a perfumery-case or toilette-box;
+    - _(1)chong (4)l(i/)m_
+        [[zong1 lim4]],
+        a bride's trousseau, or portion;
+    - _(4)l(i/)m (4)(i/)_
+        [[lim4 ji4]],
+        a money present to a bride;
+    - _keng(3) (4)l(i/)m_
+        [[geng3 lim4]],
+        a toilette-case.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #3: (4)廉]]
     ==
     - A corner, an angle;
