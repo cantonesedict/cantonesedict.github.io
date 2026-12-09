@@ -328,3 +328,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~238 #7: 瀲(6)]]
+    ==
+    - Water overflowing;
+    - to overwhelm;
+    - the edge of waves;
+    - _~~lim(6)~~ ``l(i/)m(6)`` (i/)m(6)_
+        [[lim6 jim6]]
+        brimfull, just running over.
+    ==
+  ====
+$$
+##>
