@@ -263,6 +263,16 @@ W
     --
     To be distinguished from _~~(4)h(o\)m~~ ``h(o\)m(3)``_ [[ham3]] 歛 to desire.
     --
+  - [[Page~721 #11: (5)斂]]
+    ==
+    - Used as a medical term, to repress, to neutralize;
+    - _m(i/)(6) (1)s(u:)n sing(3) (5)l(i/)m_
+        [[mei6 syun1 sing3 lim5]],
+        acid tastes are neutralizing, _i.~e._ they repress heat;
+    - _(5)l(i/)m (4)m(a/)i_
+        [[lim5 maai4]],
+        to take up, as a skirt.
+    ==
   ====
 $$
 ##>
