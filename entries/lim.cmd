@@ -122,3 +122,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~237 #7: (4)鐮]]
+    ==
+    - A sickle or reaping-hook;
+    - _(2)fo (4)l(i/)m (1)p(a/)u_
+        [[fo2 lim4 baau1]],
+        a tinder-case and flint;
+    - _(4)wo (4)l(i/)m_
+        [[wo4 lim4]],
+        a sickle.
+    ==
+  ====
+$$
+##>
