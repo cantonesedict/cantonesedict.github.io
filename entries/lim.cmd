@@ -289,6 +289,32 @@ $$
 $$
 W
   ====
+  - [[Page~238 #6: 臉(6) _L(i/)m(6)_ (lim6); here normalised to _(5)L(i/)m_ (lim5)]]
+    ==
+    - The cheek;
+    - the face;
+    - _met._ the reputation, honor;
+    - _(5)m(o\) ~~l(i/)m(6)~~ ``(5)l(i/)m``_
+        [[mou5 lim5]]
+        shameless;
+    - _hang(6) ~~l(i/)m(6)~~ ``(5)l(i/)m``_
+        [[hang6 lim5]]
+        ruddy cheeks.
+    ==
+    --
+    Read _~~(4)ts(')(i/)m~~ ``(1)ts(')(i/)m``_ [[cim1]],
+    --
+    ==
+    - thick soup or gravy.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #4: (5)襝]]
     ==
     - To draw the hands in the sleeves;
