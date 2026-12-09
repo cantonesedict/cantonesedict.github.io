@@ -229,3 +229,40 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~238 #3: (5)斂]]
+    ==
+    - To gather in harvest;
+    - to amass, to collect together, to hoard, to husband, sparing of;
+    - an ingathering, a hoard;
+    - _(1)shau (5)l(i/)m_
+        [[sau1 lim5]],
+        to gather in;
+        to harvest;
+    - _ts(u:)(6) (5)l(i/)m_
+        [[zeoi6 lim5]],
+        to extort;
+        to collect;
+    - _(5)l(i/)m sz'(6)_
+        [[lim5 si6]]
+        not to meddle with;
+    - _(5)l(i/)m k(e/)uk(8)_
+        [[lim5 goek3]]
+        to stay at home;
+    - _(5)l(i/)m (4)m(a/)i ~~chek(9)~~ ``chek(8)`` (2)shau_
+        [[lim5 maai4 zek3 sau2]],
+        to draw up the arms within the sleeves;
+    - _(4)ts(')(u:)n (5)l(i/)m_
+        [[cyun4 lim5]],
+        saving, to lay up little odds.
+    ==
+    --
+    To be distinguished from _~~(4)h(o\)m~~ ``h(o\)m(3)``_ [[ham3]] 歛 to desire.
+    --
+  ====
+$$
+##>
