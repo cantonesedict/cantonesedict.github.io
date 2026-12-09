@@ -82,6 +82,19 @@ $$
 $$
 W
   ====
+  - [[Page~237 #10: (4){𥖝=⿰石廉}; here normalised to 磏]]
+    ==
+    - A coarse kind of sandstone, unfit for polishing;
+    - _met._ spurious, hypocritical.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #4: (4)㡘(4)簾]]
     ==
     - A screen of cloth or bamboo splints, hung before doors; <# TODO: split off $㡘lim4 (cloth) #>
