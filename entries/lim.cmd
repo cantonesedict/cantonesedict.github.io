@@ -47,6 +47,21 @@ $$
 $$
 W
   ====
+  - [[Page~238 #1: (4)帘]]
+    ==
+    - A flag, showing where wine is sold;
+    - _(2)tsau (4)l(i/)m_
+        [[zau2 lim4]],
+        a tavern signboard.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #3: (4)廉]]
     ==
     - A corner, an angle;
