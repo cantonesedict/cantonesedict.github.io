@@ -188,6 +188,21 @@ $$
 $$
 W
   ====
+  - [[Page~238 #2: (4)蘞]]
+    ==
+    - A kind of creeper;
+    - _p(a/)k(9) (4)l(i/)m_
+        [[baak6 lim4]],
+        a drying or styptic medicine.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #7: (4)鐮]]
     ==
     - A sickle or reaping-hook;
