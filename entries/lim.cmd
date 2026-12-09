@@ -266,3 +266,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~238 #4: (5)襝]]
+    ==
+    - To draw the hands in the sleeves;
+    - _(5)l(i/)m (5)yam_
+        [[lim5 jam5]],
+        to sleeve the hands, a curtsey;
+    - _(5)l(i/)m (5)yam p(a/)i(3)_
+        [[lim5 jam5 baai3]]
+        pays her respects---a phrase on a lady's card.
+    ==
+  ====
+$$
+##>
