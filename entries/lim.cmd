@@ -109,6 +109,18 @@ $$
 $$
 W
   ====
+  - [[Page~237 #9: ::(4)~~縑~~``{𦆆=⿰糹廉}``::]]
+    ==
+    - The embroidered quartering on a banner on the inner edge near the staff.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #6: (4)臁]]
     ==
     - The calf of the leg;
