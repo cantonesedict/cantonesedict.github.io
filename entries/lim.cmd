@@ -140,3 +140,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~237 #8: (4){𩼔=⿰魚廉}]]
+    ==
+    - A species of silure _(Arius falcatus)_ of a dull green color,
+      with a large mouth and 6~cirri.
+    ==
+  ====
+$$
+##>
