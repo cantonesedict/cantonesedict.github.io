@@ -66,6 +66,22 @@ $$
 $$
 W
   ====
+  - [[Page~237 #5: (4)濂]]
+    ==
+    - A mountain stream falling in a sheet of water;
+    - thin, poor;
+    - _(4)l(i/)m (4)ts(')(u:)n (1)h(a/)ng_
+        [[lim4 cyun4 haang1]],
+        a cascade near the White Cloud hills.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~237 #4: (4)㡘(4)簾]]
     ==
     - A screen of cloth or bamboo splints, hung before doors; <# TODO: split off $㡘lim4 (cloth) #>
