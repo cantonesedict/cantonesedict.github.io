@@ -271,6 +271,24 @@ $$
 $$
 W
   ====
+  - [[Page~238 #5: (5)殮]]
+    ==
+    - To shroud a corpse, to lay out a body in all its clothes for the grave;
+    - _(1)shau (5)l(i/)m_
+        [[sau1 lim5]],
+        to encoffin;
+    - _(2)si(u/) (5)l(i/)m_
+        [[siu2 lim5]],
+        to shroud without coffining, as Moslems do.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #4: (5)襝]]
     ==
     - To draw the hands in the sleeves;
