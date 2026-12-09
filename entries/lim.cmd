@@ -104,3 +104,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~237 #6: (4)臁]]
+    ==
+    - The calf of the leg;
+    - _ngoi(6) (4)l(i/)m_
+        [[ngoi6 lim4]],
+        the shin bone;
+    - _(1)ch(u:) (4)l(i/)m t(')(i/)p(8)_
+        [[zyu1 lim4 tip3]]
+        hog's spleen.
+    ==
+  ====
+$$
+##>
