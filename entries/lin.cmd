@@ -26,6 +26,23 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~238 #10: (4)漣]]
+    ==
+    - Ripples on the water, a rippling appearance;
+    - weeping;
+    - _yap(7) t(')ai(3) (4)l(i/)n (4)l(i/)n_
+        [[jap1 tai3 lin4 lin4]],
+        unceasing crying;
+    - name of a river.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #9: (4)連]]
     ==
     - To connect, to continue, to join, to be united, as in marriage;
