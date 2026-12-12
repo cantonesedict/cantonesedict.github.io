@@ -225,6 +225,18 @@ $$
 $$
 W
   ====
+  - [[Page~239 #5: (5)璉]]
+    ==
+    - Vases or chargers to hold grain at sacrifices in the ancestral halls.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #8: 輦(6) _L(i/)m(6)_ (lim6); here normalised to _(5)L(i/)n_ (lin5)]]
     ==
     - A barrow or hand carriage drawn by men;
