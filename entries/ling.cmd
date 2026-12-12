@@ -182,6 +182,24 @@ $$
 $$
 W
   ====
+  - [[Page~241 #4: (4)輘]]
+    ==
+    - The traces of, to run over;
+    - _(4)ling lik(7)_
+        [[ling4 lik1]]
+        the rut of a wheel, to crush under a wheel;
+    - _(4)ling (1)kwang_
+        [[ling4 gwang1]],
+        the jolting rumbling of wagons.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #3: (4)醽]]
     ==
     - Generous, rich spirits, made with great care,
