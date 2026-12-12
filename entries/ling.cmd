@@ -152,6 +152,22 @@ $$
 $$
 W
   ====
+  - [[Page~241 #6: (4)玲]]
+    ==
+    - The tinkling sound of gems;
+    - _(4)ling (4)lung_
+        [[ling4 lung4]],
+        beautifully carved, carved out hollow, made in or with grots;
+        also, perspicacious, acute---said of men's wit.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #6: (4)稜]]
     ==
     - An angle, a corner;
