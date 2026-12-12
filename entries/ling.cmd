@@ -93,6 +93,30 @@ $$
 <##
 $$
 W
+  ====
+  - [[Page~240 #5: (4)陵]]
+    ==
+    - A mound, a barrow;
+    - a hill;
+    - a cemetery, a mausoleum;
+    - to insult;
+    - to invade, to usurp;
+    - to desecrate;
+    - to aspire to a high place, to aim high;
+    - _(4)wong (4)ling_
+        [[wong4 ling4]],
+        the imperial tombs;
+    - _(4)ling y(e/)uk(9)_
+        [[ling4 joek6]]
+        to treat cruelly.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
   ======
   - [[Page~240 #2: (4)靈(4)灵]]
     ====
