@@ -47,6 +47,40 @@ $$
 $$
 W
   ====
+  - [[Page~240 #4: (4)凌]]
+    ==
+    - Ice;
+    - collection of ice, an ice-house;
+    - to insult, to shame, to dishonor;
+    - shameful, injurious;
+    - to advance, to exalt;
+    - _(4)ling yuk(9)_
+        [[ling4 juk6]]
+        to disgrace, to abuse, to deflower;
+    - _(1)wai (4)ling_
+        [[wai1 ling4]],
+        to intimidate;
+    - _(4)ling (4)wan_
+        [[ling4 wan4]],
+        raised to the clouds, ambitious;
+    - _(4)ling shat(7)_
+        [[ling4 sat1]]
+        an ice-house;
+    - _(4)ling (4)ch(')(i/)_
+        [[ling4 ci4]],
+        the ignominious and slow punishment---of quartering.
+    ==
+    --
+    Interchanged with the next.
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #3: (4)醽]]
     ==
     - Generous, rich spirits, made with great care,
