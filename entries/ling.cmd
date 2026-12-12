@@ -126,6 +126,28 @@ $$
 $$
 W
   ====
+  - [[Page~241 #1: (4)菱]]
+    ==
+    - An aquatic vegetable, the _(4)ling kok(8)_ [[ling4 gok3]]
+      or water caltrops _(Trapa bicornis)_,
+      sometimes called buffaloe's horns;
+    - _(4)ling (1)f(a/)_
+        [[ling4 faa1]],
+        a poetical name for a mirror;
+    - _(4)ling (2)fan_
+        [[ling4 fan2]],
+        flour made of the _(4)ling kok(8)_ [[ling4 gok3]]_;_
+    - a three horned sort is called _k(i/)(6)_ [[gei6]] 芰
+      and is perhaps another species of Trapa.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #3: (4)醽]]
     ==
     - Generous, rich spirits, made with great care,
