@@ -81,6 +81,27 @@ $$
 $$
 W
   ====
+  - [[Page~240 #7: (4)棱(4)楞]]
+    --
+    Interchanged with the last [[稜]].
+    --
+    ==
+    - A cubical piece of timber;
+    - a corner;
+    - a beam in the roof of a temple;
+    - _~~(1)mo~~ ``(4)m(o\)`` (4)ling (2)shau_
+        [[mou4 ling4 sau2]],
+        a trimmer, one who tries to please all, a time-server.
+    ==
+  ====
+  <# TODO: $愣ling6 #>
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #6: (4)稜]]
     ==
     - An angle, a corner;
