@@ -359,6 +359,27 @@ $$
 $$
 W
   ====
+  - [[Page~241 #12: (4)鈴]]
+    ==
+    - A round hollow ball like a sleigh-bell;
+    - they are hung around horse's necks, also on flags, to announce approach;
+    - a little bell;
+    - a term applied to light literature;
+    - _(5)m(a/) (4)ling_
+        [[maa5 ling4]],
+        a tinkling bell to hang on horses or dogs;
+    - _(2)h(e/)ung (4)ling_
+        [[hoeng2 ling4]],
+        small bells hung from pavilions.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #5: (4)陵]]
     ==
     - A mound, a barrow;
