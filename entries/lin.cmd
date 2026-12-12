@@ -26,6 +26,31 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~239 #4: (4)憐]]
+    ==
+    - To commisserate, to have charity for, to sympathize with,
+      to have compassion on, to love;
+    - _(4)l(i/)n sut(7)_
+        [[lin4 seot1]]
+        to pity;
+    - _(2)ho (4)l(i/)n tik(7)_
+        [[ho2 lin4 dik1]]
+        pitiable;
+    - _pat(7) (1)h(o\)m (4)l(i/)n_
+        [[bat1 ham1 lin4]],
+        unworthy of pity;
+    - _(4)t(')ung peng(6) (1)s(e/)ung (4)l(i/)n_
+        [[tung4 beng6 soeng1 lin4]],
+        those in the same disaster sympathize with each other.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #10: (4)漣]]
     ==
     - Ripples on the water, a rippling appearance;
