@@ -224,6 +224,35 @@ $$
 $$
 W
   ====
+  - [[Page~241 #11: (4)翎]]
+    ==
+    - Feathers or wings, plumes;
+    - the feathers on an arrow;
+    - the tail feathers of the peacock, used in official caps;
+    - _(1)sh(e/)ung (5)ng(a/)n (1)f(a/) (4)ling_
+        [[soeng1 ngaan5 faa1 ling4]],
+        a two-eyed peacock's feather;
+    - _(4)l(a/)m (4)ling_
+        [[laam4 ling4]],
+        a plain plume;
+    - _t(a/)i(3) (1)f(a/) (4)ling_
+        [[daai3 faa1 ling4]],
+        to wear a feather;
+    - _~~p(a/)t(9)~~ ``pat(9)`` h(u:)(3) (1)f(a/) (4)ling_
+        [[bat6 heoi3 faa1 ling4]],
+        to take away an officer's feather;
+    - _ts(i/)n(3) (4)ling_
+        [[zin3 ling4]],
+        the feather of an arrow.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #8: (4)聆]]
     ==
     - To try sounds, to hear, to pay attention to;
