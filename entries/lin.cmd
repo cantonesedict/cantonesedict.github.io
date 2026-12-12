@@ -367,6 +367,15 @@ W
         [[lin6 tou2 sang1 muk6]]
         earth produces wood when matured.
     ==
+  - [[Page~239 #9: 煉(6)]]
+    ==
+    - Interchanged with the last [[鍊]];
+    - to separate dross;
+    - to test character, to discipline;
+    - _l(i/)n(6) (1)t(a/)n_
+        [[lin6 daan1]],
+        to refine the pill---and become immortal, as the Rationalists do.
+    ==
   ====
 $$
 ##>
