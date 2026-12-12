@@ -21,3 +21,24 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~240 #1: (1){𫫿=⿰口鈴}; here normalised to 鈴]]
+    --
+    A colloquial word;
+    --
+    ==
+    - the tinkling of a bell;
+    - _(1)ling (1)ling (1)sheng_
+        [[ling1 ling1 seng1]],
+        the ring of money, a metallic sound;
+    - _(1)ling (1)lam (2)k(u/)_
+        [[ling1 lam1 gu2]],
+        a two-headed rattle drum used by peddlers.
+    ==
+  ====
+$$
+##>
