@@ -102,6 +102,21 @@ $$
 $$
 W
   ====
+  - [[Page~241 #3: (4)淩]]
+    ==
+    - Interchanged with _(4)ling_ [[ling4]] 掕;
+    - name of a river in Kw(a/)ngs(i/) [[廣西]];
+    - to gallop over, to pass over or beyond;
+    - to tremble.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #6: (4)稜]]
     ==
     - An angle, a corner;
