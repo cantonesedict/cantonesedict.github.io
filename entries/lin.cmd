@@ -43,6 +43,51 @@ $$
 $$
 W
   ====
+  - [[Page~239 #1: (4)蓮]]
+    ==
+    - The lotus or nelumbium;
+    - _(4)l(i/)n (1)f(a/)_
+        [[lin4 faa1]],
+        the water lily;
+    - _(4)l(i/)n (4)p(')ung_
+        [[lin4 pung4]],
+        the receptacle of the lotus;
+    - _(4)l(i/)n (2)tsz'_
+        [[lin4 zi2]]
+        lotus nuts;
+    - _(4)ho (4)(i/) (1)p(')(a/)n (4)l(i/)n_
+        [[ho4 ji4 paan1 lin4]],
+        a child climbing by the lotus---a scholar acting unworthily;
+    - _(4)l(i/)n k(a/)(3)_
+        [[lin4 gaa3]]
+        the lotus seat, _i.~e._ Kw(a/)nyin [[觀音]];
+    - _(4)n(a/)i (4)l(i/)n (5)l(i/)_
+        [[naai4 lin4 lei5]],
+        the lotus with the plum---affianced;
+    - _(1)kam (4)l(i/)n_
+        [[gam1 lin4]],
+        "golden lilies"---ladies' feet;
+    - _(2)ts(')oi (4)l(i/)n (4)sh(u:)n_
+        [[coi2 lin4 syun4]],
+        a pleasure boat;
+    - _(4)l(i/)n p(o\)(6)_
+        [[lin4 bou6]]
+        a fine lady-like gait;
+    - _(4)l(i/)n (1)f(a/) lok(9)_
+        [[lin4 faa1 lok6]]
+        a well-known song;
+    - _(4)ho (i/)p(9) (4)l(i/)n_
+        [[ho4 jip6 lin4]],
+        the nasturtium.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #9: (4)連]]
     ==
     - To connect, to continue, to join, to be united, as in marriage;
