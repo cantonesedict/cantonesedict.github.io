@@ -126,6 +126,25 @@ $$
 $$
 W
   ====
+  - [[Page~241 #2: (4)綾]]
+    ==
+    - Damask;
+    - a term for thin silk woven with a glossy surface, as thin satin;
+    - _(1)f(a/) (4)ling_
+        [[faa1 ling4]],
+        damask;
+    - _(4)hung (4)ling (1)s(u/)_
+        [[hung4 ling4 sou1]],
+        a cooky with red bean flour inside.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #1: (4)菱]]
     ==
     - An aquatic vegetable, the _(4)ling kok(8)_ [[ling4 gok3]]
