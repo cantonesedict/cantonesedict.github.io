@@ -46,6 +46,19 @@ $$
 <##
 $$
 W
+  ====
+  - [[Page~240 #3: (4)醽]]
+    ==
+    - Generous, rich spirits, made with great care,
+      called _(4)ling ~~luk(7)~~ ``luk(9)``_ [[ling4 luk6]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
   ======
   - [[Page~240 #2: (4)靈(4)灵]]
     ====
