@@ -81,6 +81,30 @@ $$
 $$
 W
   ====
+  - [[Page~240 #6: (4)稜]]
+    ==
+    - An angle, a corner;
+    - a segment;
+    - a kind of rice;
+    - a classifier of fields; <# TODO: $稜ling6 #>
+    - _(1)wai (4)ling_
+        [[wai1 ling4]],
+        dignity, majesty of a god;
+    - _(2)h(i/) (4)ling_
+        [[hei2 ling4]],
+        has a ridge;
+    - _(2)k(i/) ~~(4)ling~~ ``ling(6)`` (4)t(')(i/)n_
+        [[gei2 ling6 tin4]],
+        how many fields?
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #3: (4)醽]]
     ==
     - Generous, rich spirits, made with great care,
