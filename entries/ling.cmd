@@ -47,6 +47,41 @@ $$
 $$
 W
   ====
+  - [[Page~241 #5: (4)伶]]
+    ==
+    - To play the droll, to act the buffoon;
+    - musicians, posture-makers;
+    - clever, apt;
+    - to employ, to use persons;
+    - alone, single;
+    - _(4)ling (1)k(u/)n_
+        [[ling4 gun1]],
+        master of the musicians;
+    - _(4)ling l(i/)(6)_
+        [[ling4 lei6]]
+        smart;
+    - _(4)ling (1)ting_
+        [[ling4 ding1]],
+        lonely, deserted;
+        the name of Lintin I.;
+    - _(4)Ling (1)ting (4)y(e/)ung_
+        [[ling4 ding1 joeng4]],
+        Lintin Bay;
+    - _(2)shai (4)ling_
+        [[sai2 ling4]],
+        a servant, a boy;
+    - _tuk(9) tak(7) (4)ling (4)ling l(i/)(6) l(i/)(6)_
+        [[duk6 dak1 ling4 ling4 lei6 lei6]]
+        read it very distinctly.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #4: (4)凌]]
     ==
     - Ice;
