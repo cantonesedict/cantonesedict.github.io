@@ -709,6 +709,7 @@ TONELESS_JYUTPING_LIST_FROM_WILLIAMS = {
     "ts(')(u:)n": ['cyun'],
     "ts(')(u:)t": ['cyut'],
     "ts(')ai": ['cai'],
+    "ts(')ak": ['cak'],
     "ts(')am": ['cam'],
     "ts(')an": ['can'],
     "ts(')ang": ['cang'],
