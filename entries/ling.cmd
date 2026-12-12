@@ -403,6 +403,59 @@ $$
 <##
 $$
 W
+  ====
+  - [[Page~241 #13: (4)零]]
+    ==
+    - The last drops of a shower, small rain;
+    - what exceeds a round number;
+    - over, a fraction, a residue, a remainder;
+    - in numeration used for "_and_,"
+      or to show that one denomination is not used, a cypher;
+    - _(4)ling sui(3) (4)ngan_
+        [[ling4 seoi3 ngan4-2]],
+        bits of silver_;_
+    - _(4)ling (1)sing_
+        [[ling4 sing1]],
+        miscellaneous, odd ends;
+    - _(4)ling (4)t(')au_
+        [[ling4 tau4-2]],
+        a little over the amount, something thrown in,
+        the thirteenth in a dozen;
+    - _(1)s(a/)m (2)l(e/)ung (4)ling (i/)(6) (1)fan_
+        [[saam1 loeng5-2 ling4 ji6 fan1]],
+        3~taels and 2~candareens;
+    - _yat(7) p(a/)k(8) (4)ling yat(7)_
+        [[jat1 baak3 ling4 jat1]]
+        101;
+    - _(5)m(o\) (4)ling_
+        [[mou5 ling4]],
+        no remainder;
+    - _(4)ling lok(9)_
+        [[ling4 lok6]]
+        scattering rain;
+        scattered, out of employment;
+    - _(4)ling (1)ting_
+        [[ling4 ding1]],
+        alone, solitary, an individual;
+    - _(4)ling m(a/)i(6)_
+        [[ling4 maai6]]
+        sold by retail;
+    - _(4)ling (2)ts(i/)n_
+        [[ling4 zin2]],
+        to cut off for retail;
+    - _(2)kau (2)t(i/)m (4)ling_ [[gau2 dim2 ling4]]
+      _(_or _(4)leng_ [[leng4]]_)_, a little past nine o'clock;
+    - _(4)ling (2)k(i/) (1)to_
+        [[ling4 gei2 do1]],
+        how many over?
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
   ======
   - [[Page~240 #2: (4)靈(4)灵]]
     ====
