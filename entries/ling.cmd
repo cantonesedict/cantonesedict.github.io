@@ -42,3 +42,86 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ======
+  - [[Page~240 #2: (4)靈(4)灵]]
+    ====
+    - Spiritual, pervading, incorporeal, subtle, etherial;
+    - that which is efficacious, felicitous, miraculous,
+      or able to act upon other powers and produce effects;
+    - supernatural, effective, mysterious;
+    - a soul, a spirit, a divinity, a disembodied agency;
+    - divine influence or assistance;
+    - the type or the most excellent of a class,
+      as man of created beings,
+      or the unicorn, phœnix, tortoise, and dragon
+      of all hairy, feathered, shelly, and scaly beings,
+      which are called the "four _(4)ling_ [[ling4]]_;_"
+    - what is opportune, subtle, ingenious or obscure, as
+      ==
+      - _(4)ling (5)(u:)_
+          [[ling4 jyu5]],
+          a lucky shower;
+      - _(4)ling (1)k(i/)_
+          [[ling4 gei1]],
+          a curio``u``s contrivance;
+      ==
+    - intelligent, perspicacious;
+    - astute, able to hold spiritual converse;
+    - _(4)ling (4)shan_
+        [[ling4 san4]],
+        an efficacious deity;
+    - _(4)ling ying(3)_
+        [[ling4 jing3]]
+        a divine response;
+    - _(1)s(i/)n (4)ling_
+        [[sin1 ling4]],
+        one's ancestors;
+    - _(1)yam (4)ling_
+        [[jam1 ling4]],
+        ghosts, the dead;
+    - _(5)m(o\) (4)ling p(i/)n(3)_
+        [[mou5 ling4 bin3]]
+        no tact;
+    - _(4)ling (4)wan_
+        [[ling4 wan4]],
+        the human soul;
+    - _(4)ling wai(6)_
+        [[ling4 wai6-2]]
+        the ante-burial paper tablet;
+    - _(4)ling (4)p(')(a/)i_
+        [[ling4 paai4-2]],
+        an ancestral wooden tablet;
+    - _w(a/)(6) tak(7) kik(9) (4)ling_
+        [[waa6 dak1 gik6 ling4]],
+        a shrewd fortune telling;
+    - _pat(7) (4)ling_
+        [[bat1 ling4]],
+        inefficacious, as physic or a charm;
+        no response, as an idol;
+        stolid, as a dolt;
+    - _(1)tsing (4)ling_
+        [[zing1 ling4]],
+        smart, wide awake;
+    - _(1)shang (4)ling_
+        [[sang1 ling4]],
+        animated beings;
+    - _(4)f(u/) (4)ling_
+        [[fu4 ling4]],
+        to go by the side of the tablet in a funeral procession;
+    - _shing(3) (4)ling_
+        [[sing3 ling4]]
+        is used for the Holy Spirit by some;
+    - _Shing(3) (4)Ling (4)lam (1)sam_
+        [[sing3 ling4 lam4 sam1]],
+        the Holy Spirit affects the heart;
+    - _(4)ling (4)ming_
+        [[ling4 ming4]],
+        to readily understand it.
+    ====
+  ======
+$$
+##>
