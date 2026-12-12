@@ -283,6 +283,22 @@ $$
 $$
 W
   ====
+  - [[Page~241 #10: (4)蛉]]
+    ==
+    - An insect;
+    - some say a grasshopper;
+    - _(1)ts(')ing (4)ling_
+        [[cing1 ling4]],
+        dragonflies _(Libellulidæ)_, which have many local names.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #4: (4)輘]]
     ==
     - The traces of, to run over;
