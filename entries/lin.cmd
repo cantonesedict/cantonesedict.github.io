@@ -225,6 +225,36 @@ $$
 $$
 W
   ====
+  - [[Page~239 #6: (5)摙]]
+    ==
+    - To transport, to remove, to carry in the hands, to take a thing to one;
+    - _(5)l(i/)n (2)h(i/)_
+        [[lin5 hei2]],
+        lift up [to a higher place];
+    - _(5)l(i/)n (1)hoi (4)lai ~~sh(a/)i(6)~~ ``sh(a/)i(3)``_
+        [[lin5 hoi1 lai4 saai3]]
+        take them out and sun them;
+    - _(5)l(i/)n (4)loi (5)l(i/)n ~~h(u:)(6)~~ ``h(u:)(3)``_
+        [[lin5 loi4 lin5 heoi3]]
+        to take back and forth;
+    - _~~(2)(u/)i~~ ``(5)(u/)i`` (5)l(i/)n l(a/)n(6)_
+        [[wui5 lin5 laan6]]
+        apt to break in carrying;
+    - _(5)l(i/)n kwo(3) (4)yan_
+        [[lin5 gwo3 jan4]]
+        take it to the man;
+    - _(4)'m ~~(2)k(')am~~ ``(1)k(')am`` (5)l(i/)n_
+        [[m4 kam1 lin5]],
+        it will hardly bear handling.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~239 #5: (5)璉]]
     ==
     - Vases or chargers to hold grain at sacrifices in the ancestral halls.
