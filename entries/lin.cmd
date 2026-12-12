@@ -296,6 +296,19 @@ $$
 $$
 W
   ====
+  - [[Page~239 #10: 楝(6)]]
+    ==
+    - A species of cherry or bullace, whose fruit is sour;
+    - the river dragons abhor it.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~239 #7: 練(6)]]
     ==
     - To boil silk, and to soften its harshness;
