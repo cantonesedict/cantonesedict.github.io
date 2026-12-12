@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caak
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-12
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -98,7 +98,7 @@ S
 $$
 
 
-##{#3 .williams} Ch(')(a/)k(8) [[caak3 低陰入]]
+##{#3 .williams} Ch(')(a/)k(8) ``Ts(')(a/)k(8)`` [[caak3 低陰入]]
 
 <## tone-3-characters ##>
 <nav class="sideways characters">
@@ -111,6 +111,7 @@ $$
 - ($栅3)
 - $策3
 - $茦3
+- ($賊3)
 ==
 </nav>
 <## /tone-3-characters ##>
@@ -441,6 +442,28 @@ W
   ====
 $$
 
+###+ 賊3 | _Ts(')(a/)k(8)_ [[caak3]]
+
+$$.
+R
+  ⾙ + 6
+  ⼽ + 9
+U
+  U+8CCA
+F
+  [[Not present]]
+W
+  [[Not present]]
+P
+  ++
+  1. Reading variation (vernacular). **See $賊caak6 for the canonical entry.**
+  ++
+S
+  ==
+  - $賊caak6
+  ==
+$$
+
 
 ##{#6 .williams} Ts(')(a/)k(9) [[caak6 陽入]]
 
@@ -568,6 +591,10 @@ L
     - (_noun-like_) bandit, renegade
     ==
   ====
+S
+  ==
+  - ($賊caak3)
+  ==
 $$
 
 ###+ 鯽6 | _Ts(')(a/)k(9)_ [[caak6]]

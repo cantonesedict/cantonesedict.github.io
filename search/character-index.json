@@ -1118,18 +1118,23 @@
 "text":"U+8326 (Page 14|n57 #1: 茦(8)) A thorn, a spike, a prickle (Kangxi: 莿也, 茦刺); to prick, to pierce with a thorn."
 }
 },
+"賊":{
+"caak3":{
+"isCanonical":false,
+"williams":"ts(')(a/)k(8)",
+"text":"U+8CCA"
+},
+"caak6":{
+"isCanonical":true,
+"williams":"ts(')(a/)k(9)",
+"text":"U+8CCA 贼 (Mainland simplified) caak3 (vernacular) caak6-2 (vernacular rising-tone noun) (F2.33 賊) 盗賊又賊害 (Page 551 #2: 賊(9)) A thief, a robber, a highwayman (Kangxi: 盜也); a bandit; seditious, those who rise against the government; the enemy; a term of contempt; to rob (Kangxi: 刧人也), to murder (Kangxi: 殺人曰賊); to maltreat, to oppress (Kangxi: 賊虐); _(5)l(o\\) ts(')(a/)k(9)_ (lou5 caak6-2 老賊) an old robber; _ts(')(a/)k(9) (2)k(o\\)m (5)ng(a/)n_ (caak6 gam2 ngaan5 賊噉眼), eyes sharp as a thief's; _ts(')(a/)k(9) (1)ping_ (caak6 bing1 賊兵), the enemy's force; _(2)hoi ts(')(a/)k(9)_ (hoi2 caak6 海賊) a pirate, corsair, freebooter; _ts(')(a/)k(9) (4)t(')au_ (caak6 tau4-2 賊頭), a ringleader of robbers; _ts(')(a/)k(9) (2)tsai_ (caak6-2 zai2 賊仔), a rascal, a pilferer; _ts(o\\)(6) ts(')(a/)k(9)_ (zou6 caak6-2 做賊) to turn robber; _ts(')(a/)k(9) (1)chong_ (caak6 zong1 賊贓), booty; _ts(')(a/)k(9) (4)ying_ (caak6-2 jing4 賊型), a suspicious looking fellow. To injure (Kangxi: 賊傷害也). 【賊】 (dzok) (_verb-like_) to injure (_noun-like_) bandit, renegade"
+}
+},
 "蠈":{
 "caak6":{
 "isCanonical":true,
 "williams":"ts(')(a/)k(9)",
 "text":"U+8808 賊 (F2.33 蠈) 蟊蠈食禾之虫也 (Page 551 #2: 賊(9); here normalised to 蠈) a fly in grain (Kangxi 賊: 害苗之蟲); (Page 551 #3: 蠈(9)) A fly which eats the grain at its joints (Kangxi: 食禾節蟲); a sort of Hessian fly, commonly called _(4)wong (4)ch(')ung_ (wong4 cung4 黃蟲) or the yellow bug."
-}
-},
-"賊":{
-"caak6":{
-"isCanonical":true,
-"williams":"ts(')(a/)k(9)",
-"text":"U+8CCA 贼 (Mainland simplified) caak3 (vernacular) caak6-2 (vernacular rising-tone noun) (F2.33 賊) 盗賊又賊害 (Page 551 #2: 賊(9)) A thief, a robber, a highwayman (Kangxi: 盜也); a bandit; seditious, those who rise against the government; the enemy; a term of contempt; to rob (Kangxi: 刧人也), to murder (Kangxi: 殺人曰賊); to maltreat, to oppress (Kangxi: 賊虐); _(5)l(o\\) ts(')(a/)k(9)_ (lou5 caak6-2 老賊) an old robber; _ts(')(a/)k(9) (2)k(o\\)m (5)ng(a/)n_ (caak6 gam2 ngaan5 賊噉眼), eyes sharp as a thief's; _ts(')(a/)k(9) (1)ping_ (caak6 bing1 賊兵), the enemy's force; _(2)hoi ts(')(a/)k(9)_ (hoi2 caak6 海賊) a pirate, corsair, freebooter; _ts(')(a/)k(9) (4)t(')au_ (caak6 tau4-2 賊頭), a ringleader of robbers; _ts(')(a/)k(9) (2)tsai_ (caak6-2 zai2 賊仔), a rascal, a pilferer; _ts(o\\)(6) ts(')(a/)k(9)_ (zou6 caak6-2 做賊) to turn robber; _ts(')(a/)k(9) (1)chong_ (caak6 zong1 賊贓), booty; _ts(')(a/)k(9) (4)ying_ (caak6-2 jing4 賊型), a suspicious looking fellow. To injure (Kangxi: 賊傷害也). 【賊】 (dzok) (_verb-like_) to injure (_noun-like_) bandit, renegade"
 }
 },
 "鯽":{
