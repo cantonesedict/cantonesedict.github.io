@@ -243,6 +243,24 @@ $$
 $$
 W
   ====
+  - [[Page~241 #9: (4)苓]]
+    ==
+    - A kind of strengthening medicine;
+    - _(4)wan (4)ling_
+        [[wan4 ling4]],
+        China root from Yunn(a/)n [[雲南]];
+    - _(4)ling (5)(i/)_
+        [[ling4 ji5]],
+        a sort of boletus or fungus, sometimes used for food.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #1: (4)菱]]
     ==
     - An aquatic vegetable, the _(4)ling kok(8)_ [[ling4 gok3]]
