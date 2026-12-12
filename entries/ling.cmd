@@ -224,6 +224,25 @@ $$
 $$
 W
   ====
+  - [[Page~241 #8: (4)聆]]
+    ==
+    - To try sounds, to hear, to pay attention to;
+    - to follow, to obey;
+    - _tak(7) (4)ling (1)ts(')ing f(u/)i(3)_
+        [[dak1 ling4 cing1 fui3]]
+        I shall be happy to hear your clear instruction---a polite phrase;
+    - _sho(3) (1)k(u:) (4)ling (4)ling_
+        [[so3 geoi1 ling4 ling4]],
+        to understand readily.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #1: (4)菱]]
     ==
     - An aquatic vegetable, the _(4)ling kok(8)_ [[ling4 gok3]]
