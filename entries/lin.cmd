@@ -291,3 +291,44 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~239 #7: 練(6)]]
+    ==
+    - To boil silk, and to soften its harshness;
+    - to experiment upon, to learn by practice, to drill;
+    - habituated to;
+    - to select, to choose;
+    - white, a splendent white;
+    - a piece of silk;
+    - _l(i/)n(6) ts(a/)p(9)_
+        [[lin6 zaap6]]
+        to learn to do a thing;
+    - _l(i/)n(6) shuk(9) tik(7) (1)sz'_
+        [[lin6 suk6 dik1 si1]]
+        dressed raw silk;
+    - _l(i/)n(6) ~~(1)shang~~ ``(1)sh(a/)ng`` (i/)(3)_
+        [[lin6 saang1 ji3]]
+        to learn business;
+    - _k(o\)m(3) (5)l(o\) l(i/)n(6)_
+        [[gam3 lou5 lin6]]
+        very well skilled in;
+    - _l(i/)n(6) tak(7) k(o\)m(3) w(a/)i(6)_
+        [[lin6 dak1 gam3 waai6]]
+        quite spoiled by bad habits;
+    - _l(i/)n(6) (4)'m (1)tsing_
+        [[lin6 m4 zing1]],
+        does not become skilled in;
+    - _l(i/)n(6) (1)(i/)_
+        [[lin6 ji1]],
+        mourning for thirteen months;
+    - _(2)shui l(i/)n(6)_
+        [[seoi2 lin6]]
+        the water police.
+    ==
+  ====
+$$
+##>
