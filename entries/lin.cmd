@@ -158,6 +158,34 @@ $$
 $$
 W
   ====
+  - [[Page~239 #2: (4)鏈]]
+    ==
+    - Unrefined lead or tin;
+    - a chain;
+    - _(2)so (4)l(i/)n_
+        [[so2 lin4-2]]
+        a lock and chain;
+    - _(1)pi(u/) (4)l(i/)n_
+        [[biu1 lin4-2]],
+        a watch-chain;
+    - _(5)sh(e/)ung (4)l(i/)n_
+        [[soeng5 lin4-2]],
+        to wind up [a clock];
+    - _~~(4)hang~~ ``(4)h(a/)ng`` (5)m(u/)n (4)l(i/)n_
+        [[haang4 mun5 lin4-2]]
+        [the watch] is run down;
+    - _kwai(6) (4)l(i/)n_
+        [[gwai6 lin4-2]],
+        to kneel on chains---a torture.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #8: 輦(6) _L(i/)m(6)_ (lim6); here normalised to _(5)L(i/)n_ (lin5)]]
     ==
     - A barrow or hand carriage drawn by men;
