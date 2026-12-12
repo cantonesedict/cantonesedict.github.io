@@ -168,6 +168,19 @@ $$
 $$
 W
   ====
+  - [[Page~241 #7: (4)瓴]]
+    ==
+    - A long necked jar or amphora, with small ears;
+    - concave tiles used on roofs.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #6: (4)稜]]
     ==
     - An angle, a corner;
