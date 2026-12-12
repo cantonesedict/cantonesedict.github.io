@@ -332,3 +332,41 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~239 #8: 鍊(6)]]
+    ==
+    - To smelt ores of metals;
+    - to refine;
+    - to forge;
+    - wrought;
+    - to work upon thoroughly, applied to the mutual action of the five elements;
+    - to discipline, to test by trial;
+    - experienced, matured, exercised, disciplined, expert, practiced;
+    - a chain;
+    - _p(a/)k(8) l(i/)n(6)_
+        [[baak3 lin6]]
+        thoroughly refined;
+    - _(1)sau l(i/)n(6)_
+        [[sau1 lin6]]
+        becoming religious;
+        the religious;
+    - _l(i/)n(6) Fat(9)_
+        [[lin6 fat6]]
+        Budhists;
+    - _l(i/)n(6) (1)tsing_
+        [[lin6 zing1]],
+        perfect;
+    - _(4)ch(')ui l(i/)n(6)_
+        [[ceoi4 lin6]]
+        well hammered or wrought, as iron;
+    - _l(i/)n(6) (2)t(')(o\) (1)shang muk(9)_
+        [[lin6 tou2 sang1 muk6]]
+        earth produces wood when matured.
+    ==
+  ====
+$$
+##>
