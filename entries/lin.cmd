@@ -186,6 +186,20 @@ $$
 $$
 W
   ====
+  - [[Page~239 #3: (4)鰱]]
+    ==
+    - A species of carp, _(|_the_ Abramis bramula?)_
+      called _(1)p(i/)n (4)(u:)_ [[bin1 jyu4]], or broad-fish,
+      at Canton.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~238 #8: 輦(6) _L(i/)m(6)_ (lim6); here normalised to _(5)L(i/)n_ (lin5)]]
     ==
     - A barrow or hand carriage drawn by men;
