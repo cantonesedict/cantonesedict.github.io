@@ -626,6 +626,20 @@ $$
 $$
 W
   ====
+  - [[Page~242 #6: (5)袊]]
+    ==
+    - The inside of a dress;
+    - a bridal dress;
+    - a band or neck cloth.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~242 before #4: (4)鯪]]
     --
     (The two next [[鯪, 領]] are often pronounced _leng_ [[leng]].)
