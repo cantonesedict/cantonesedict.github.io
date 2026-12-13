@@ -797,3 +797,42 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~243 #2: 另(6)]]
+    ==
+    - Dwelling or being apart, separate, distinct;
+    - alone, particular;
+    - another, besides, furthermore;
+    - to divide in two;
+    - _ling(6) tsz'(6)_
+        [[ling6 zi6]]
+        by itself;
+    - _(5)k(')(u:) ling(6) tsz'(6) h(u:)(3)_
+        [[keoi5 ling6 zi6 heoi3]]
+        he went by himself;
+    - _ling(6) (4)loi_
+        [[ling6 loi4]],
+        he came alone;
+    - _ling(6) ngoi(6)_
+        [[ling6 ngoi6]]
+        besides, exclusive of;
+    - _ling(6) (5)yau (2)k(i/) (1)to_
+        [[ling6 jau5 gei2 do1]],
+        how many more are there?
+    - _kok(8) ling(6) h(u:)(3) ts(o\)(6)_
+        [[gok3 ling6 heoi3 zou6]]
+        let each do his own work;
+    - _ling(6) yat(9)_
+        [[ling6 jat6]]
+        another day;
+    - _ling(6) (5)ng(a/)n (1)s(e/)ung (1)hon_
+        [[ling6 ngaan5 soeng1 hon1]],
+        to look at amazedly.
+    ==
+  ====
+$$
+##>
