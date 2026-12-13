@@ -79,4 +79,34 @@ W
 $$
 ##>
 
+<##
+$$
+W
+  ====
+  - [[Page~244 #8: (4)寮]]
+    ==
+    - Interchanged with the last [[僚]]
+      in the sense of a fellow-officer, a fellow-student;
+    - a small window;
+    - to study at the same window or room;
+    - a cabin, a shanty, a hut made of thatch and boards;
+    - a stall;
+    - dwellings put on boats;
+    - _t(a/)p(8) yat(7) (1)k(a/)n (4)li(u/)_
+        [[daap3 jat1 gaan1 liu4]],
+        put up a hovel;
+    - _t(a/)n(6) (1)k(a/) (4)li(u/)_
+        [[daan6 gaa1 liu4]],
+        thatched hovels occupied by tanka boat people on the river side;
+    - _(2)shui (4)li(u/)_
+        [[seoi2 liu4]],
+        aquatic peddling-shops;
+    - _(1)ch(')(e/)ung (4)li(u/)_
+        [[coeng1 liu4]],
+        a brothel.
+    ==
+  ====
+$$
+##>
+
 <## TODO: $潦liu4-2 (潦草) ##>
