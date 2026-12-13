@@ -83,6 +83,22 @@ $$
 $$
 W
   ====
+  - [[Page~245 #1: (4)嘹]]
+    ==
+    - The voice of a creature;
+    - _(4)li(u/) l(e/)ung(6)_
+        [[liu4 loeng6]]
+        to listen to distant cries;
+        the cry of pain.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~244 #8: (4)寮]]
     ==
     - Interchanged with the last [[僚]]
