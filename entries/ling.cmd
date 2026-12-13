@@ -746,3 +746,54 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+H
+W
+  ====
+  - [[Page~243 #1: 令(6)]]
+    ==
+    - Law, rule, orders;
+    - to enjoin upon, to warn, to prohibit, to command;
+    - to cause;
+    - a cause of, to oblige to do, to occasion;
+    - a period of time;
+    - good, excellent, worthy of regard;
+    - and hence, in direct address, your, your honored;
+    - _ling(6) (1)ts(u:)n_
+        [[ling6 zyun1]],
+        your father;
+    - _ling(6) (4)t(')ong_
+        [[ling6 tong4]],
+        your mother;
+    - _ling(6) ching(3)_
+        [[ling6 zing3]]
+        your wife;
+    - _ling(6) shuk(7)_
+        [[ling6 suk1]]
+        your respected uncle;
+    - _ch(')ik(7) ling(6)_
+        [[cik1 ling6]]
+        an imperial order;
+    - _(4)(i/)m ling(6)_
+        [[jim4 ling6]]
+        the stringent laws;
+        also, to govern strictly;
+    - _(4)sh(i/) ling(6)_
+        [[si4 ling6]]
+        divisions of time, times and seasons;
+    - _ling(6) ts(i/)n(3)_
+        [[ling6 zin3]]
+        a triangular warrant issued to a patrol,
+        a flag stuck in the ears of criminals;
+    - _ling(6) (4)yan (1)shang h(i/)(3)_
+        [[ling6 jan4 sang1 hei3]]
+        it will make people angry;
+    - _ling(6) (5)k(')(u:) (4)loi_
+        [[ling6 keoi5 loi4]],
+        cause him to come, bring him here.
+    ==
+  ====
+$$
+##>
