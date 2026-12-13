@@ -240,6 +240,22 @@ $$
 $$
 W
   ====
+  - [[Page~722 #2: (4)羚(4)麢]]
+    ==
+    - A mountain sheep;
+    - an argali or chamois, whose horns are used for medicine;
+    - _(4)ling (4)y(e/)ung kok(8)_
+        [[ling4 joeng4 gok3]]
+        chamois horns.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #11: (4)翎]]
     ==
     - Feathers or wings, plumes;
