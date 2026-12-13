@@ -24,6 +24,30 @@ OrdinaryDictionaryReplacement: #.properties-override
 
 <##
 $$
+W
+  ====
+  - [[Page~722 #1: _(1)Ling_ (ling1) or _(1)Leng_ (leng1).; here assigned to {𫫿=⿰口鈴}]]
+    --
+    A colloquial word.
+    --
+    ==
+    - A fender on ships;
+    - a buffer;
+    - _(1)t(')o (1)leng_
+        [[to1 leng1]],
+        hang the fender;
+    - _(5)k(')(u:) hai(6) (1)t(')o (1)leng_
+        [[keoi5 hai6 to1 leng1]],
+        he is a hanger-on or an extra hand.
+    ==
+  ====
+$$
+##>
+
+<## TODO: ${𡃁=⿰口靚}leng1 ##>
+
+<##
+$$
 V
   ==
   - leng6 (per Williams)
