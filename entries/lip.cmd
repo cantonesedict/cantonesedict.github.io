@@ -43,3 +43,28 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~243 #4: 獵(9)]]
+    ==
+    - To hunt wild animals;
+    - the chase, gunning, fowling, hunting, hawking;
+    - to pursue earnestly, to get with difficulty, to experience;
+    - to move, to shake;
+    - to bring together, to hunt up;
+    - _(2)t(a/) l(i/)p(9)_
+        [[daa2 lip6]]
+        hunting;
+    - _fong(3) l(i/)p(9)_
+        [[fong3 lip6]]
+        to go a gunning or hawking;
+    - _l(i/)p(9) (2)kau_
+        [[lip6 gau2]],
+        a hunting dog---must die on the hills.
+    ==
+  ====
+$$
+##>
