@@ -99,6 +99,30 @@ $$
 $$
 W
   ====
+  - [[Page~245 #3: (4)嫽]]
+    ==
+    - To dally, to trifle, to play with;
+    - good-looking;---in which senses it is like the next [[撩]];
+    - _(5)mai (4)li(u/) (5)k(')(u:)_
+        [[mai5 liu4 keoi5]],
+        don't play with him;
+    - _(4)li(u/) (1)ti(u/)_
+        [[liu4 diu1]],
+        playful, boisterous;
+    - _(4)li(u/) (4)shun kw(a/)(3) (2)ch(')(i/)_
+        [[liu4 seon4 gwaa3 ci2]],
+        to bother one, bothering;
+    - a maternal grandmother is called _(4)li(u/) (4)li(u/)_ [[liu4 liu4]]
+      (or _(4)l(a/)u (4)l(a/)u_ [[laau4 laau4]]), at Peking [[北京]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~244 #8: (4)寮]]
     ==
     - Interchanged with the last [[僚]]
