@@ -78,3 +78,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~243 #6: ::~~{？=⿰𧾷⿳巛囚⿵𠘨氺}~~``躐``(9)::]]
+    ==
+    - To stride or pass over, to leap over;
+    - to overstep, to go out of the way;
+    - to tread, to stumble;
+    - _pat(7) (4)nang l(i/)p(9) (2)tang_
+        [[bat1 nang4 lip6 dang2]],
+        must not override, can not overstep the regular order.
+    ==
+  ====
+$$
+##>
