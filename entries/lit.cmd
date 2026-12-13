@@ -116,3 +116,32 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~244 #4: 烈(9)]]
+    ==
+    - Raging fire, burning, ardent, hot;
+    - impetuous, energetic, daring, enthusiastic;
+    - irritable, fierce, cruel;
+    - high principled adherence to virtue,
+      meritorious, excellent, eminent, dignified, majestic, imposing;
+    - _k(o\)m(3) l(i/)t(9) sing(3)_
+        [[gam3 lit6 sing3]]
+        very fierce;
+    - _l(i/)t(9) (5)n(u:)_
+        [[lit6 neoi5]],
+        a chaste woman;
+    - _l(i/)t(9) l(i/)t(9)_
+        [[lit6 lit6]]
+        mournful;
+        imposing, as mountains;
+    - _l(i/)t(9) sz'(6)_
+        [[lit6 si6]]
+        a patriot.
+    ==
+  ====
+$$
+##>
