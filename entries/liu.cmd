@@ -125,4 +125,20 @@ W
 $$
 ##>
 
+<##
+$$
+W
+  ====
+  - [[Page~245 #2: (4)憭]]
+    ==
+    - Clever, smart, discriminating;
+    - to reflect upon, to examine into; <# TODO: $憭liu5 #>
+    - _(4)li(u/) lut(9)_
+        [[liu4 leot6]]
+        struck with alarm.
+    ==
+  ====
+$$
+##>
+
 <## TODO: $潦liu4-2 (潦草) ##>
