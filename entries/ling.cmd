@@ -626,6 +626,36 @@ $$
 $$
 W
   ====
+  - [[Page~242 #7: (5)嶺]]
+    ==
+    - A break or pass in a mountain, where a road passes;
+    - a road over a peak;
+    - a ridge or chain of mountains;
+    - _(5)ling (4)t(')au_
+        [[ling5 tau4]],
+        a peak, a high summit;
+    - _(4)M(u/)i (5)ling_
+        [[mui4 ling5]],
+        the Plum ridge or Meiling [[梅嶺]],
+        in the north of Kw(a/)ngtung [[廣東]];
+    - _(5)ling (4)n(a/)m_
+        [[ling5 naam4]],
+        "South of the Ridge," _i.~e._ Kw(a/)ngtung [[廣東]] and Kw(a/)ngs(i/) [[廣西]];
+    - _(1)sh(a/)n (5)ling_
+        [[saan1 ling5]],
+        hills and mountains;
+    - _(4)hang t(o\)(3) ts(u:)t(9) (4)lung (5)ling_
+        [[hang4 dou3 zyut6 lung4 ling5]],
+        got to the jumping-off place, no way to turn.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~242 #6: (5)袊]]
     ==
     - The inside of a dress;
