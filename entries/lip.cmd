@@ -95,3 +95,27 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+A
+  ==
+  ==
+W
+  ====
+  - [[Page~243 #7: 鬛(9); here normalised to 鬣]]
+    ==
+    - Bristles of a hog, a horse's mane;
+    - stiff hair on the head of an animal;
+    - bristly, stiff;
+    - long pectorals or cirri of a fish;
+    - _(1)kong l(i/)p(9)_
+        [[gong1 lip6]]
+        a hog;
+    - _(4)ch(')(e/)ung l(i/)p(9)_
+        [[coeng4 lip6]]
+        a long beard.
+    ==
+  ====
+$$
+##>
