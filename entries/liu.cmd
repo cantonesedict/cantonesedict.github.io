@@ -165,4 +165,51 @@ W
 $$
 ##>
 
+<##
+$$
+W
+  ====
+  - [[Page~245 #4: (4)撩]]
+    ==
+    - To take hold of, to pull about, to wield or manage a thing;
+    - to regulate;
+    - to provoke, to incite to evil, to seduce or lead into evil;
+    - to play with;
+    - _h(o\)(3) (4)li(u/) (4)yan_
+        [[hou3 liu4 jan4]],
+        playful, he likes to sport;
+    - _(4)li(u/) lung(6)_
+        [[liu4 lung6]]
+        to move about, to lay many plans.
+    ==
+    --
+    Read _(2)li(u/)_ [[liu2]], a colloquial word;
+    --
+    ==
+    - to stir up, to brush away;
+    - to brush lightly, to tickle, to move along gently;
+    - _(2)p(i/) chuk(7) (2)li(u/) (5)k(')(u:)_
+        [[bei2 zuk1 liu2 keoi5]],
+        take it off with a bamboo;
+    - _(2)li(u/) chuk(7) ts(i/)t(8)_
+        [[liu2 zuk1 zit3]]
+        to entice crickets;
+    - _(2)li(u/) (5)(i/)_
+        [[liu2 ji5]],
+        to brush the ears, as barbers do;
+        to tickle the ears;
+    - _(2)li(u/) (2)h(i/) (2)fo_
+        [[liu2 hei2 fo2]],
+        poke the fire;
+    - _(2)li(u/) (2)seng (5)k(')(u:)_
+        [[liu2 seng2 keoi5]],
+        tickle him to wake up;
+    - _(2)li(u/) (2)h(i/) (5)k(')(u:) (1)nau_
+        [[liu2 hei2 keoi5 nau1]],
+        to touch him will make him cross.
+    ==
+  ====
+$$
+##>
+
 <## TODO: $潦liu4-2 (潦草) ##>
