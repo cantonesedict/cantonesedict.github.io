@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zing
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-13
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -1962,6 +1962,11 @@ F
   ==
 W
   ====
+  - [[Page~243 #3: 靚(6) _Ling(6)_ (ling6); here corrected to _Tsing(6)_ (zing6)]]
+    ==
+    - To adorn, to prink up, to paint the face;
+    - [[...]].
+    ==
   - [[Page~577 #2: 靚(6)]]
     --
     [[...]]
@@ -1982,6 +1987,7 @@ W
 S
   ==
   - $靚leng3 (TODO)
+  - $靚ling3 (TODO)
   ==
 $$
 

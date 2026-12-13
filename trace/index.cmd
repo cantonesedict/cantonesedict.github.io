@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Trace of Williams entries
-* %date-modified --> 2026-12-06
+* %date-modified --> 2026-12-13
 * %copyright-prior-years -->
 * %meta-description --> trace of Williams (1856) entries
 
@@ -11174,6 +11174,16 @@ OrdinaryDictionaryReplacement: #.properties-override
       <nav class="sideways">
       ==
       - $螭ci1
+      ==
+      </nav>
+  //
+    ,{r=1} Page~243
+    ,{#page-243-entry-3} #3
+    ,{.williams} 靚(6)
+    ,
+      <nav class="sideways">
+      ==
+      - $靚zing6
       ==
       </nav>
   //
