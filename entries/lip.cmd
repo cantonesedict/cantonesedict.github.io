@@ -40,6 +40,16 @@ W
         [[laap6 laap6 zaap6 zaap6]]
         mixed up, heterogenous, disorderly.
     ==
+  - [[Page~243 #5: 擸(9)]]
+    ==
+    - To smooth down, to straighten out, to take hold and arrange;
+    - _l(i/)p(9) (1)s(o\)_
+        [[lip6 sou1]],
+        to stroke the beard;
+    - _l(i/)p(9) t(i/)m(6) (5)k(')(u:)_
+        [[lip6 dim6 keoi5]],
+        put them straight.
+    ==
   ====
 $$
 ##>
