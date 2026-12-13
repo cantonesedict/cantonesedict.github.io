@@ -557,3 +557,25 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~242 #2: (4)齡]]
+    ==
+    - The front teeth;
+    - _met._ the age, years;
+    - _mi(u/)(6) (4)ling_
+        [[miu6 ling4]],
+        young, under age;
+    - _(1)h(a/) (4)ling_
+        [[haa1 ling4]],
+        old, grayhaired;
+    - _shau(6) (4)ling_
+        [[sau6 ling4]],
+        a sexagenary.
+    ==
+  ====
+$$
+##>
