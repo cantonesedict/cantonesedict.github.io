@@ -621,3 +621,84 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~242 before #4: (4)鯪]]
+    --
+    (The two next [[鯪, 領]] are often pronounced _leng_ [[leng]].)
+    --
+  - [[Page~242 #5: (5)領]]
+    ==
+    - The throat;
+    - the collar of a garment, a neck ribbon or collar;
+    - a classifier of upper garments;
+    - to manage, to govern, to direct, to attend to;
+    - to receive from, to take;
+    - to take charge of;
+    - to record;
+    - _(1)fung (5)leng_
+        [[fung1 leng5]],
+        a throat band;
+    - _yat(7) (5)leng (5)m(a/) ~~kw(a/)(3)~~ ``(2)kw(')(a/)``_
+        [[jat1 leng5 maa5 kwaa2]]
+        one pelisse;
+    - _(5)ling shau(6)_
+        [[ling5 sau6]]
+        to receive;
+    - _(5)ling ts(e/)(6)_
+        [[ling5 ze6]]
+        received with thanks---a reply to a present;
+    - _(5)ling k(a/)u(3)_
+        [[ling5 gaau3]]
+        to receive instruction, to wait on one;
+    - _tsuk(7) (5)ling_
+        [[zuk1 ling5]],
+        I've taken enough;
+    - _(5)ling ming(6)_
+        [[ling5 ming6]]
+        to receive orders;
+        to assent to a request---(these three are polite phrases);
+    - _(1)sam (5)ling_
+        [[sam1 ling5]],
+        deeply indebted for;
+    - _(4)'m (2)k(o\)m (5)ling_
+        [[m4 gam2 ling5]],
+        can not think of taking;
+    - _(5)ling tsau(6)_
+        [[ling5 zau6]]
+        "collar and sleeve," a leader, a headman;
+    - _(5)ling ch(')ut(7) (4)loi_
+        [[ling5 ceot1 loi4]],
+        to take away, to go and receive;
+    - _(1)sham (5)ling_
+        [[sam1 ling5]],
+        exceedingly obliged;
+    - _tso(3) (5)ling_
+        [[zo3 ling5]],
+        an officer over 150~Bannermen,
+        a sort of under-resident in the colonies;
+    - _yat(7) (1)p(u/)i (5)ling lok(9)_
+        [[jat1 bui1 ling5 lok6]]
+        to assent to everything, to promise readily;
+    - _t(a/)i(3) (5)ling_
+        [[daai3 ling5]],
+        to command, to head;
+    - _t(a/)i(3) (5)ling (5)yan k(i/)n(3)_
+        [[daai3 ling5 jan5 gin3]]
+        to introduce at court;
+    - _(5)ling (2)sai (5)lai_
+        [[ling5 sai2 lai5]],
+        to be baptized;
+    - _(5)ling sz'(6) (1)k(u/)n_
+        [[ling5 si6-2 gun1]],
+        an officer who receives orders, a consul;
+    - _(2)shau (5)ling_
+        [[sau2 ling5]],
+        a head officer of any kind.
+    ==
+  ====
+$$
+##>
