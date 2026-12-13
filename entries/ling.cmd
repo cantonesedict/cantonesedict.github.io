@@ -556,6 +556,32 @@ $$
 $$
 W
   ====
+  - [[Page~242 before #4: (4)鯪]]
+    --
+    (The two next [[鯪, 領]] are often pronounced _leng_ [[leng]].)
+    --
+  - [[Page~242 #4: (4)鯪]]
+    ==
+    - A species of carp, the leuciscus or dace;
+    - _(2)t(')(o\) (4)leng (4)(u:)_
+        [[tou2 leng4 jyu4]],
+        a common kind (the _Leuciscus molitorella)_, reared in ponds;
+    - _(4)wong (5)m(i/) (4)leng_
+        [[wong4 mei5 leng4]],
+        yellow tailed dace _(L.~xanthurus);_
+    - _(4)ling (4)l(i/)_
+        [[ling4 lei4]],
+        the pangolin, which the Chinese suppose to be transformed from a fish,
+        and to grow as large as a kraken.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~242 #1: (4)鴒]]
     ==
     - A little bird;
