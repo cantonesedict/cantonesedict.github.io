@@ -535,3 +535,25 @@ W
   ======
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~242 #1: (4)鴒]]
+    ==
+    - A little bird;
+    - _tsik(7) (4)ling_
+        [[zik1 ling4]],
+        the wagtail;
+        some describe it like a kind of titmouse;
+    - _p(a/)k(8) (4)ling_
+        [[baak3 ling4]],
+        a singing lark;
+    - _kok(8) (4)ling_
+        [[gok3 ling4]],
+        a crested lark.
+    ==
+  ====
+$$
+##>
