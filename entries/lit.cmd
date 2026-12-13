@@ -145,3 +145,41 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+V
+  ==
+  - lit3 (vernacular)
+  ==
+W
+  ====
+  - [[Page~244 #5: 裂(9)]]
+    ==
+    - Remnants, cuttings of silk;
+    - to tear, to crack open, to split, to rive, to rend or tear in two;
+    - _tsz'(6) (2)k(i/) l(i/)t(9)_
+        [[zi6 gei2 lit6]]
+        split or cracked of itself;
+    - _p(')o(3) l(i/)t(9)_
+        [[po3 lit6]]
+        to tear open;
+    - _ts(o\)(6) pik(7) l(i/)t(9)_
+        [[zou6 bik1 lit6]]
+        vein it irregularly, as cracked chinaware;
+    - _l(i/)t(9) (1)hoi (1)sh(a/)m_
+        [[lit6 hoi1 saam1]],
+        torn clothes;
+    - _(2)t(a/) l(i/)t(9)_
+        [[daa2 lit6]]
+        to shiver, to break;
+    - _yat(7) (4)t(')i(u/) l(i/)t(9) (2)hau_
+        [[jat1 tiu4 lit6 hau2]],
+        a crack;
+    - _pik(7) l(i/)t(9) (4)ts(')ong (4)m(u/)i_
+        [[bik1 lit6 cong4 mui4]],
+        made in an angular manner, irregular, like fancy windows.
+    ==
+  ====
+$$
+##>
