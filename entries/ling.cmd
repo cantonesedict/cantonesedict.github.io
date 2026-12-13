@@ -116,6 +116,22 @@ $$
 $$
 W
   ====
+  - [[Page~242 #3: (4)囹]]
+    ==
+    - A prison;
+    - a place inclosed by rails;
+    - _(4)ling (5)(u:)_
+        [[ling4 jyu5]],
+        a jail.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~240 #7: (4)棱(4)楞]]
     --
     Interchanged with the last [[稜]].
