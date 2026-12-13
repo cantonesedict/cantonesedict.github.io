@@ -107,3 +107,24 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~243 #8: ::~~{？=⿰魚⿳巛𠔿⿵𠘨⿻二丨}~~``鱲``(9):: _L(i/)p(9)_ (lip6); _L(a/)p(9)_ implied by variational note]]
+    ==
+    - A name for many fishes like the perch, with spinous dorsals;
+    - _(4)(u:)n (4)shun l(i/)p(9)_
+        [[jyun4 seon4 lip6]]
+        the soft-lipped perch (the _Pristipoma grammopœcilum);_
+    - _(1)kam (1)sz' l(i/)p(9)_
+        [[gam1 si1 lip6]]
+        the common kind`` ``_(Chrysophrys cardinalis)_.
+    ==
+    --
+    Often pronounced _l(a/)p_ [[laap]].
+    --
+  ====
+$$
+##>
