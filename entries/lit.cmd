@@ -63,3 +63,37 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~244 #2: 列(9)]]
+    ==
+    - To separate, to distinguish, to dispose properly,
+      to arrange in order or spread out according to rule;
+    - to state in order;
+    - a rank, series, order;
+    - files of soldiers;
+    - _(1)hoi l(i/)t(9) (4)ming p(a/)k(9)_
+        [[hoi1 lit6 ming4 baak6]]
+        to write out clearly and properly, as a bill;
+    - _(2)p(a/)i l(i/)t(9)_
+        [[baai2 lit6]]
+        to set in order;
+    - _pat(7) (2)k(u/) pat(7) (4)shing l(i/)t(9)_
+        [[bat1 gu2 bat1 sing4 lit6]]
+        without beating the drums, the ranks can not be formed;
+    - _l(i/)t(9) kwok(8)_
+        [[lit6 gwok3]]
+        the several states, a name given the feudal states of China, B.~C.~300--225;
+    - _l(i/)t(9) wai(6)_
+        [[lit6 wai6-2]]
+        you, gentlemen---used in direct address;
+    - _l(i/)t(9) chan(6)_
+        [[lit6 zan6]]
+        troops, in ranks.
+    ==
+  ====
+$$
+##>
