@@ -363,7 +363,7 @@ W
     - some say a grasshopper;
     - _(1)ts(')ing (4)ling_
         [[cing1 ling4]],
-        dragonflies _(Libellulidæ)_, which have many local names.
+        dragonflies _(~~Libellulidœ~~ ``Libellulidæ``)_, which have many local names.
     ==
   ====
 $$

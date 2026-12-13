@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zung
-* %date-modified --> 2026-11-03
+* %date-modified --> 2026-12-13
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -403,7 +403,7 @@ W
   ====
   - [[Page~606 #4: (1)棕(1)椶]]
     ==
-    - A kind of gomuti palm, the _Chamœrops_ [[Kangxi 椶: 栟櫚也 etc.]],
+    - A kind of gomuti palm, the _~~Chamœrops~~ ``Chamærops``_ [[Kangxi 椶: 栟櫚也 etc.]],
       whose bracts furnish coir for ropes, mats, &c.;
     - the coir from the _Borassus gomutus_;
     - a dark brown color, umber;
