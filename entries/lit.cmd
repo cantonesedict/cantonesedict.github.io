@@ -68,6 +68,25 @@ $$
 $$
 W
   ====
+  - [[Page~244 #3: 冽(9)]]
+    ==
+    - A cold air;
+    - cold, chilly;
+    - _(1)fung l(i/)t(9)_
+        [[fung1 lit6]]
+        a harsh wind;
+    - _(2)tseng l(i/)t(9) (4)hon (4)ts(')(u:)n_
+        [[zeng2 lit6 hon4 cyun4]],
+        cold wells and fountains.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~244 #2: 列(9)]]
     ==
     - To separate, to distinguish, to dispose properly,
