@@ -153,6 +153,19 @@ $$
 $$
 W
   ====
+  - [[Page~722 #3: (4)櫺]]
+    ==
+    - Wooden lattices or bars in windows;
+    - beams over doors, a plate under the eaves.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~241 #3: (4)淩]]
     ==
     - Interchanged with _(4)ling_ [[ling4]] 掕;
