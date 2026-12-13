@@ -47,4 +47,36 @@ W
 $$
 ##>
 
+<##
+$$
+W
+  ====
+  - [[Page~244 #7: ::~~(5)僚~~``(4)僚``::]]
+    ==
+    - A companion, a colleague, an associate;
+    - a fellow-officer;
+    - one of the same rank, an equal;
+    - same kind or class;
+    - to hold office and serve together;
+    - _(4)t(')ung (4)li(u/)_
+        [[tung4 liu4]],
+        comrades, of the same rank;
+    - _(1)k(u/)n (4)li(u/)_
+        [[gun1 liu4]],
+        a fellow-officer;
+        the magistrates;
+    - _yat(7) (4)li(u/) (4)yan_
+        [[jat1 liu4 jan4]],
+        a profession or class of men.
+    ==
+    --
+    Read _(5)li(u/)_ [[liu5]],
+    --
+    ==
+    - a good appearance, an easy manner.
+    ==
+  ====
+$$
+##>
+
 <## TODO: $潦liu4-2 (潦草) ##>
