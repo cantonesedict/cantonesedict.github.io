@@ -21,3 +21,26 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~244 #6: (1)蹘]]
+    ==
+    - To run;
+    - to go off, to clear out;
+    - to cross the legs;
+    - _(1)li(u/) (1)l(a/)_
+        [[liu1 laa1]],
+        begone! clear out!
+    - _(1)li(u/) l(a/)(3)_
+        [[liu1 laa3]]
+        he's gone;
+    - _(1)li(u/) h(u:)(3) (1)p(i/)n_
+        [[liu1 heoi3 bin1]],
+        where's he gone or fled?
+    ==
+  ====
+$$
+##>
