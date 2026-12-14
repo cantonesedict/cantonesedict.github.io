@@ -284,3 +284,27 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~245 #8: (4)遼]]
+    ==
+    - Remote, distant, far off;
+    - _(5)(u:)n (4)li(u/) (4)li(u/)_
+        [[jyun5 liu4 liu4]],
+        very far;
+    - _(4)ch(')(e/)ung (4)li(u/) (4)li(u/)_
+        [[coeng4 liu4 liu4]],
+        much too long;
+    - _(4)Li(u/) (1)tung_
+        [[liu4 dung1]],
+        the country of Li(a/)utung, now Shingking [[盛京]];
+    - _(4)Li(u/) (4)ho_
+        [[liu4 ho4]],
+        the River~Li(a/)u [[遼]] in Manchuria.
+    ==
+  ====
+$$
+##>
