@@ -256,3 +256,31 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~245 #7: (4)繚]]
+    ==
+    - To bind or wind around, to wrap up;
+    - gyves, fetters;
+    - to manage;
+    - _(4)li(u/) (2)nau_
+        [[liu4 nau2]],
+        to wind in a ball;
+    - _(4)li(u/) ~~(5)i(u/)~~ ``(2)i(u/)``_
+        [[liu4 jiu2]],
+        to saunter about, to pass around from one part to another,
+        as a crowd at a feast or show;
+    - _(4)li(u/) (1)sz'_
+        [[liu4 si1]]
+        bowlines on the leech of Chinese sails;
+    - _sung(3) (4)li(u/)_ [[sung3 liu4]]
+        or
+      _(4)m(a/)i (4)li(u/)_ [[maai4 liu4]],
+        slack off or haul in---the sail to the wind.
+    ==
+  ====
+$$
+##>
