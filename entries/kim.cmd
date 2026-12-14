@@ -165,7 +165,7 @@ W
     --
     ==
     - the name of a kind of silure _(Silurus sinensis?)_
-      common in the markets and tanks of Canton.
+      common in the markets and tanks of Canton [[廣州]].
     ==
   ====
 $$

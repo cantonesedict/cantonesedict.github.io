@@ -123,7 +123,7 @@ W
     - _(1)kung (1)sz'_
         [[gung1 si1]]
         a public company;
-        in Canton, the East India Company;
+        in Canton [[廣州]], the East India Company;
         a mercantile firm;
     - _(1)kung (1)sz' (4)n(i/)_
         [[gung1 si1 nei4]],

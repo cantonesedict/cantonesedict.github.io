@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zaap
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -104,7 +104,7 @@ W
         a contract for a purchase.
     ==
     --
-    The word _chop_, used in Canton is derived from this.
+    The word _chop_, used in Canton [[廣州]] is derived from this.
     --
   ====
 C

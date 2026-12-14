@@ -514,7 +514,7 @@ W
     - forms part of the name of many places in Shunteh hien [[順德縣]];
     - _T(a/)i(6) (4)wong k(a/)u(3)_
         [[daai6 wong4 gaau3]],
-        Macao Passage fort, near Canton.
+        Macao Passage fort, near Canton [[廣州]].
     ==
   ====
 $$

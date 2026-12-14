@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zek
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2024--
 
 %%%
@@ -609,7 +609,7 @@ W
     ==
   - [[Page~713 #1: 隻(8) _Chik(8)_ (zik3); here normalised to _Chek(8)_ (zek3)]]
     ==
-    - This character is constantly contracted to 只 in Canton.
+    - This character is constantly contracted to 只 in Canton [[廣州]].
     ==
   ====
 C

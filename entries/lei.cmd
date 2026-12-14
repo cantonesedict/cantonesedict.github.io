@@ -732,7 +732,7 @@ W
         [[soeng1 lei5]],
         a letter;
     - the _(1)kam (5)l(i/)_ [[gam1 lei5]], yellow carp,
-      is the most common at Canton;
+      is the most common at Canton [[廣州]];
     - _(5)l(i/) f(a/)(3) (4)lung_
         [[lei5 faa3 lung4]],
         the carp has become a dragon, _met._ rapid promotion in office.

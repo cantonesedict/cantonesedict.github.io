@@ -183,7 +183,7 @@ W
     - _~~(1)kau (1)kau~~ ``(1)k(')au (1)k(')au`` (1)sheng_
         [[kau1 kau1 seng1]],
         the noise of wrangling, coarse angry hootings;
-        the word "_cow-cow_," used in the Canton jargon for quarreling,
+        the word "_cow-cow_," used in the Canton [[廣州]] jargon for quarreling,
         is derived from this;
     - _(5)mai ~~(1)kau~~ ``(1)k(')au`` h(u:)(3)_
         [[mai5 kau1 heoi3]]

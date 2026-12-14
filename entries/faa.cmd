@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faa
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -137,7 +137,7 @@ W
         the United States;
     - _(1)f(a/) t(i/)(6)_
         [[faa1 dei6-2 花地]]
-        the Flower Gardens near Canton.
+        the Flower Gardens near Canton [[廣州]].
     ==
   ====
 C

@@ -186,7 +186,7 @@ W
         within the four seas, everywhere, the world;
     - _kwo(3) (2)hoi_
         [[gwo3 hoi2]],
-        to cross the river (at Canton);
+        to cross the river (at Canton [[廣州]]);
     - _ch(')ut(7) (2)hoi_
         [[ceot1 hoi2]],
         to voyage;

@@ -285,7 +285,7 @@ W
         careful;
     - _luk(9) mak(9) (4)k(')(u:)_
         [[luk6 mak6 keoi4]],
-        a large sewer passing through the new city at Canton.
+        a large sewer passing through the new city at Canton [[廣州]].
     ==
   ====
 $$

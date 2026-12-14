@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cou
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -747,7 +747,7 @@ W
     - Coarse rice [[Kangxi: 粗米未舂]]~~, paddy which has only been hulled, and not cleaned~~;
     - _ts(')(o\)(3) (5)mai (1)l(a/)n_
         [[cou3 mai5 laan1 糙米欄]],
-        Coarse Rice street, in Canton.
+        Coarse Rice street, in Canton [[廣州]].
     ==
   ====
 $$
@@ -1465,7 +1465,7 @@ W
   ====
 P
   ++
-  1. Used in 新造 (the name of a town in Canton).
+  1. Used in 新造 (the name of a town in Canton (Guangzhou)).
   ++
 E
   ====

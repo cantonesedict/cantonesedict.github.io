@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zi
-* %date-modified --> 2026-10-26
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -6165,7 +6165,7 @@ W
         I did it;
     - _tsz'(6) (O\)(3) ch(i/)(3) (4)sheng_
         [[zi6 ou3 zi3 seng4-2 自澳至城]],
-        from Macao to Canton;
+        from Macao to Canton [[廣州]];
     - _tsz'(6) (4)(i/)n_
         [[zi6 jin4 自然]],
         natural, spontaneous, self-existent;

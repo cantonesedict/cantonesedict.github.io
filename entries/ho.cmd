@@ -248,7 +248,7 @@ W
         the Milky Way;
     - _(4)ho pok(9) (2)sho_
         [[ho4 bok6 so2]],
-        an officer who regulates the boats at Canton
+        an officer who regulates the boats at Canton [[廣州]]
         (the word _hoppo_ is derived from this title);
     - _(4)ho t(')(o\)(3)_
         [[ho4 tou3]]

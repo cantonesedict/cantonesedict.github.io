@@ -161,10 +161,10 @@ W
         to publish everywhere;
     - _(2)Kwong (1)tung (4)sheng_
         [[gwong2 dung1 seng4]],
-        the city of Canton;
+        the city of Canton [[廣州]];
     - _(5)l(o\) (2)Kwong (1)tung_
         [[lou5 gwong2 dung1]],
-        an old resident of Canton;
+        an old resident of Canton [[廣州]];
     - _(5)L(e/)ung (2)Kwong_
         [[loeng5 gwong2]],
         the two Broad provinces;

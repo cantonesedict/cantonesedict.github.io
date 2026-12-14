@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> au
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -378,7 +378,7 @@ W
         [[baak6 au1 白鷗]]
       or _(4)h(a/)n (1)au_
         [[haan4 au1 閒鷗]],
-        a kind of gull found about Canton;
+        a kind of gull found about Canton [[廣州]];
     - _(1)sh(a/) (1)au_
         [[saa1 au1 沙鷗]],
         a white gull.

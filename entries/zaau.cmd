@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zaau
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -786,7 +786,7 @@ W
     ==
     --
     The ~~two~~ last of these characters [[~~棹,~~ 掉]]
-    ~~are~~ ``is`` improperly used in Canton for the first [[櫂]].
+    ~~are~~ ``is`` improperly used in Canton [[廣州]] for the first [[櫂]].
     --
   ====
 S

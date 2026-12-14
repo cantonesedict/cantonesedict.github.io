@@ -592,7 +592,7 @@ W
     - _chong(6) (a/)(3) (1)k(i/)_
         [[zong6 aa3 gei1]],
         to meet a devil, to see a foreigner;
-        the last are so called in Canton from their shrill voices.
+        the last are so called in Canton [[廣州]] from their shrill voices.
     ==
   ====
 $$

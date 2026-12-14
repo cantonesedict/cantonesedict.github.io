@@ -66,7 +66,7 @@ W
         odds and ends, overplus, surplus;
     - _(1)K(')(i/) (4)ling (4)k(')i(u/)_
         [[kei1 ling4 kiu4 畸零橋]],
-        a bridge in the New City at Canton.
+        a bridge in the New City at Canton [[廣州]].
     ==
   ====
 $$

@@ -766,7 +766,7 @@ W
         fraternal joy;
     - _(4)(i/) (4)wo_
         [[ji4 wo4]],
-        Delighted-harmony, the name of Howqua [[浩官]]'s hong [[行]] in Canton.
+        Delighted-harmony, the name of Howqua [[浩官]]'s hong [[行]] in Canton [[廣州]].
     ==
   ====
 $$

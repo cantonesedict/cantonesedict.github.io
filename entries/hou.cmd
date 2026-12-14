@@ -279,7 +279,7 @@ W
     - atoms, motes;
     - anything very minute, nothings;
     - in decimals, a hundredth;
-    - in Canton, a dime, or tenth of a dollar;
+    - in Canton [[廣州]], a dime, or tenth of a dollar;
     - _(1)fai (4)h(o\)_
         [[fai1 hou4]],
         to write;
@@ -319,7 +319,7 @@ W
         Second Bar below Whampoa [[黃埔]];
     - _(4)h(o\) (2)hau_
         [[hou4 hau2]],
-        the passage under the walls of Canton,
+        the passage under the walls of Canton [[廣州]],
         where the ditch enters the Old city;
     - _~~(1)tung~~ ``(1)t(')ung`` (4)h(o\)_
         [[tung1 hou4]],

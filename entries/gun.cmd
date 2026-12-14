@@ -113,7 +113,7 @@ W
         what is your name or office?
     - _~~(4)^Ting~~ ``(4)T(')ing`` (1)k(u/)n_
         [[ting4 gun1]],
-        Mr.~Ting, or Tingqua, as it is commonly called in Canton\
+        Mr.~Ting, or Tingqua, as it is commonly called in Canton [[廣州]]\
         ---the change to _qua_ is derived from _~~(1)kwⁿá~~ ``(1)kwáⁿ``_,
            the pronunciation of _(1)k(u/)n_ at Amoy [[廈門]];
     - _(2)k(i/) (2)pan (1)k(u/)n_
@@ -258,7 +258,7 @@ W
     - to make known;
     - _(5)'Ng (1)S(i/)n k(u/)n(3)_
         [[ng5 sin1 gun3]]
-        the Five Genii monastery in Canton.
+        the Five Genii monastery in Canton [[廣州]].
     ==
   ====
 $$
@@ -413,7 +413,7 @@ W
         a governmental hall, the lodging of an officer;
     - _~~(u/)i(3)~~ ``(u/)i(6)`` (2)k(u/)n_
         [[wui6 gun2]],
-        a mercantile hall, often called in Canton, a consoo-house;
+        a mercantile hall, often called in Canton [[廣州]], a consoo-house;
     - _(1)sh(u:) (2)k(u/)n_
         [[syu1 gun2]],
         a college, a school;

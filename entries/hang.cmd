@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> hang
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -1146,7 +1146,7 @@ W
   - [[Page~74 #3: 荇(6)]]
     ==
     - An aquatic vegetable with a reddish leaf [[Kangxi: 接余也 etc.]];
-    - not found in Canton.
+    - not found in Canton [[廣州]].
     ==
   ====
 C

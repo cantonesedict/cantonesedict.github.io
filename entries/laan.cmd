@@ -67,7 +67,7 @@ W
         the salt-shrimp row;
     - _(4)Yau (1)l(a/)n (4)m(u/)n_
         [[jau4 laan1 mun4]],
-        the Oil-row Gate on the south of Canton, called the Petition Gate;
+        the Oil-row Gate on the south of Canton [[廣州]], called the Petition Gate;
     - _lok(9) (1)l(a/)n ~~h(u:)(6)~~ ``h(u:)(3)``_
         [[lok6 laan1 heoi3]]
         gone to the bazaar;

@@ -558,7 +558,7 @@ W
         or
       _(1)f(a/) (2)k(o\)m_ [[faa1 gam2]],
         a dusky green silure, the _Pimelodus guttatus_,
-        common in Canton in the spring months.
+        common in Canton [[廣州]] in the spring months.
     ==
   ====
 $$

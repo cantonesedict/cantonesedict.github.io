@@ -225,7 +225,7 @@ W
     - sometimes applied to some hanging chrysalides;
     - _(4)wong (1)sh(a/) (2)h(i/)n_
         [[wong4 saa1 hin2]],
-        a kind of Mytilus eaten at Canton;
+        a kind of Mytilus eaten at Canton [[廣州]];
     - _(2)h(i/)n yuk(9)_
         [[hin2 juk6]]
         shelled clams;

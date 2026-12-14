@@ -309,7 +309,7 @@ W
         a port, a mart, a spot where traders meet;
     - _(2)kong k(e/)uk(8) (4)sh(u:)n_
         [[gong2 goek3 syun4]],
-        ships from India are so called at Canton;
+        ships from India are so called at Canton [[廣州]];
     - _(2)p(u/)n (2)kong (4)sh(u:)n_
         [[bun2 gong2 syun4]],
         native junks;
@@ -503,7 +503,7 @@ W
         to erase, to draw a line through;
         also to fire at a picture of
         _(1)S(e/)ung kong(3) (4)shan_ [[soeng1 gong3 san4]],
-        a custom known at Canton in the month of October.
+        a custom known at Canton [[廣州]] in the month of October.
     ==
   ====
 $$

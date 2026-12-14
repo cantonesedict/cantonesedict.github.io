@@ -362,7 +362,7 @@ W
         to display rare things;
     - _(4)y(e/)ung (4)sheng p(a/)t(8) (2)king_
         [[joeng4 seng4 baat3 ging2]],
-        the eight lions of Canton;
+        the eight lions of Canton [[廣州]];
     - _(5)m(o\) (2)king_
         [[mou5 ging2]],
         has a bad face, disreputable;

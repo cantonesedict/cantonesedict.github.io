@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cung
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -1364,7 +1364,7 @@ W
         a wood, a grove, a place of concours;
     - _sz'(3) t(a/)i(6) (4)ts(')ung (4)lam_
         [[sei3 daai6 cung4 lam4 四大叢林]],
-        the four large Budhist temples in Canton;
+        the four large Budhist temples in Canton [[廣州]];
     - _(4)lam (5)l(o\) yap(9) (1)f(a/) (4)ts(')ung_
         [[lam4 lou5 jap6 faa1 cung4 臨老入花叢]],
         to become depraved when old.

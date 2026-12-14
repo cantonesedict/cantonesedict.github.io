@@ -59,7 +59,7 @@ W
         a tongue-scraper.
     ==
     --
-    _Kw(a/)t(8)_ [[gwaat3]] is used in Canton for a _quarter_,
+    _Kw(a/)t(8)_ [[gwaat3]] is used in Canton [[廣州]] for a _quarter_,
     in imitation of the English sound.
     --
   ====

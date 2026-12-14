@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> coeng
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -1162,7 +1162,7 @@ W
         to recite plays;
     - _ch(')(e/)ung(3) muk(9) (4)(u:)_
         [[coeng3 muk6 jyu4-2 唱木魚]],
-        to sing in the Canton dialect.
+        to sing in the Canton [[廣州]] dialect.
     ==
     --
     [[Otherwise, an alternative form of 暢 (for the Cantonese cash-breaking sense). **See $暢coeng3 for the canonical entry.**]]

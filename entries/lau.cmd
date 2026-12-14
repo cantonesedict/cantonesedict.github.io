@@ -309,7 +309,7 @@ W
         a belfry;
     - _(5)'Ng (4)ts(')ang (4)Lau_
         [[ng5 cang4 lau4]],
-        the Five-storied Pagoda in the city of Canton.
+        the Five-storied Pagoda in the city of Canton [[廣州]].
     ==
   ====
 $$

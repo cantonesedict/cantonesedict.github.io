@@ -481,7 +481,7 @@ W
   - [[Page~117 (1)咖 _(1)K(a/)_ (gaa1); here normalised to _K(a/)(3)_ (gaa3)]]
     ==
     - _~~(1)K(a/) (1)f(i/)~~ ``K(a/)(3) (1)f(e/)``_ [[gaa3 fe1 咖啡]],
-      the name given in Canton to coffee.
+      the name given in Canton [[廣州]] to coffee.
     ==
   ====
 C

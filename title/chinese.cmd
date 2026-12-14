@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Chinese Title Page: 《英華分韻撮要》
-* %date-modified --> 2026-10-14
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 * %meta-description --> Chinese title page
 
@@ -66,7 +66,7 @@ End of remarks.)
 
 {+++
 --
-(Literally, "Printed Chung-wo Hong of [the] City of Rams", i.e. in Canton.)
+(Literally, "Printed Chung-wo Hong of [the] City of Rams", i.e. in Canton (Guangzhou).)
 --
 +++}
 

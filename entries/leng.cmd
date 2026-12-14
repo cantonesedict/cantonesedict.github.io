@@ -83,7 +83,7 @@ W
     ==
   - [[Page~577 #2: 靚(6)]]
     --
-    Often pronounced _~~leng(6)~~ ``leng(3)``_ [[leng3]] in Canton.
+    Often pronounced _~~leng(6)~~ ``leng(3)``_ [[leng3]] in Canton [[廣州]].
     --
   ====
 $$

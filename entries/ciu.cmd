@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ciu
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -937,7 +937,7 @@ W
         to cut wood;
     - _(1)Sai (4)Ts(')i(u/)_
         [[sai1 ciu4 西樵]],
-        a hilly district southwest of Canton.
+        a hilly district southwest of Canton [[廣州]].
     ==
     --
     [[Otherwise, an alternative form of 譙. **See $譙ciu4 for the canonical entry.**]]

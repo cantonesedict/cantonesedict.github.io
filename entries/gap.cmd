@@ -61,7 +61,7 @@ W
         don't be in too much haste;
     - _kap(7) kap(7)_
         [[gap1 gap1]]
-        quick, _"chop-chop!"_---this word in the Canton jargon,
+        quick, _"chop-chop!"_---this word in the Canton [[廣州]] jargon,
         is corrupted from this phrase;
     - _kap(7) ching(3)_
         [[gap1 zing3]]
@@ -122,7 +122,7 @@ W
         a frog;
     - _k(o\)p(8) k(a/)i(3)_
         [[gap3 gaai3]]
-        a kind of gecko, brought to Canton as an aphrodisiac,
+        a kind of gecko, brought to Canton [[廣州]] as an aphrodisiac,
         and commonly thought to be a transformation of a swallow.
     ==
   ====

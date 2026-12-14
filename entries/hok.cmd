@@ -166,7 +166,7 @@ W
     - the name is applied to many of the waders;
     - _m(o\)(6) (2)shui hok(9)_
         [[mou6 seoi2 hok6-2]]
-        a gray stork, common at Canton;
+        a gray stork, common at Canton [[廣州]];
     - _~~p(a/)k(8)~~ ``p(a/)k(9)`` hok(9)_
         [[baak6 hok6-2]]
         a white egret, commonly eaten;

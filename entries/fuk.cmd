@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fuk
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -404,7 +404,7 @@ W
     ==
   - [[Page~63 #12: 蝮(7)]]
     ==
-    - An adder, cobra, or venemous serpent, called in Canton
+    - An adder, cobra, or venemous serpent, called in Canton [[廣州]]
       _~~f(a/)n(3)~~ ``f(a/)n(6)`` ~~(4)sh(i/)~~ ``(4)ch(')(i/)`` (4)t(')au_ [[faan6 ci4 tau4 飯匙頭]],
       or 'rice-spoon head;'
     - a locust before it flies [[Kangxi: 蝝蝮蜪, 蝗子未有翅者]];
@@ -1087,7 +1087,7 @@ W
       called _fuk(9) (4)ling_ [[fuk6 ling4 茯苓]]_;_
     - _(2)t(')(o\) fuk(9) (4)ling_
         [[tou2 fuk6 ling4 土茯苓]],
-        Canton China-root;
+        Canton [[廣州]] China-root;
     - _p(a/)k(9) fuk(9)_
         [[baak6 fuk6 白茯]]
         the Sz'chuen [[四川]] root;

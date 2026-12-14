@@ -215,7 +215,7 @@ W
     ==
     - A species of carp, _(|_the_ Abramis bramula?)_
       called _(1)p(i/)n (4)(u:)_ [[bin1 jyu4]], or broad-fish,
-      at Canton.
+      at Canton [[廣州]].
     ==
   ====
 $$
