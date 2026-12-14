@@ -63,7 +63,7 @@ W
     - _(4)ling (1)ting_
         [[ling4 ding1]],
         lonely, deserted;
-        the name of Lintin I.;
+        the name of Lintin~I.;
     - _(4)Ling (1)ting (4)y(e/)ung_
         [[ling4 ding1 joeng4]],
         Lintin Bay;

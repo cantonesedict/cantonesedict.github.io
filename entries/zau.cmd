@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zau
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -545,16 +545,16 @@ W
     - a place where men collect, a village [[Kangxi: 聚也人及鳥物所聚息之處也]];
     - _(4)ng(o\) (4)(u:) (1)chau_
         [[ngou4 jyu4 zau1 鰲魚洲]],
-        Whampoa I.;
+        Whampoa~I.;
     - _(4)ch(')(e/)ung (1)chau_
         [[coeng4 zau1 長洲]],
         Bamboo town;
     - _(2)kau (1)chau_
         [[gau2 zau1 九洲]],
-        the Nine Is. near Macao [[澳門]];
+        the Nine~Is. near Macao [[澳門]];
     - _(1)ts(')ing (1)chau_
         [[cing1 zau1 青洲]],
-        Green I. off Macao [[澳門]];
+        Green~I. off Macao [[澳門]];
     - _(1)sh(a/) (1)chau_
         [[saa1 zau1 沙洲]],
         sands, a sand-bank.

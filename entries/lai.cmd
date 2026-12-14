@@ -183,7 +183,7 @@ W
         the people, a multitude, all;
     - _(4)Lai (4)yan_
         [[lai4 jan4]],
-        tribes of aborigines in H(a/)in(a/)n [[海南]] I.
+        tribes of aborigines in H(a/)in(a/)n~I [[海南島]].
     ==
   ====
 $$
