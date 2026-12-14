@@ -213,3 +213,29 @@ $$
 ##>
 
 <## TODO: $潦liu4-2 (潦草) ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~245 #5: (4)燎]]
+    ==
+    - To burn, to blaze;
+    - to set on fire;
+    - to enlighten;
+    - an illumination;
+    - torches placed on stands to illuminate, a link, a faggot;
+    - brightness;
+    - _(4)m(u/)n (4)li(u/)_
+        [[mun4 liu4]],
+        a light at the door;
+    - _(4)li(u/) (1)san_
+        [[liu4 san1]],
+        faggots;
+    - _(4)li(u/) (4)(u:) (2)ch(i/) (2)ch(e/)ung_
+        [[liu4 jyu4 zi2 zoeng2]],
+        plain as pointing to the palm.
+    ==
+  ====
+$$
+##>
