@@ -6165,7 +6165,7 @@ W
         I did it;
     - _tsz'(6) (O\)(3) ch(i/)(3) (4)sheng_
         [[zi6 ou3 zi3 seng4-2 自澳至城]],
-        from Macao to Canton [[廣州]];
+        from Macao [[澳門]] to Canton [[廣州]];
     - _tsz'(6) (4)(i/)n_
         [[zi6 jin4 自然]],
         natural, spontaneous, self-existent;

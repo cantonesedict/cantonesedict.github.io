@@ -54,7 +54,7 @@ W
     ==
     - _(1)sh(a/) lek(9)_
         [[saa1 lek6]]
-        Macao Roads;
+        Macao [[澳門]] Roads;
     - _yat(7) lek(9) t(i/)(6)_
         [[jat1 lek6 dei6]]
         a heaped bed or row, as in a garden.

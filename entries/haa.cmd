@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> haa
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -1100,7 +1100,7 @@ W
         Amoy;
     - _Mong(6) h(a/)(6)_
         [[mong6 haa6 望廈]]
-        the village of W(a/)nghi(a/) near Macao.
+        the village of W(a/)nghi(a/) near Macao [[澳門]].
     ==
   ====
 P

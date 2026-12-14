@@ -726,7 +726,7 @@ W
     - _(1)kw(a/)n ch(a/)p(9)_
         [[gwaan1 zaap6 關閘]]
         to shut the gate;
-        the Barrier at Macao;
+        the Barrier at Macao [[澳門]];
     - _(2)shui ch(a/)p(9)_
         [[seoi2 zaap6 水閘]]
         a waste-weir, a mill-race or sluice with gates;

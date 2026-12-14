@@ -805,7 +805,7 @@ W
         to send a message;
     - _k(i/)(3) lok(9) (O\)(3)_
         [[gei3 lok6 ou3]]
-        send it down to Macao;
+        send it down to Macao [[澳門]];
     - _(2)ts(')eng k(i/)(3)_
         [[ceng2 gei3]]
         to give a thing in charge to forward.

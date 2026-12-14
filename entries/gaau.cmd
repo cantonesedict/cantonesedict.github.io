@@ -260,7 +260,7 @@ W
         a mermaid, which weeps pearls;
     - _(5)m(a/) (1)k(a/)u (4)long_
         [[maa5 gaau1 long4]],
-        mango-fish _(Polynemus)_, common at Macao;
+        mango-fish _(Polynemus)_, common at Macao [[澳門]];
     - _(1)k(a/)u k(a/)k(8)_
         [[gaau1 gaak3]]
         shagreen.
@@ -514,7 +514,7 @@ W
     - forms part of the name of many places in Shunteh hien [[順德縣]];
     - _T(a/)i(6) (4)wong k(a/)u(3)_
         [[daai6 wong4 gaau3]],
-        Macao Passage fort, near Canton [[廣州]].
+        Macao [[澳門]] Passage fort, near Canton [[廣州]].
     ==
   ====
 $$

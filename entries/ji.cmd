@@ -1483,7 +1483,7 @@ W
     - _(5)(i/) sz'(6) (4)t(')ing_
         [[ji5 si6 ting4]],
         a senate-chamber, a council-hall;
-        the Senate-house at Macao is so called;
+        the Senate-house at Macao [[澳門]] is so called;
     - _m(i/)n(6) (5)(i/)_
         [[min6 ji5]]
         to confer with one;

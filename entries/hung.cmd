@@ -564,7 +564,7 @@ W
         or
       _(1)t(')(i/)n kong(3)_ [[tin1 gong3]]
         the rainbow;
-    - called _p(')o(3) (4)p(')ung_ [[po3 pung4]] at Macao,
+    - called _p(')o(3) (4)p(')ung_ [[po3 pung4]] at Macao [[澳門]],
       because it splits the sky;
     - connected together.
     ==

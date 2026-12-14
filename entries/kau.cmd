@@ -455,7 +455,7 @@ W
   ====
   - [[Page~141 _K(')au(3)_ (kau3); here assigned to 詬]]
     ==
-    - A colloquial word, heard in Macao;
+    - A colloquial word, heard in Macao [[澳門]];
     - to cry, to wail or scream, as children do.
     ==
   ====
@@ -880,7 +880,7 @@ W
     ==
     - The tallow tree _(Stillingia sebifera)_,
       called _(1)(u/) (5)k(')au muk(9)_ [[wu1 kau5 muk6]]_;_
-    - in Macao, this tree is known as
+    - in Macao [[澳門]], this tree is known as
       the _~~(4)^kung~~ ``(4)k(')ung`` sh(u:)(6)_ [[kung4 syu6]]_;_
     - _(1)(u/) (5)k(')au (4)yau_
         [[wu1 kau5 jau4]],
