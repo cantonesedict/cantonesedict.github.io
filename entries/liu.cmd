@@ -239,3 +239,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~245 #6: (4)療]]
+    ==
+    - To heal, to cure diseases;
+    - to stop an ailing;
+    - medical practice;
+    - _(4)li(u/) peng(6)_
+        [[liu4 beng6]]
+        to heal sickness.
+    ==
+  ====
+$$
+##>
