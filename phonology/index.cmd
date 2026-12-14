@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Cantonese phonology
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-14
 * %copyright-prior-years --> 2024--
 * %meta-description --> Cantonese phonology
 
@@ -28,10 +28,19 @@ OrdinaryDictionaryReplacement: #.no-black-serif-note
 </nav>
 
 --{.modern}
+By "Cantonese", I mean 廣府話,
+the language of the late imperial government-offices
+in Canton (Guangzhou), the capital of Kwong-tung (Guangdong).
+The term 廣府話 is, in my opinion,
+much preferable over the more commonly used names 廣東話 and 粵語
+(which allude too broadly to the entire province of Kwong-tung)
+and 廣州話 (which is too specific to the city of Canton).
+--
+--{.modern}
 The Cantonese phonology by which this dictionary has been organised
 is best described as modern (late 20th-century) Hong Kong Cantonese,
 although there will be instances where usages
-specific to Canton (Guangzhou) have been recorded,
+specific to Canton have been recorded,
 either because they appeared in Williams (1856),
 or because they are interesting in their own right.
 --
