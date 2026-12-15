@@ -477,3 +477,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~246 #4: (5)瞭]]
+    ==
+    - A clear, bright eye;
+    - good vision, clear sighted;
+    - to see afar.
+    ==
+  ====
+$$
+##>
