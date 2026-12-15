@@ -352,6 +352,22 @@ $$
 
 <##
 $$
+A
+  ==
+  - 膫
+  ==
+W
+  ====
+  - [[Page~246 #2: (4)膋]]
+    ==
+    - The fat around the intestines, the fat taken out of the bowels.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~245 #8: (4)遼]]
