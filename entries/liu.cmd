@@ -407,3 +407,73 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~246 #3: (5)了]]
+    ==
+    - Fixed, determined;
+    - intelligent, knowing;
+    - to, conclude, to bring to an end, to finish;
+    - finished, done, a sign of the past tense;
+    - much used in the court dialect,
+      for which _~~lok(9)~~ ``lok(8)``_ [[lok3]] is here used;
+    - before a verb, _(5)li(u/)_ [[liu5]] means
+      entirely, clearly, wholly, very;
+    - _(2)s(e/) (4)(u:)n (5)li(u/)_
+        [[se2 jyun4 liu5]],
+        written it all;
+    - _(2)sai (5)li(u/)_
+        [[sai2 liu5]],
+        washed;
+    - _m(i/)(6) (5)li(u/) sz'(6)_
+        [[mei6 liu5 si6]]
+        not yet finished the affair or job;
+    - _sz'(6) (4)'m tak(7) (5)li(u/)_
+        [[si6 m4 dak1 liu5]],
+        the matter can not be done;
+    - _shai(3) (4)'m tak(7) (5)li(u/)_
+        [[sai3 m4 dak1 liu5]],
+        strength unequal to it, impossible;
+    - _yat(7) muk(9) (5)li(u/) (4)(i/)n_
+        [[jat1 muk6 liu5 jin4]],
+        clearly understood at a glance;
+    - _(5)li(u/) pat(7) tak(7)_
+        [[liu5 bat1 dak1]]
+        very, exceedingly, unequaled;
+    - _(5)li(u/) pat(7) tak(7) k(o\)m(3) (5)l(a/)n_
+        [[liu5 bat1 dak1 gam3 laan5]],
+        incomparably lazy;
+    - _m(i/)(6) (i/)(6) (5)li(u/)_
+        [[mei6 ji6 liu5]],
+        not so easily done;
+    - _(5)li(u/) (1)ko_
+        [[liu5 go1]],
+        a black grackle;
+    - _(2)Hoi (4)n(a/)m (5)li(u/) (1)ko_
+        [[hoi2 naam4 liu5 go1]],
+        the wattled grackle or minor _(Eulabes indicus);_
+    - _(2)k(o\)m tsau(6) (5)li(u/)_
+        [[gam2 zau6 liu5]],
+        that's the end, now it is finished;
+    - _(5)li(u/) kuk(9)_
+        [[liu5 guk6]]
+        the matter is ended;
+    - _(1)ch(i/) t(o\)(6) (5)li(u/)_
+        [[zi1 dou6-3 liu5]],
+        We know it;
+    - _(5)li(u/) k(i/)n``(6)`` sz'(6)_
+        [[liu5 gin6 si6]]
+        the job is done;
+    - _(5)li(u/) pat(7) (2)ho (1)tong_
+        [[liu5 bat1 ho2 dong1]],
+        can not be borne, insupportable;
+    - _(5)m(o\) (5)li(u/) (4)k(')(i/)_
+        [[mou5 liu5 kei4]],
+        no end to his troubling.
+    ==
+  ====
+$$
+##>
