@@ -328,6 +328,32 @@ $$
 $$
 W
   ====
+  - [[Page~246 #1: (4)聊]]
+    ==
+    - A ringing in the ears;
+    - to wish, to depend on;
+    - a support;
+    - in which senses it is used with the last [[憀]];
+    - an initial particle, implying a diminution of, doubtful about,
+      careless about, anyhow, then;
+    - _(4)li(u/) (5)(u:) (1)ch(i/) (4)mau_
+        [[liu4 jyu5 zi1 mau4]],
+        then let us consult;
+    - _(4)li(u/) (2)ch(')(e/) (1)ying (4)shing_
+        [[liu4 ce2 jing1 sing4]],
+        promised it offhand;
+    - _(4)m(o\) (5)(i/) (4)li(u/) (1)shang_
+        [[mou4 ji5 liu4 sang1]],
+        nothing to live by.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~245 #8: (4)遼]]
     ==
     - Remote, distant, far off;
