@@ -308,3 +308,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~245 #9: (4)鷯]]
+    ==
+    - A small bird, like a wren or hedge-sparrow;
+    - _(1)tsi(u/) (4)li(u/)_
+        [[ziu1 liu4]],
+        a reed or sedge wren, which lives in marshy thickets;
+    - _p(a/)k(8) (4)li(u/)_
+        [[baak3 liu4]],
+        a shrike or butcher-bird.
+    ==
+  ====
+$$
+##>
