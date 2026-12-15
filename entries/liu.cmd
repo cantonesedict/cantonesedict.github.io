@@ -173,6 +173,25 @@ $$
 $$
 W
   ====
+  - [[Page~245 #11: (4)憀]]
+    ==
+    - Confiding in, to trust;
+    - really;
+    - care, anxiety for;
+    - impatient of_;_
+    - commisserating;
+    - _(4)m(o\) (4)li(u/) l(a/)i(6)_
+        [[mou4 liu4 laai6]]
+        no anxiety, nothing to do.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~245 #2: (4)憭]]
     ==
     - Clever, smart, discriminating;
