@@ -123,6 +123,26 @@ $$
 $$
 W
   ====
+  - [[Page~245 #10: (4)寥]]
+    ==
+    - Empty, void, silent, solitary, vacant, wide, vast;
+    - unoccupied;
+    - _(4)li(u/) lok(9)_
+        [[liu4 lok6]]
+        unoccupied, deserted;
+        idle, disengaged;
+    - _sham(6) shuk(9) (4)li(u/) (4)li(u/)_
+        [[sam6 suk6 liu4 liu4]],
+        reduced to a very little, very unimportant.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~244 #8: (4)寮]]
     ==
     - Interchanged with the last [[僚]]
