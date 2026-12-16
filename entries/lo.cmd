@@ -74,6 +74,21 @@ $$
 $$
 W
   ====
+  - [[Page~247 #4: (4){𤄷=⿰氵羅}]]
+    ==
+    - A river in H(u/)n(a/)n [[湖南]],
+      in which Kiuh Yuen [[屈原]] drowned himself,
+      called _~~Mat(7)~~ ``Mik(9)`` (4)lo (1)kong_ [[mik6 lo4 gong1]]_;_
+    - it enters Tungting Lake [[洞庭]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #2: (4)羅]]
     ==
     - A spring-net for birds;
