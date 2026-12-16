@@ -491,3 +491,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~246 #5: (5)蓼]]
+    ==
+    - An acrid herb, a species of polygonum;
+    - _met._ sorrow, calamity;
+    - _(2)si(u/) (5)li(u/)_
+        [[siu2 liu5]],
+        a marsh polygonum, smart-weed.
+    ==
+  ====
+$$
+##>
