@@ -21,3 +21,24 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~247 #8: (4)騾 _(4)Lo_ (lo4); here normalised to _(4)Lui_ (leoi4)]]
+    ==
+    - A mule;
+    - _(2)hoi ~~(4)lo~~ ``(4)lui`` (4)p(')(i/)_
+        [[hoi2 leoi4 pei4]],
+        beaver's skin;
+    - _(1)ts(')ing ~~(4)lo~~ ``(4)lui``_
+        [[cing1 leoi4]],
+        a bay mule;
+    - _~~(4)lo~~ ``(4)lui`` (5)m(a/)_
+        [[leoi4 maa5]],
+        a mule.
+    ==
+  ====
+$$
+##>
