@@ -507,3 +507,82 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~246 #6: 料(6)]]
+    ==
+    - To measure, to estimate, to judge, to reckon, to calculate;
+    - to take a census;
+    - to manage, to dispose properly, to give out orderly;
+    - to reflect;
+    - stuff, materials of which things are made;
+    - glass;
+    - an employé, one who is of service, as a clever man;
+    - provender, grain;
+    - manure;
+    - clear sound of a drum;
+    - to pull;
+    - _li(u/)(6) tak(7) (2)k(i/) (1)to_
+        [[liu6 dak1 gei2 do1]],
+        how many do you think there are?
+    - _li(u/)(6) (4)'m t(o\)(3)_
+        [[liu6 m4 dou3]]
+        unforeseen, unexpected;
+    - _li(u/)(6) (5)l(i/)_
+        [[liu6 lei5]],
+        to manage, to oversee;
+    - _(4)n(a/)n li(u/)(6)_
+        [[naan4 liu6]]
+        hard to say;
+    - _tsz'(6) li(u/)(6) pat(7) (4)nang_
+        [[zi6 liu6 bat1 nang4]],
+        I think I can not do it;
+    - _(4)shui li(u/)(6)_
+        [[seoi4 liu6]]
+        who would have thought it?
+    - _pat(7) ch(')ut(7) (2)sho li(u/)(6)_
+        [[bat1 ceot1 so2 liu6]]
+        what I expected;
+    - _(4)t(')(i/)n li(u/)(6)_
+        [[tin4 liu6-2]]
+        manure;
+    - _(5)m(a/) li(u/)(6)_
+        [[maa5 liu6-2]]
+        gram for horses;
+    - _mat(9) li(u/)(6)_
+        [[mat6 liu6-2]]
+        materials;
+    - _li(u/)(6) h(i/)(3)_
+        [[liu6-2 hei3]]
+        glass-ware;
+    - _li(u/)(6) p(')(i/)n(3)_
+        [[liu6-2 pin3-2]]
+        window-glass;
+    - _li(u/)(6) sui(3)_
+        [[liu6-2 seoi3]]
+        broken glass;
+    - _(1)king li(u/)(6)_
+        [[ging1 liu6-2]]
+        superfine glass ornaments;
+    - _(4)ch(')i(u/) (4)t(')ing h(i/)(3) li(u/)(6)_
+        [[ciu4 ting4 hei3 liu6]]
+        to be a statesman, a valuable employé;
+    - _(1)ch(u:) li(u/)(6)_
+        [[zyu1 liu6]]
+        paste made of pig's blood;
+    - _(4)'m ts(o\)(6) tak(7) li(u/)(6) (2)shai_
+        [[m4 zou6 dak1 liu6-2 sai2]],
+        I can make nothing of it, useless;
+    - _li(u/)(6) sz'(6) (4)(u:) k(i/)n(3)_
+        [[liu6 si6 jyu4 gin3]]
+        I think you will find it as I say.
+    ==
+    --
+    This character is often pronounced _(2)li(u/)_ [[liu6-2]], when meaning glass.
+    --
+  ====
+$$
+##>
