@@ -59,6 +59,28 @@ $$
 $$
 W
   ====
+  - [[Page~248 #1: (2)裸]]
+    ==
+    - Naked, barebacked;
+    - nakedness;
+    - the naked;
+    - the upper part of the body stripped;
+    - to strip, to make bare;
+    - _(2)lo (4)ch(')ung_
+        [[lo2 cung4]],
+        the "naked insect" _i.~e._ man;
+    - _(2)lo (1)shan_
+        [[lo2 san1]],
+        nude.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #3: (4)欏]]
     ==
     - A kind of tree growing in H(u/)n(a/)n [[湖南]], easy to burn;
