@@ -174,3 +174,35 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~247 #6: (4)蘿]]
+    ==
+    - Parasitic plants and twigs like dodder, convolvulus, &c.,
+      which twine around trees;
+    - small stems of plants;
+    - _(4)lo p(a/)k(9)_
+        [[lo4 baak6]]
+        a turnip or radish;
+    - _(4)hung (4)lo p(a/)k(9)_
+        [[hung4 lo4 baak6]]
+        a radish;
+    - _(4)wong (4)lo p(a/)k(9)_
+        [[wong4 lo4 baak6]]
+        a carrot;
+    - _kung(6) k(i/)t(8) (1)sz' (4)lo_
+        [[gung6 git3 si1 lo4]],
+        the vines and tendrils have interlaced---a marriage alliance,
+        derived from the names _(5)n(u:) (4)lo_ [[neoi5 lo4]]
+        and _t(')(o\)(3) (1)sz'_ [[tou3 si1]],
+        two kinds of twining plants;
+    - _(4)lo p(a/)k(9) k(o\)m(3) t(a/)i(6) ko(3) (1)sam_
+        [[lo4 baak6 gam3 daai6 go3 sam1]],
+        heart as big as a turnip---generous and grateful.
+    ==
+  ====
+$$
+##>
