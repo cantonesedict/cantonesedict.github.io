@@ -59,6 +59,63 @@ $$
 $$
 W
   ====
+  - [[Page~248 #5: (2)攞]]
+    ==
+    - To rend or split;
+    - to select.
+    ==
+    --
+    A colloquial word;
+    --
+    ==
+    - to get for, to buy or procure, to bring to one;
+    - to vex;
+    - to injure;
+    - _(2)lo (5)l(o\) (4)p(')o_
+        [[lo2 lou5 po4]],
+        to get married;
+    - _(5)n(i/) (2)lo (2)kw(')an (5)ngo_
+        [[nei5 lo2 kwan2 ngo5]],
+        you provoke me;
+    - _(2)lo (4)lai (5)ngo_
+        [[lo2 lai4 ngo5]],
+        go and get it for me;
+    - _(5)n(i/) (4)loi (2)lo (4)ngan_
+        [[nei5 loi4 lo2 ngan4-2]],
+        you come and get the money;
+    - _(5)m(o\) (5)y(e/) (2)lo (1)f(a/)n (4)loi_
+        [[mou5 je5 lo2 faan1 loi4]],
+        nothing to bring back;
+    - _(4)'m ~~tsang~~ ``(4)ts(')ang`` (2)lo (4)m(a/)i_
+        [[m4 cang4 lo2 maai4]],
+        not yet got all;
+    - _(2)lo ~~(4)meng~~ ``meng(6)``_
+        [[lo2 meng6]],
+        to vex one's life out, bewitched;
+    - _(2)lo ch(a/)i(3) (2)tsai_
+        [[lo2 zaai3 zai2]],
+        a child dying early, before he has recompensed his parents;
+    - _(2)lo ch(a/)i(3)_
+        [[lo2 zaai3]]
+        to get a debt;
+    - _(1)k(i/) ~~(4)(u/)~~ ``(4)f(u/)`` (2)lo (2)h(i/)_
+        [[gei1 fu4 lo2 hei2]],
+        nearly took him off, he was almost done for;
+    - _(2)lo (4)(u:)_
+        [[lo2 jyu4-2]],
+        to catch fish;
+    - _(2)lo (4)(u/)i sun(3)_
+        [[lo2 wui4 seon3]]
+        bring an answer back.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~248 #4: (2)瘰]]
     ==
     - The king^'s evil, called _(2)lo lik(9)_ [[lo2 lik6]]_;_
