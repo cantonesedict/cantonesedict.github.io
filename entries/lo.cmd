@@ -209,6 +209,56 @@ $$
 
 <##
 $$
+V
+W
+  ====
+  - [[Page~247 #9: (4)螺(4)蠃]]
+    ==
+    - A name of spiral univalves,
+      like the Lymneus, Voluta, Helix, Murex, &c.;
+    - a conch;
+    - a volute;
+    - a screw;
+    - spiral, screw-like;
+    - _(4)t(')(i/)n (4)lo_
+        [[tin4 lo4-2]],
+        fresh water snails;
+    - _(4)m(o\) (2)t(')ai (4)lo_
+        [[mou4 tai2 lo4-2]],
+        shells with eroded ends;
+    - _(2)h(e/)ung (4)lo_
+        [[hoeng2 lo4-2]],
+        conches used for horns;
+    - _(4)lo (1)sz'_
+        [[lo4 si1]]
+        a screw_;_
+    - _(4)lo (4)t(')(i/)n_
+        [[lo4 tin4]],
+        inlaid shell lackered-ware;
+    - _(4)lo kai(3)_
+        [[lo4 gai3-2]]
+        a spiral head-dress``;``
+    - _(4)lo ~~hok(9)~~ ``hok(8)``_
+        [[lo4 hok3]]
+        shells in general;
+    - _(4)lo k(o\)m(3) (1)l(u:)n_
+        [[lo4-2 gam3 lyun1]],
+        crooked as a screw;
+    - _(4)lo (2)(i/)m_
+        [[lo4 jim2]],
+        the operculum of univalves.
+    ==
+    --
+    Read _(2)lo_ [[lo2]],
+    in the name _(2)kwo (2)lo_ [[gwo2 lo2]],
+    the sphex, or solitary wasp.
+    --
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~247 #7: (4)鑼]]
