@@ -206,3 +206,25 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~247 #7: (4)鑼]]
+    ==
+    - A gong;
+    - it serves in armies for wash-basins and boilers;
+    - _(2)t(a/) (4)lo_
+        [[daa2 lo4]],
+        to beat the gong;
+    - _(2)t(a/) (4)t(')au (4)lo_
+        [[daa2 tau4 lo4]],
+        striking the gong ahead---announcing an officer's approach;
+    - _(4)ming (4)lo ts(u:)(6) chung(3)_
+        [[ming4 lo4 zeoi6 zung3]]
+        to sound the gong to collect the people.
+    ==
+  ====
+$$
+##>
