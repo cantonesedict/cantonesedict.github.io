@@ -164,6 +164,22 @@ $$
 $$
 W
   ====
+  - [[Page~248 #6: ^_Lo(3)_ (lo3); here assigned to {𤓓=⿰火羅}]]
+    ==
+    - Smell of burning animal matter;
+    - to burn, to singe;
+    - _(2)shui ch(')au(3) (2)fo lo(3)_
+        [[seoi2 cau3 fo2 lo3]]
+        the water is smoky.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #3: (4)欏]]
     ==
     - A kind of tree growing in H(u/)n(a/)n [[湖南]], easy to burn;
