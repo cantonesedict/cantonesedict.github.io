@@ -59,6 +59,21 @@ $$
 $$
 W
   ====
+  - [[Page~247 #3: (4)欏]]
+    ==
+    - A kind of tree growing in H(u/)n(a/)n [[湖南]], easy to burn;
+    - _(4)lo lok(9)_
+        [[lo4 lok6]]
+        a fence made of stakes.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #2: (4)羅]]
     ==
     - A spring-net for birds;
