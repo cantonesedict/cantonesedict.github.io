@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ceon
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-16
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -175,7 +175,7 @@ W
   - [[Page~37* #3: (1){𱼚=⿰未⿱成肉}; here normalised to 膥]]
     ==
     - An egg, fish roe, crab's eggs;
-    - _(4)lui (1)kung (1)ch(')un_
+    - _~~(4)lui~~ ``(4)l(u/)i`` (1)kung (1)ch(')un_
         [[leoi4 gung1 ceon1 雷公膥]],
         'thunder eggs,' truffles?
     ==
@@ -184,6 +184,7 @@ C
   ==
   - Fan Wan entry: Normalised headword {𱼚=⿰未⿱成肉} to 膥,
     and corrected missing left dot in 卵.
+  - Williams' 雷公膥: Corrected _(4)lui_ to _(4)l(u/)i_.
   ==
 E
   ====
