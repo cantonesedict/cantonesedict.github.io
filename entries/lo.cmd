@@ -54,3 +54,63 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~247 #2: (4)羅]]
+    ==
+    - A spring-net for birds;
+    - a kind of silk, woven like gauze, used for dresses,
+      and sometimes called _l(o/)_ or _law;_
+    - to spread out, arranged in rows;
+    - _yat(7) p(')at(7) (4)lo_
+        [[jat1 pat1 lo4]],
+        a piece of law;
+    - _(4)lo p(o\)(3)_
+        [[lo4 bou3]]
+        linen woven in stripes;
+    - _~~ts(')^z'(6)~~ ``ts(')z'(3)`` (4)hung (4)lo_
+        [[ci3 hung4 lo4]],
+        "to give a red law-sash," is to strangle one;
+    - _(4)lo (5)mong_
+        [[lo4 mong5]],
+        a bird net;
+    - _(4)lo ch(e/)ung(3)_
+        [[lo4 zoeng3]]
+        a bed-curtain;
+    - _(1)ch(e/)ung (4)lo_
+        [[zoeng1 lo4]],
+        to spread a net;
+        _met._ to borrow money;
+    - _(4)lo hon(3)_
+        [[lo4 hon3]]
+        distinguished disciples of Budha, of whom 18 were personal;
+    - _(4)lo hon(3) (4)ts(')ung_
+        [[lo4 hon3 cung4]],
+        the yew;
+    - _(4)lo hon(3) (2)teng_
+        [[lo4 hon3 deng2]],
+        the Romish tonsure;
+        some Budhists wear it;
+    - _t(a/)i(6) (4)lo_
+        [[daai6 lo4]],
+        heaven, the great canopy;
+    - _(4)lo l(i/)t(9) shap(9) p(a/)t(8) (1)ch(e/)ung_
+        [[lo4 lit6 sap6 baat3 zoeng1]],
+        he arranges the eighteen essays, he talks confusedly;
+    - _(4)lo (1)king _(_or _(1)k(a/)ng_ [[gaang1]]_)_
+        or
+      _(4)lo ``(4)``p(')(u/)n_ [[lo4 pun4-2]],
+        a compass;
+    - _(4)Lo (4)Fau (1)sh(a/)n_
+        [[lo4 fau4 saan1]],
+        famous hills near Shiklung [[石龍]];
+    - _(4)lo (4)wai (1)k(u/) (5)l(a/)ng_
+        [[lo4 wai4 gu1 laang5]],
+        to sleep alone and cold---as a deserted wife.
+    ==
+  ====
+$$
+##>
