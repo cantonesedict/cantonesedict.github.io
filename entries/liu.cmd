@@ -512,6 +512,18 @@ $$
 $$
 W
   ====
+  - [[Page~246 #7: 廖(6)]]
+    ==
+    - A man's name, a surname.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~246 #6: 料(6)]]
     ==
     - To measure, to estimate, to judge, to reckon, to calculate;
