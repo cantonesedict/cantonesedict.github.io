@@ -89,6 +89,36 @@ $$
 $$
 W
   ====
+  - [[Page~247 #5: (4)籮]]
+    ==
+    - Open bamboo baskets, without covers or handles,
+      sometimes with eared holes at the top, in which to run cords,
+      used to keep fruit or grain in, or to peddle;
+    - _(1)l(a/)i (4)lo_
+        [[laai1 lo4]],
+        a "basket puller,"
+        is a nickname for the fruiterers in Fruit Row in Canton;
+    - _tso(6) (4)lo_
+        [[zo6 lo4]],
+        a condemned criminal, from their being carried to execution in baskets;
+    - _(1)t(a/)m (4)lo (4)t(')au_
+        [[daam1 lo4 tau4]],
+        a peddler;
+    - _(4)ch(')(a/) (2)tsai (4)lo_
+        [[caa4 zai2 lo4]],
+        peddling panniers;
+    - _(4)lo (2)tsai_
+        [[lo4 zai2]],
+        small baskets.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #2: (4)羅]]
     ==
     - A spring-net for birds;
