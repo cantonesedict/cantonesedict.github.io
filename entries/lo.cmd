@@ -59,6 +59,19 @@ $$
 $$
 W
   ====
+  - [[Page~248 #3: (2)蓏]]
+    ==
+    - Fruits ripening on the ground or growing on vines and herbs,
+      as melons, pine-apples, tomatoes, water-caltrops.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~248 #1: (2)裸]]
     ==
     - Naked, barebacked;
