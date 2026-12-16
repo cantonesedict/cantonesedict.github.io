@@ -382,6 +382,27 @@ $$
 $$
 W
   ====
+  - [[Page~248 #7: 邏 _Lo(6)_ (lo6); here normalised to _(4)Lo_ (lo4)]]
+    ==
+    - To cruise about, to patrol;
+    - to make a circuit, to spy, to inspect as a guard;
+    - to inclose and screen, as mountains do a valley;
+    - a guard;
+    - _(4)ts(')un ~~lo(6)~~ ``(4)lo``_
+        [[ceon4 lo4]]
+        to patrol;
+    - _~~lo(6) lo(6)~~ ``(4)lo (4)lo`` (2)ch(u:)n_
+        [[lo4 lo4 zyun2]],
+        playing about, here and there.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #7: (4)鑼]]
     ==
     - A gong;
