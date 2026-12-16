@@ -731,7 +731,7 @@ W
         a howling wilderness;
     - _(4)k(')au (1)sh(a/)u_
         [[kau4 saau1]]
-        burrows of a sort of hog _(_or _hyrax?)_
+        burrows of a sort of hog _(|_or_ hyrax?)_
         which are found arranged in a regular manner.
     ==
   ====
