@@ -59,6 +59,19 @@ $$
 $$
 W
   ====
+  - [[Page~248 #4: (2)瘰]]
+    ==
+    - The king^'s evil, called _(2)lo lik(9)_ [[lo2 lik6]]_;_
+    - this name refers to scrofula only as it appears in the neck.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~248 #3: (2)蓏]]
     ==
     - Fruits ripening on the ground or growing on vines and herbs,
