@@ -21,3 +21,30 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~248 #2: (2)婐 _(2)Lo_ (lo2) for "maid" sense; here normalised to _(2)Wo_ (wo2)]]
+    <ins>
+    --
+    Read _(2)wo_ [[wo2]]_;_
+    --
+    </ins>
+    ==
+    - A maid servant, a waiting woman.
+    ==
+    <del>
+    --
+    Read _(2)wo_ [[wo2]]_;_
+    --
+    </del>
+    ==
+    - _(2)wo (5)ngo_
+        [[wo2 ngo5]],
+        delicate, slender, like a weak woman, elegant.
+    ==
+  ====
+$$
+##>
