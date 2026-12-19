@@ -111,3 +111,24 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~249 #2: (4)癆]]
+    ==
+    - Sickness and wasting of the body from toil or care;
+    - consumption, atrophy of the viscera;
+    - _(4)l(o\) peng(6)_
+        [[lou4 beng6]]
+        consumption, phthisic;
+    - a pining away from grief;
+    - in Corea, poisonous drugs;
+    - _(4)l(o\) l(a/)t(9)_
+        [[lou4 laat6]]
+        the pain of a sting.
+    ==
+  ====
+$$
+##>
