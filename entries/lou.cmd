@@ -240,3 +240,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~249 #7: (4)轤]]
+    ==
+    - A windlass, a pulley, a snatch-block;
+    - _luk(7) (4)l(o\)_
+        [[luk1 lou4]],
+        a machine on which ropes turn to haul things.
+    ==
+  ====
+$$
+##>
