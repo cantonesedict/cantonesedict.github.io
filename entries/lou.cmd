@@ -204,6 +204,30 @@ $$
 $$
 W
   ====
+  - [[Page~249 #6: (4)臚]]
+    ==
+    - The skin;
+    - the abdomen;
+    - to arrange in order, to spread out;
+    - to transmit, to convey orders, to intimate to, to hand down;
+    - _(4)hung (4)l(o\) tsz'(6)_
+        [[hung4 lou4 zi6-2]]
+        Court of Ceremonies;
+    - _(4)ch(')(u:)n (4)l(o\)_
+        [[cyun4 lou4]],
+        a name for the fourth among the H(a/)nlin [[翰林]];
+    - _(4)l(o\) l(i/)t(9)_
+        [[lou4 lit6]]
+        to put in order.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #3: (4)蟧]]
     ==
     - A kind of univalve shell-fish;
