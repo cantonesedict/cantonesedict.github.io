@@ -132,3 +132,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~249 #3: (4)蟧]]
+    ==
+    - A kind of univalve shell-fish;
+    - a small species of cicada,
+      called _(4)t(')ai (4)l(o\)_ [[tai4 lou4]]_;_
+    - _(4)k(')am (4)l(o\)_
+        [[kam4 lou4]],
+        a gold spotted spider.
+    ==
+  ====
+$$
+##>
