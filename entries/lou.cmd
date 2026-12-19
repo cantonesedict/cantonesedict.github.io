@@ -180,6 +180,30 @@ $$
 $$
 W
   ====
+  - [[Page~249 #5: (4)盧]]
+    ==
+    - A vessel for holding rice;
+    - a pan for fire;
+    - a grog-shop;
+    - black;
+    - _(1)tong (4)l(o\)_
+        [[dong1 lou4]],
+        a shop where warm spirits are sold;
+    - _~~(1)(o\)m~~ ``(2)(o\)m`` (2)hau (4)(u/) (4)l(o\)_
+        [[am2 hau2 wu4 lou4]],
+        to cover the mouth and laugh.
+    ==
+    --
+    Interchanged with the three next [[臚, 轤, 籚]].
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #3: (4)蟧]]
     ==
     - A kind of univalve shell-fish;
