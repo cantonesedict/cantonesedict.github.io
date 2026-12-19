@@ -70,3 +70,44 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~249 #1: (4)勞]]
+    ==
+    - To toil, to labor, to exert one's self, to fag;
+    - to trouble one;
+    - wearied, fatigued;
+    - service, toil, distress, exertion for;
+    - anxious, careworn;
+    - worthy deeds, merit;
+    - _(5)yau (4)l(o\) (5)n(i/)_
+        [[jau5 lou4 nei5]],
+        I am troubling you;
+    - _(4)l(o\) (4)shan_
+        [[lou4 san4]],
+        to weary one, tired out;
+    - _(4)k(')an (4)l(o\)_
+        [[kan4 lou4]],
+        to be diligent;
+    - _(4)l(o\) (2)f(u/)_
+        [[lou4 fu2]],
+        toilsome labor;
+    - _(4)l(o\) tung(6) (4)yan_
+        [[lou4 dung6 jan4]],
+        to trouble people and engage their help;
+    - _(4)l(o\) (4)l(o\) luk(7) luk(7)_
+        [[lou4 lou4 luk1 luk1]]
+        wearied and distracted;
+    - _(4)l(o\) k(a/)(3)_
+        [[lou4 gaa3]]
+        excuse me for the trouble I have given you, Sir---said to a visitor;
+    - _(4)l(o\) (1)sam_
+        [[lou4 sam1]],
+        obliged to you for your kind thoughts.
+    ==
+  ====
+$$
+##>
