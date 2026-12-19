@@ -116,6 +116,25 @@ $$
 $$
 W
   ====
+  - [[Page~249 #10: (4)壚]]
+    ==
+    - Black, stiff clods, not yet harrowed;
+    - yellow earth;
+    - _(4)wong (4)l(o\)_
+        [[wong4 lou4]],
+        the yellow clods, the grave, hades;
+    - _(2)tsau (4)l(o\)_
+        [[zau2 lou4]],
+        a wine shop.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #9: (4)爐(4)炉]]
     ==
     - A fire-place, brazier, grate, stove, chafing-dish, chimney,
