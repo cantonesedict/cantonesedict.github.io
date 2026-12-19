@@ -116,6 +116,41 @@ $$
 $$
 W
   ====
+  - [[Page~249 #9: (4)爐(4)炉]]
+    ==
+    - A fire-place, brazier, grate, stove, chafing-dish, chimney,
+      or furnace for lighting a fire;
+    - an incense vase;
+    - _(2)shau (4)l(o\)_
+        [[sau2 lou4]],
+        a hand-stove;
+    - _(2)fo (4)l(o\)_
+        [[fo2 lou4]],
+        a vessel or place for a fire;
+    - _(1)fung (4)l(o\)_
+        [[fung1 lou4]],
+        a fogong or portable furnace;
+    - _(1)k(')ing (4)ngan (4)l(o\)_
+        [[king1 ngan4 lou4]],
+        a refining furnace;
+    - _(4)ming (4)l(o\)_
+        [[ming4 lou4]],
+        an uncovered fireplace;
+    - _~~kuk(7)~~ ``kuk(9)`` (4)l(o\)_
+        [[guk6 lou4]],
+        a bake-pan, an oven;
+    - _(4)l(o\) (4)p(')ing_
+        [[lou4 ping4]],
+        a set of a censer and a jar, usually made of metal.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #4: (4)牢]]
     ==
     - An inclosure or stable for cattle, especially sacrificial animals,
