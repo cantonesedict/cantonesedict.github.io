@@ -204,6 +204,21 @@ $$
 $$
 W
   ====
+  - [[Page~249 #8: (4)籚]]
+    ==
+    - Interchanged with ~~_(4)l(u:)_ [[leoi4]]~~ 廬;
+    - a rush-like bamboo;
+    - a large covered basket;
+    - a spear handle.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #6: (4)臚]]
     ==
     - The skin;
