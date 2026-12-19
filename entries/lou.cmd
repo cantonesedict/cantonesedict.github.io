@@ -324,3 +324,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~249 #11: (4)鑪]]
+    ==
+    - Interchanged with the last [[壚]];
+    - a vessel for spirits;
+    - _(1)tong (4)l(o\)_
+        [[dong1 lou4]],
+        a shop where hot spirits are sold;
+        also, a dram-seller.
+    ==
+  ====
+$$
+##>
