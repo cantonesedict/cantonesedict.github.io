@@ -116,6 +116,49 @@ $$
 $$
 W
   ====
+  - [[Page~249 #4: (4)牢]]
+    ==
+    - An inclosure or stable for cattle, especially sacrificial animals,
+      a corral;
+    - an aviary;
+    - domestic animals;
+    - a granary;
+    - a prison, a jail;
+    - firm, secure, strong;
+    - to take firmly, to know certainly;
+    - _tso(6) (4)l(o\)_
+        [[zo6 lou4]],
+        in prison;
+    - _t(')(a/)i(3) (4)l(o\)_
+        [[taai3 lou4]],
+        an ox;
+    - _shi(u/)(3) (4)l(o\)_
+        [[siu3 lou4]],
+        a sheep;
+    - _(4)l(o\) (4)lung kai(3)_
+        [[lou4 lung4 gai3]]
+        a scheme to inveigle and injure one by false promises;
+    - _(4)l(o\) (4)l(o\) (2)kan k(i/)(3)_
+        [[lou4 lou4 gan2 gei3]]
+        remember it clearly;
+    - _(4)l(o\) k(u/)(3)_
+        [[lou4 gu3]]
+        secure, strong;
+    - _(1)t(')(i/)n (4)l(o\)_
+        [[tin1 lou4]],
+        the emperor's prison;
+    - _(4)l(o\) pat(7) (2)ho p(')o(3)_
+        [[lou4 bat1 ho2 po3]]
+        it is too secure to be opened, it is very fast.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #2: (4)癆]]
     ==
     - Sickness and wasting of the body from toil or care;
