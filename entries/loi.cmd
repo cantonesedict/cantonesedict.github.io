@@ -193,3 +193,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #5: (4)騋]]
+    ==
+    - A mare, seven cubits high;
+    - a powerful tall horse.
+    ==
+  ====
+$$
+##>
