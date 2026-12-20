@@ -667,3 +667,29 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 before #1: (5)魯]]
+    --
+    (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
+    --
+  - [[Page~251 #1: (5)魯]]
+    ==
+    - Blunt, stupid, dull, obtuse;
+    - the name of a feudal state, now the province of Sh(a/)ntung [[山東]];
+    - _(5)l(o\) tun(6)_
+        [[lou5 deon6]]
+        dull of apprehension;
+    - _(5)l(o\) (1)f(u/)_
+        [[lou5 fu1]],
+        a coarse, dull, fellow;
+    - _(5)l(o\) (5)mong_
+        [[lou5 mong5]],
+        dull and easy, bullheaded.
+    ==
+  ====
+$$
+##>
