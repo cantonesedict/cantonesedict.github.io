@@ -336,6 +336,19 @@ $$
 $$
 W
   ====
+  - [[Page~250 #5: (4)纑]]
+    ==
+    - Hempen threads;
+    - to hatchel flax or hemp and make it ready for weaving.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #6: (4)臚]]
     ==
     - The skin;
