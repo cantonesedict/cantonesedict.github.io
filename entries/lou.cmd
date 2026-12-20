@@ -839,6 +839,18 @@ $$
 $$
 W
   ====
+  - [[Page~252 #3: 簬(6)]]
+    ==
+    - A lithe kind of bamboo, good for making arrows.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~251 #6: 賂(6)]]
     ==
     - To give a present to one, to bribe, to corrupt;
