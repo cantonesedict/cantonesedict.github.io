@@ -481,6 +481,33 @@ $$
 $$
 W
   ====
+  - [[Page~250 #10: (4)鱸]]
+    ==
+    - A name for fishes like the Labrax family;
+    - _(1)p(a/)n (4)l(o\)_
+        [[baan1 lou4]],
+        the spotted labrax _(L.~Japonicus);_
+    - _p(a/)k(9) (4)l(o\)_
+        [[baak6 lou4]],
+        the white labrax _(Pristipoma pihloo);_
+    - _(4)t(')au (4)l(o\)_
+        [[tau4 lou4]],
+        the redheaded labrax _(Pristipoma kaakan);_
+    - _(1)f(a/) (2)t(i/)m (4)l(o\)_
+        [[faa1 dim2 lou4]],
+        the spotted labrax _(Pristipoma nageb);_
+    - _(4)l(o\) ~~(2)k(u/)i~~ ``(2)k(')(u/)i``_
+        [[lou4 kui2]],
+        hash or slices of the _(4)l(o\)_ [[lou4]] fish.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~250 #9: (4)鸕]]
     ==
     - The fishing cormorant,
