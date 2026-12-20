@@ -248,6 +248,18 @@ $$
 $$
 W
   ====
+  - [[Page~250 #3: (4)瓐]]
+    ==
+    - A gem or a kind of precious stone of a green color.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #2: (4)癆]]
     ==
     - Sickness and wasting of the body from toil or care;
