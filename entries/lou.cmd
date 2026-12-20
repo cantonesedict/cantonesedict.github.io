@@ -458,3 +458,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~250 #8: (4)顱]]
+    ==
+    - The skull of a man;
+    - _(4)t(')au (4)l(o\)_
+        [[tau4 lou4]],
+        the skull;
+    - _(1)f(u/) (4)l(o\) (4)t(')au_
+        [[fu1 lou4 tau4]],
+        a bare skull, a decapitated head.
+    ==
+  ====
+$$
+##>

@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fu
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-20
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -1370,7 +1370,7 @@ W
     - The shoulder-blade, the ~~thigh bone~~ ``knee-cap or lumbar vertebrae`` [[Kangxi: 骷髆䯊也]];
     - a skeleton;
     - _(1)f(u/) (4)l(o\) (4)t(')au_
-        [[fu1 lou4 tau4 骷髏頭]],
+        [[fu1 lou4 tau4 骷顱頭]],
         the skull of a dead man.
     ==
   ====
