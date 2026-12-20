@@ -305,6 +305,22 @@ $$
 $$
 W
   ====
+  - [[Page~250 #4: (4)矑]]
+    ==
+    - The pupil of the eye;
+    - to see;
+    - _(1)ts(')ing (4)l(o\)_
+        [[cing1 lou4]],
+        a clear eye.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #8: (4)籚]]
     ==
     - Interchanged with ~~_(4)l(u:)_ [[leoi4]]~~ 廬;
