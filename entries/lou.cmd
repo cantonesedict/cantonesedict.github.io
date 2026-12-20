@@ -75,6 +75,58 @@ $$
 $$
 W
   ====
+  - [[Page~250 #13: (2)佬]]
+    --
+    Large.
+    --
+    ==
+    - A colloquial and somewhat demeaning word
+      for a man, a person, a fellow, one of a class;
+    - it is often equivalent to the termination _er_ [[兒]]_;_
+    - _(4)m(a/)ng (2)l(o\)_
+        [[maang4 lou2]],
+        a blind man;
+    - _t(a/)i(6) (2)l(o\)_ [[daai6 lou2]]
+        and
+      _sai(3) (2)l(o\)_ [[sai3 lou2]],
+        an elder and a younger brother;
+    - _(1)h(e/)ung ~~(5)h(a/)~~ ``h(a/)(6)`` (2)l(o\)_
+        [[hoeng1 haa6-2 lou2]],
+        a villager;
+    - _ngoi(6) (1)kong (2)l(o\)_
+        [[ngoi6 gong1 lou2]],
+        a notherner;
+    - _(5)l(o\) t(a/)i(6) (2)l(o\)_
+        [[lou5 daai6 lou2]],
+        an old fellow;
+    - _(4)ngoi (2)l(o\)_
+        [[ngoi4 lou2]],
+        a fool;
+    - _ch(')au(3) (4)ch(')ung (2)l(o\)_
+        [[cau3 cung4 lou2]],
+        a foul mouthed fellow;
+    - _mat(7) tik(7) (2)l(o\)_
+        [[mat1 dik1 lou2]],
+        what fellow is that?
+        what does he do?
+    - _(4)nai (2)shui (2)l(o\)_
+        [[nai4 seoi2 lou2]],
+        a mason;
+    - _(4)k(')(i/) ~~(5)h(a/)~~ ``h(a/)(6)`` (2)l(o\)_
+        [[kei4 haa6 lou2]],
+        a Bannerman;
+    - _ko(3) (2)l(o\)_
+        [[go3 lou2]],
+        that man, that stranger.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #1: (4)勞]]
     ==
     - To toil, to labor, to exert one's self, to fag;
