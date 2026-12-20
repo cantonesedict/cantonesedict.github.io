@@ -373,6 +373,19 @@ $$
 $$
 W
   ====
+  - [[Page~250 #6: (4)艫]]
+    ==
+    - A name for boats;
+    - the stem or stern of a boat or vessel.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #3: (4)蟧]]
     ==
     - A kind of univalve shell-fish;
