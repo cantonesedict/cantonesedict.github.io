@@ -593,6 +593,27 @@ W
     --
     (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
     --
+  - [[Page~251 #4: (5)擄]]
+    ==
+    - Interchanged with the preceding [[虜]];
+    - to capture prisoners;
+    - to seize people for slaves or to ransom;
+    - _(5)l(o\) (4)yan_
+        [[lou5 jan4]],
+        a kidnapper``.``
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 before #1: (5)魯]]
+    --
+    (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
+    --
   - [[Page~251 #2: (5)櫓(5)艣]]
     ==
     - A great buckler of wood;
