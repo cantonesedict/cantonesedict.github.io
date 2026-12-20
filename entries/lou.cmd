@@ -736,6 +736,11 @@ W
         old and firm, as a table;
         an old customer.
     ==
+  - [[Page~722 #5: (5)老]]
+    ==
+    - Is used in a metaphorical sense;
+    - inert, not zealous, lacking spirit, backing out.
+    ==
   ====
 $$
 ##>
