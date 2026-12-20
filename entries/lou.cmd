@@ -135,6 +135,25 @@ $$
 $$
 W
   ====
+  - [[Page~250 #1: (4)櫨]]
+    ==
+    - A queen-post;
+    - the peduncle of flowers;
+    - _(4)l(o\) kwat(7)_
+        [[lou4 gwat1]]
+        a fruit _(Eriobotrya japonica)_, the loquat or Chinese medlar.
+    ==
+    --
+    Read _(4)L(u:)_ [[leoi4]] in the Fan Wan.
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #9: (4)爐(4)炉]]
     ==
     - A fire-place, brazier, grate, stove, chafing-dish, chimney,
