@@ -446,6 +446,21 @@ $$
 $$
 W
   ====
+  - [[Page~250 #11: (4)醪]]
+    ==
+    - Thick dregs of spirits;
+    - _(4)shun (4)l(o\)_
+        [[seon4 lou4]],
+        high flavored spirits, generous wine.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #11: (4)鑪]]
     ==
     - Interchanged with the last [[壚]];
