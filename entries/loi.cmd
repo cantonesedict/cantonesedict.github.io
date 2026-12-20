@@ -229,3 +229,22 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #7: 賚(6)]]
+    ==
+    - To confer upon, to bestow on an inferior;
+    - a largess;
+    - _(4)l(o\) loi(6)_
+        [[lou4 loi6]]
+        to reward for services;
+    - _loi(6) ts(')z'(3)_
+        [[loi6 ci3]]
+        an imperial reward.
+    ==
+  ====
+$$
+##>
