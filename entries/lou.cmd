@@ -584,3 +584,86 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~250 #14: (5)老]]
+    ==
+    - Old, seventy years of age;
+    - old, out of date, used a long time;
+    - old at, skillful;
+    - venerable, aged;
+    - an officer;
+    - a term of respect and honor, Mr., your, often prefixed to relationships;
+    - to grow old;
+    - the 125th~radical [[U+2F7C ⽼ "old"]] of characters relating to age;
+    - _(5)l(o\) (1)kung_ [[lou5 gung1]],
+      _(5)l(o\) (4)p(')o_ [[lou5 po4]],
+        husband, wife;
+    - _(5)l(o\) (4)yan (1)k(a/)_ [[lou5 jan4 gaa1]]
+        or
+      _(5)l(o\) t(a/)i(6)_ [[lou5 daai6]]
+        an old man;
+    - _(5)l(o\) tau(6)_ [[lou5 dau6]]
+        or
+      _(5)l(o\) (2)tsz'_ [[lou5 zi2]]
+        a father;
+    - _(5)l(o\) t(')(a/)i(3)_
+        [[lou5 taai3-2]]
+        a mother, a lady;
+        a tide-waiter;
+    - _(5)l(o\) (1)fung (1)kwan_
+        [[lou5 fung1 gwan1]],
+        a man whose son is an officer;
+    - _(5)l(o\) shat(9)_
+        [[lou5 sat6]]
+        honest;
+    - _(5)l(o\) (4)y(e/)_
+        [[lou5 je4]],
+        Sir, Your Honor;
+    - _(5)l(o\) (4)t(')ung_
+        [[lou5 tung4]]
+        one of the same age;
+    - _hok(8) (5)l(o\)_
+        [[hok3 lou5]],
+        men of Ch(a/)uchau f(u/) [[]];
+    - _(5)l(o\) (2)k(u:)_
+        [[lou5 geoi2]],
+        a whore;
+    - _(5)l(o\) (1)ts(')(i/)n_
+        [[lou5 cin1]],
+        versed in, no novice, cute---applied to gamesters;
+    - _(5)l(o\) ch(u:)t(8)_
+        [[lou5 zyut3]]
+        [I am] old and stupid;
+    - _(5)l(o\) l(i/)n(6)_
+        [[lou5 lin6]]
+        well learned in;
+    - _(5)l(o\) (1)kwan_
+        [[lou5 gwan1]],
+        L(a/)utsz' [[老子]], founder of the Rationalists;
+    - _(1)sh(a/)m (5)l(o\)_
+        [[saam1 lou5]],
+        the coat is old;
+    - _(5)l(o\) (4)hong (2)ch(e/)ung_
+        [[lou5 hong4 zoeng2]],
+        an old trader;
+    - _(5)l(o\) Wai(6)_
+        [[lou5 wai6]]
+        Mr.~Wai;
+    - _(5)l(o\) (4)loi (4)k(')ung_
+        [[lou5 loi4 kung4]],
+        poor and old;
+    - _(5)l(o\) shi(u/)(3)_
+        [[lou5 siu3]]
+        the old and the young;
+    - _(5)l(o\) (2)ch(u:) k(u/)(3)_
+        [[lou5 zyu2 gu3]]
+        old and firm, as a table;
+        an old customer.
+    ==
+  ====
+$$
+##>
