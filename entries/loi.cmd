@@ -232,6 +232,28 @@ $$
 
 <##
 $$
+H
+  May appear with first stroke ㇒ (assumed here) or ㇐,
+  depending on the font.
+  This extends to all characters containing 耒 as a component.
+W
+  ====
+  - [[Page~253 #8: 耒(6)]]
+    ==
+    - The handle and beam of a plough;
+    - the 127th~radical [[U+2F7E ⽾ "plow"]] of characters pertaining to tillage;
+    - to plough;
+    - _loi(6) tsz'(6)_
+        [[loi6 zi6]]
+        a plough;
+        _met._ agriculture.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~253 #7: 賚(6)]]
