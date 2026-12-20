@@ -1044,3 +1044,24 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~252 #6: 鷺(6)]]
+    ==
+    - A long legged bird;
+    - _p(a/)k(9) l(o\)(6)_
+        [[baak6 lou6]]
+        a white egret-heron;
+    - _(1)ch(u:) l(o\)(6)_
+        [[zyu1 lou6]]
+        a red-headed crane;
+    - _l(o\)(6) fuk(9)_
+        [[lou6 fuk6]]
+        a stealthy way of moving, like this bird.
+    ==
+  ====
+$$
+##>
