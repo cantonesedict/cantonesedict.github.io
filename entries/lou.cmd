@@ -831,6 +831,102 @@ $$
 $$
 W
   ====
+  - [[Page~251 #8: 路(6)]]
+    ==
+    - A road, a path, a way where people go and make it plain;
+    - a passage;
+    - _met._ a way of action, duty;
+    - overthrown;
+    - great, principal;
+    - a carriage;
+    - _(1)s(a/)m (1)ch(')(a/) l(o\)(6)_
+        [[saam1 caa1 lou6]]
+        a trivia;
+    - _shap(9) tsz'(6) l(o\)(6)_
+        [[sap6 zi6 lou6]]
+        cross-roads;
+    - _kwat(9) (4)t(')au l(o\)(6)_
+        [[gwat6 tau4 lou6]]
+        a cul-de-sac;
+    - _(4)hang (1)sz' l(o\)(6)_
+        [[hang4 si1 lou6]]
+        to act improperly;
+    - _tong(6) shat(7) l(o\)(6)_
+        [[dong6 sat1 lou6]]
+        missed the way;
+    - _man(6) l(o\)(6)_
+        [[man6 lou6]]
+        to ask the way;
+    - _(2)k(i/) (5)(u:)n (2)shui l(o\)(6)_
+        [[gei2 jyun5 seoi2 lou6]]
+        how far is the voyage?
+    - _(5)m(o\) l(o\)(6)_
+        [[mou5 lou6]]
+        nothing to do, out of work;
+    - _(2)h(o\) l(o\)(6) sh(o\)(3)_
+        [[hou2 lou6 sou3]]
+        prosperous;
+    - _mat(7) l(o\)(6) sh(o\)(3)_
+        [[mat1 lou6 sou3]]
+        what luck do you have?
+    - _y(a/)(6) ts(')at(7) p(a/)t(8) l(o\)(6)_ [[jaa6 cat1 baat3 lou6]]
+        or
+      _hak(7) l(o\)(6)_ [[hak1 lou6]]
+        a dark way (because on the 27th and 28th days, the nights are dark), misdirected;
+    - _l(o\)(6) w(a/)t(9)_
+        [[lou6 waat6]]
+        a slippery way;
+    - _(4)hang (4)ch(')(e/)ung l(o\)(6)_
+        [[hang4 coeng4 lou6]]
+        exiled;
+    - _tsau(6) l(o\)(6)_
+        [[zau6 lou6]]
+        to pass or go around by;
+    - _(4)w(a/)ng l(o\)(6)_
+        [[waang4 lou6]]
+        a cross cut;
+    - _(4)y(e/)ung (4)ch(')(e/)ung t(a/)i(6) l(o\)(6)_
+        [[joeng4 coeng4 daai6 lou6]]
+        a straight highway;
+    - _(5)m(a/)i l(o\)(6) (4)ts(')(i/)n_
+        [[maai5 lou6 cin4]],
+        to give black mail;
+    - _tak(7) l(o\)(6)_
+        [[dak1 lou6]]
+        to commence learning;
+    - _(1)hoi l(o\)(6)_
+        [[hoi1 lou6]]
+        to clear the path for a soul;
+    - _(4)t(')ung (1)kwai yat(7) l(o\)(6)_
+        [[tung4 gwai1 jat1 lou6]]
+        both died at the same time;
+    - _pat(7) k(o\)m(3) t(i/)m(6) l(o\)(6)_
+        [[bat1 gam3 dim6 lou6]]
+        straight as a pencil;
+    - _~~(4)hang~~ ``(4)h(a/)ng`` (1)p(i/)n (4)t(')i(u/) l(o\)(6)_
+        [[haang4 bin1 tiu4 lou6]]
+        which is the way to go?
+    - _l(o\)(6) (4)ch(')ing_
+        [[lou6 cing4]],
+        an itinerary;
+    - _(2)kon l(o\)(6)_
+        [[gon2 lou6]]
+        to hasten, urgent to get on;
+    - _l(o\)(6) p(a/)n(6)_
+        [[lou6 baan6]]
+        a muddy road;
+    - _l(o\)(6) k(a/)ng(3) ~~shuk(7)~~ ``shuk(9)``_
+        [[lou6 gaang3 suk6]]
+        I know the way well.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~251 #7: 輅(6)]]
     ==
     - A car, a state carriage;
