@@ -809,3 +809,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 #6: 賂(6)]]
+    ==
+    - To give a present to one, to bribe, to corrupt;
+    - to leave;
+    - a vessel used in ancestral worship;
+    - _~~f(u/)i(3)~~ ``(2)k(')(u/)i`` l(o\)(6) (1)t(')ung (4)hang_
+        [[kui2 lou6 tung1 hang4]],
+        bribery prevails everywhere.
+    ==
+  ====
+$$
+##>
