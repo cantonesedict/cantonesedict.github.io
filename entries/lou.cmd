@@ -887,6 +887,24 @@ $$
 $$
 W
   ====
+  - [[Page~722 #6: (5)潦(5)澇 _(5)L(o\)_ (lou5); here normalised to _L(o\)(6)_ (lou6)]]
+    ==
+    - A heavy rain;
+    - water collected in the streets from rain;
+    - an inundation, a torrent;
+    - to soak, to macerate;
+    - _ch(e/)uk(8) (2)p(i/) (4)hang ~~(5)l(o\)~~ ``l(o\)(6)``_
+        [[zoek3 bei2 hang4 lou6]],
+        he swilled the bottle like a torrent.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~252 #1: 潞(6)]]
     ==
     - A river in Shens(i/) [[陝西]] in the prefecture of L(u/)-ng(a/)u [[]];
