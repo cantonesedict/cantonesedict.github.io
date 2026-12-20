@@ -153,3 +153,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #2: (4)徠]]
+    ==
+    - Interchanged with the last [[崍]];
+    - also, to receive strangers with kindness.
+    ==
+  ====
+$$
+##>
