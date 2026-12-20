@@ -256,6 +256,25 @@ $$
 $$
 W
   ====
+  - [[Page~253 #9: 誄(6)]]
+    ==
+    - A eulogy on the dead;
+    - to eulogize, to write epitaphs;
+    - _loi(6) shut(9)_
+        [[loi6 seot6]]
+        to narrate one's virtues;
+    - _loi(6) (4)man_
+        [[loi6 man4]],
+        a eulogy, or prayers for the virtuous dead, often burned at the burial.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~253 #7: 賚(6)]]
     ==
     - To confer upon, to bestow on an inferior;
