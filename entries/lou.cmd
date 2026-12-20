@@ -826,3 +826,22 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 #7: 輅(6)]]
+    ==
+    - A car, a state carriage;
+    - _yuk(9) l(o\)(6)_
+        [[juk6 lou6]]
+        the emperor's chariot;
+    - the traces of the harness;
+    - _l(o\)(6) (2)ts(')am_
+        [[lou6 cam2]],
+        a post-house for the emperor.
+    ==
+  ====
+$$
+##>
