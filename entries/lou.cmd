@@ -386,6 +386,34 @@ $$
 $$
 W
   ====
+  - [[Page~250 #7: (4)蘆]]
+    ==
+    - High rushes along river courses, young and flowerless;
+    - reeds used to repair dikes;
+    - _muk(9) (4)(u/) (4)l(o\)_
+        [[muk6 wu4 lou4]],
+        wooden gourd-shaped floats strapped on children in boats;
+    - _(4)l(o\) (2)wai_
+        [[lou4 wai2]],
+        rushes;
+    - _(4)l(o\) (4)ch(')(a/)i_
+        [[lou4 caai4]],
+        reed faggots;
+    - _(4)l(o\) wai(3)_
+        [[lou4 wai3]]
+        aloes;
+    - _(4)l(o\) wai(3) (1)k(a/)u_
+        [[lou4 wai3 gaau1]],
+        the juice of the aloes used for the hair.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #3: (4)蟧]]
     ==
     - A kind of univalve shell-fish;
