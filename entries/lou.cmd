@@ -589,6 +589,42 @@ $$
 $$
 W
   ====
+  - [[Page~251 before #1: (5)魯]]
+    --
+    (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
+    --
+  - [[Page~251 #2: (5)櫓(5)艣]]
+    ==
+    - A great buckler of wood;
+    - a moving tower;
+    - the scull on the stern of boats;
+    - _(5)l(o\) sut(7)_
+        [[lou5 seot1]]
+        the scull pivot;
+    - _(1)t(')(u/)i (5)l(o\)_
+        [[teoi1 lou5]],
+        push the scull, _i.~e._ starboard the helm;
+    - _(1)m(a/)n (5)l(o\)_
+        [[maan1 lou5]],
+        port the helm;
+    - _(2)t(')ai (5)l(o\) (5)m(i/)_
+        [[tai2 lou5 mei5]],
+        lookout for the scull;
+    - _(4)i(u/) (5)l(o\)_
+        [[jiu4 lou5]],
+        to scull;
+    - _(5)l(o\) p(')(a/)n(3)_
+        [[lou5 paan3]],
+        the scull tie.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~250 #14: (5)老]]
     ==
     - Old, seventy years of age;
