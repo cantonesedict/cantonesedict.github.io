@@ -777,3 +777,35 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 before #1: (5)魯]]
+    --
+    (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
+    --
+  - [[Page~251 #5: (5)鹵]]
+    ==
+    - Salt, rock salt;
+    - salt licks, salt ponds, or lands from which salt is obtained;
+    - barren lands;
+    - the 197th~radical [[U+2FC4 ⿄ "salt"]] of characters pertaining to salt;
+    - uncivil, rude;
+    - _(5)l(o\) m(i/)(6)_
+        [[lou5 mei6-2]]
+        meat corned with spirits;
+    - _(5)l(o\) p(o\)(6)_
+        [[lou5 bou6]]
+        order of the emperor's traveling;
+    - _(4)shun (5)l(o\)_
+        [[seon4 lou5]],
+        barren land;
+    - _~~(4)l(o\)~~ ``(5)l(o\)`` (2)ts(')(o\)_
+        [[lou5 cou2]],
+        careless, heedless.
+    ==
+  ====
+$$
+##>
