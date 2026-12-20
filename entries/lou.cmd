@@ -994,3 +994,53 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~252 #5: 露(6)]]
+    ==
+    - Dew, mist which comes in drops;
+    - to bedew;
+    - to bless;
+    - to disclose, to divulge;
+    - to make manifest, to open, to show through, to exhibit;
+    - naked, disclosed, apparent;
+    - _l(o\)(6) (1)t(')(i/)n_
+        [[lou6 tin1]],
+        open to the sky;
+    - _l(o\)(6) (2)shui_
+        [[lou6 seoi2]],
+        dew;
+    - _p(a/)i(6) l(o\)(6)_
+        [[baai6 lou6]]
+        to let out (a secret);
+    - _l(o\)(6) (2)ch(')(i/)_
+        [[lou6 ci2]],
+        exposed teeth;
+    - _(4)'m l(o\)(6) m(i/)n(6)_
+        [[m4 lou6 min6]]
+        not to see a visitor;
+    - _(4)ts(')ong (4)t(')au l(o\)(6) (5)m(i/)_
+        [[cong4 tau4 lou6 mei5]],
+        the cat at last let out of the bag;
+    - _(1)f(a/) l(o\)(6) (2)shui_
+        [[faa1 lou6 seoi2]],
+        cologne water;
+    - _l(o\)(6) p(o\)(6)_
+        [[lou6 bou6]]
+        general orders in an army;
+    - _l(o\)(6) (4)ying_
+        [[lou6 jing4]],
+        to see the real form or nakedness of;
+    - _(2)t(a/) h(a/)m(3) l(o\)(6)_
+        [[daa2 haam3 lou6]]
+        to gape;
+    - _l(o\)(6) ch(')ut(7) (5)m(a/) (2)ch(a/)u_
+        [[lou6 ceot1 maa5 zaau2]],
+        the secret is out, it is found out.
+    ==
+  ====
+$$
+##>
