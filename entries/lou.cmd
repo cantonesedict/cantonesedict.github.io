@@ -827,6 +827,18 @@ $$
 $$
 W
   ====
+  - [[Page~252 #2: 璐(6)]]
+    ==
+    - A valuable and beautiful gem.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~251 #6: 賂(6)]]
     ==
     - To give a present to one, to bribe, to corrupt;
