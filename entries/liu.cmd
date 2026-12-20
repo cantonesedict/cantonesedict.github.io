@@ -283,6 +283,24 @@ $$
 $$
 W
   ====
+  - [[Page~250 #12: (4)獠 _(4)L(o\)_ (lou4); _(4)Li(u/)_ (liu4) optional, here enforced]]
+    ==
+    - To hunt by night by torches, as in deer-stalking.
+    ==
+    --
+    ~~Also read~~ ``Read`` _(4)li(u/)_ [[liu4]].
+    --
+    --
+    This is considered the most correct form of the next [[佬]]. <# TODO: $佬lou2 (Fan Wan) #>
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~245 #6: (4)療]]
     ==
     - To heal, to cure diseases;
