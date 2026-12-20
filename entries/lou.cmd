@@ -830,6 +830,26 @@ $$
 $$
 W
   ====
+  - [[Page~252 #8: 嫪(6)]]
+    ==
+    - To hanker after, to dote on;
+    - concupiscence, lustful affection for;
+    - _l(u:)n(6) l(o\)(6)_
+        [[lyun6 lou6]]
+        sick for love;
+    - _L(o\)(6) Tuk(9)_
+        [[lou6 duk6]]
+        a paramour of the mother of Tsin Ch(i/)-hw(a/)ng [[秦始皇]];
+        hence, a libertine, a Sir Francis Chartres.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~252 #7: 潦(6)]]
     ==
     - A great rain, an inundation, a rushing torrent caused by rains;
