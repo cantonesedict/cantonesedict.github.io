@@ -137,6 +137,18 @@ W
     ====
     - to receive one, to meet one coming.
     ====
+  - [[Page~722 #8: (4)來]]
+    ====
+    - Is occasionally put in for rhythm;
+    - as _shap(9) (4)loi (2)p(a/) (1)kung_
+        [[sap6 loi4 baa2 gung1]],
+        ten and more bows;
+    - _yat(7) (4)loi_ [[jat1 loi4]]---_(i/)(6) (4)loi_ [[ji6 loi4]],
+        now because---therefore;
+    - _(i/)(6) (4)loi (4)loi_
+        [[ji6 loi4 loi4]],
+        common, not fine.
+    ====
   ======
 $$
 ##>
