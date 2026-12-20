@@ -1047,6 +1047,17 @@ W
         [[lou6 gaang3 suk6]]
         I know the way well.
     ==
+  - [[Page~722 #7: 路(6)]]
+    --
+    A colloquial word.
+    --
+    ==
+    - To pour from one vessel into another, to decant;
+    - _l(o\)(6) yat(7) (4)ch(')ing (4)yau_
+        [[lou6 jat1 cing4 jau4]],
+        to pour out oil from a standard jar
+        (_i.e._ in order to save weighing it).
+    ==
   ====
 $$
 ##>
