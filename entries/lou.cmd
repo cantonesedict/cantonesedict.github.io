@@ -168,6 +168,21 @@ $$
 $$
 W
   ====
+  - [[Page~722 #4: (4)嘐]]
+    ==
+    - Verbose;
+    - _(4)l(o\) (1)ch(a/)u_
+        [[lou4 zaau1]],
+        talkative, wordy.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #10: (4)壚]]
     ==
     - Black, stiff clods, not yet harrowed;
