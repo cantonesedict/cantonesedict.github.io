@@ -814,6 +814,19 @@ $$
 $$
 W
   ====
+  - [[Page~252 #1: 潞(6)]]
+    ==
+    - A river in Shens(i/) [[陝西]] in the prefecture of L(u/)-ng(a/)u [[]];
+    - a river in Yunn(a/)n [[雲南]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~251 #6: 賂(6)]]
     ==
     - To give a present to one, to bribe, to corrupt;
