@@ -166,3 +166,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #3: (4)睞]]
+    ==
+    - The pupil of the eye distorted, to squint;
+    - _(5)m(i/)n (4)loi_
+        [[min5 loi4]],
+        to glance at sideways, to look at earnestly.
+    ==
+  ====
+$$
+##>
