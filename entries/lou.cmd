@@ -476,3 +476,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~250 #9: (4)鸕]]
+    ==
+    - The fishing cormorant,
+      called _(4)l(o\) (4)ts(')z'_ [[lou4 ci4]],
+      and poetically _(1)(u/) (2)kwai_ [[wu1 gwai2]], the black devil.
+    ==
+  ====
+$$
+##>
