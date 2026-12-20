@@ -830,6 +830,23 @@ $$
 $$
 W
   ====
+  - [[Page~252 #7: 潦(6)]]
+    ==
+    - A great rain, an inundation, a rushing torrent caused by rains;
+    - to macerate, to soak;
+    - a collection of water;
+    - _(4)hang l(o\)(6)_
+        [[hang4 lou6]]
+        a torrent.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~252 #1: 潞(6)]]
     ==
     - A river in Shens(i/) [[陝西]] in the prefecture of L(u/)-ng(a/)u [[]];
