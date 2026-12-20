@@ -198,6 +198,29 @@ $$
 $$
 W
   ====
+  - [[Page~253 #6: (4)萊]]
+    ==
+    - A thistle, wild herbs growing in waste places;
+    - waste, sterile, untilled ground;
+    - to clear up jungle;
+    - _(4)t(')(i/)n (4)loi_
+        [[tin4 loi4]],
+        a fallow, or neglected field;
+    - _(4)loi fuk(9)_
+        [[loi4 fuk6]]
+        a turnip;
+    - _(4)loi (2)ts(')(o\)_
+        [[loi4 cou2]],
+        a sow thistle, its leaves are esculent.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~253 #5: (4)騋]]
     ==
     - A mare, seven cubits high;
