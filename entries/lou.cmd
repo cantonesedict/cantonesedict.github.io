@@ -814,6 +814,22 @@ $$
 $$
 W
   ====
+  - [[Page~252 #4: 勞(6)]]
+    ==
+    - To reward labor, to remember services in order to reward them;
+    - to console, to commend, to assist;
+    - _(1)kwan l(o\)(6) tsak(7) p(a/)i(3)_
+        [[gwan1 lou6 zak1 baai3]]
+        return thanks for the prince's rewards.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~252 #1: 潞(6)]]
     ==
     - A river in Shens(i/) [[陝西]] in the prefecture of L(u/)-ng(a/)u [[]];
