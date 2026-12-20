@@ -21,3 +21,35 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #10: 咯(8)]]
+    ==
+    - Disputatious;
+    ==
+    --
+    read _kok(8)_ [[gok3]]
+    --
+    ==
+    - a cock's cry.
+    ==
+    --
+    A colloquial final particle, like _(4)lo_ [[lo4]], used in answers, implying
+    --
+    ==
+    - indeed, certainly;
+    - finished, done;
+    - so;
+    - _hai(6) lok(8)_
+        [[hai6 lok3]]
+        yes, indeed;
+    - _tsau(6) (2)k(o\)m lok(8)_
+        [[zau6 gam2 lok3]]
+        well, that'll do.
+    ==
+  ====
+$$
+##>
