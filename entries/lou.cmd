@@ -712,6 +712,33 @@ W
     --
     (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
     --
+  - [[Page~251 #3: (5)虜]]
+    ==
+    - To seize, to capture, to take alive in war;
+    - captives, prisoners;
+    - a slave to, devoted to;
+    - _(2)shau (4)ts(')(i/)n (5)l(o\)_
+        [[sau2 cin4 lou5]],
+        a slave to money;
+    - _(5)l(o\) l(e/)uk(9)_
+        [[lou5 loek6]]
+        to capture;
+    - _(5)l(o\) (4)yan lak(9) shuk(9)_
+        [[lou5 jan4 lak6 suk6]]
+        to seize and hold men for ransom.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
+  - [[Page~251 before #1: (5)魯]]
+    --
+    (The next six [[魯, 櫓艣, 虜, 擄, 鹵]] are frequently pronounced _l(u/)_.)
+    --
   - [[Page~251 #1: (5)魯]]
     ==
     - Blunt, stupid, dull, obtuse;
