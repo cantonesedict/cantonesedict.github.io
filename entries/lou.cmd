@@ -154,6 +154,22 @@ $$
 $$
 W
   ====
+  - [[Page~250 #2: (4)瀘]]
+    ==
+    - Name of a river in the east of Ki(a/)ngs(i/) [[江西]];
+    - an inferior prefecture in Sz'chuen [[四川]] on the Y(a/)ngtsz' ki(a/)ng [[揚子江]];
+    - _(4)l(o\) (2)shui_
+        [[lou4 seoi2]],
+        a tributary of the ~~Yangtsz'~~ ``Y(a/)ngtsz'`` [[揚子]] in Sz'chuen [[四川]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~249 #9: (4)爐(4)炉]]
     ==
     - A fire-place, brazier, grate, stove, chafing-dish, chimney,
