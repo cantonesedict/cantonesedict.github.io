@@ -133,6 +133,40 @@ $$
 $$
 W
   ====
+  - [[Page~256 #11: (5)旅]]
+    ==
+    - A battalion of 500~men;
+    - a stranger, a visitor, a guest, a sojourner;
+    - a company, many;
+    - to travel about or to other provinces;
+    - to lodge;
+    - an imperial sacrifice to heaven;
+    - a path;
+    - orderly, to arrange in order;
+    - foreign;
+    - self-planted grain;
+    - _(4)hang (5)l(u:)_
+        [[hang4 leoi5]],
+        a traveler;
+    - _(5)l(u:) h(a/)k(8)_ [[leoi5 haak3]]
+        or
+      _(1)sh(e/)ung (5)l(u:)_ [[soeng1 leoi5]],
+        a traveling merchant;
+    - _(5)l(u:) ts(')z'(3)_
+        [[leoi5 ci3]]
+        in order;
+    - _(5)l(u:) t(i/)m(3)_
+        [[leoi5 dim3]]
+        a lodging-house.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #10: (5)裏; here normalised to 裡]]
     --
     This character [[裏]] is often pronounced _(5)l(u:)_ [[leoi5]],
