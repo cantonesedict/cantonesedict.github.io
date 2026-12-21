@@ -564,6 +564,18 @@ $$
 $$
 W
   ====
+  - [[Page~256 #5: (4)蔞 _(4)L(u:)_ (leoi4); here normalised to _(4)Lau_ (lau4)]]
+    ==
+    - A plant, used to boil with fish, in order to give it a pleasant flavor.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~227 #8: (4)螻]]
     ==
     - The mole-cricket, called _(1)k(u/) (4)lau_ [[gu1 lau4]]_;_
