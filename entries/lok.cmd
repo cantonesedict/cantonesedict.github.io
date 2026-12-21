@@ -53,3 +53,30 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #11: 烙(8)]]
+    ==
+    - To burn in, to brand;
+    - to spit, to toast, to cook by roasting;
+    - red hot;
+    - a branding-iron;
+    - _(2)t(a/) yan(3) lok(8)_
+        [[daa2 jan3 lok3]]
+        to brand;
+    - _lok(8) t(')(i/)t(8)_
+        [[lok3 tit3]]
+        a spit-iron;
+    - _lok(8) (1)kon_
+        [[lok3 gon1]],
+        to toast or roast till dry;
+    - _lok(8) t(o\)(3) (1)tsi(u/)_
+        [[lok3 dou3 ziu1]],
+        roast it thoroughly.
+    ==
+  ====
+$$
+##>
