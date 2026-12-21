@@ -219,3 +219,25 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~255 #10: (4)閬]]
+    ==
+    - A lofty door;
+    - vacant, empty, unoccupied;
+    - _(4)long (5)(u:)n_
+        [[long4 jyun5]],
+        fairy land;
+    - _(1)k(o\) (4)long_
+        [[gou1 long4]],
+        a high gateway;
+    - _(4)long (4)long_
+        [[long4 long4]],
+        extensive, waste.
+    ==
+  ====
+$$
+##>
