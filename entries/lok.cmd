@@ -147,3 +147,25 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~254 #2: 酪(8)]]
+    ==
+    - Cream;
+    - dried milk;
+    - racky made from mare's milk;
+    - fat, greasy, unctuous;
+    - _hang(6) lok(8)_ [[hang6 lok3]]
+        or
+      _hang(6) (4)yan (4)ch(')(a/)_ [[hang6 jan4 caa4]],
+        an emulsion of almonds;
+    - _(5)(u:) lok(8)_
+        [[jyu5 lok3]]
+        thickened milk, porridge.
+    ==
+  ====
+$$
+##>
