@@ -223,3 +223,84 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~254 #6: 落(9)]]
+    ==
+    - The fall of the leaf or of rain;
+    - to scatter about;
+    - to fall, to tumble off, to let fall, to fall into;
+    - to descend, to gather at, to come down to;
+    - to lay a thing down;
+    - to put into, to enter, as an item in an account;
+    - the place to which one falls, one's gathering place;
+    - settled, fixed, arranged;
+    - _lok(9) (4)loi_
+        [[lok6 loi4]],
+        come down;
+    - _lok(9) s(u:)t(8)_
+        [[lok6 syut3]]
+        it snows;
+    - _(1)ts(')(u:)n lok(9)_
+        [[cyun1 lok6]]
+        a village;
+    - _t(i/)t(8) lok(9) t(i/)(6)_
+        [[dit3 lok6 dei6]]
+        fell to the ground;
+    - _lok(9) k(a/)(3)_
+        [[lok6 gaa3]]
+        the price has fallen;
+    - _lok(9) pok(9)_
+        [[lok6 bok6]]
+        reduced in wealth, poor;
+    - _lok(9) (4)shing_
+        [[lok6 sing4]],
+        the job is completed;
+    - _t(a/)i(6) (1)fong lok(9)_
+        [[daai6 fong1 lok6]]
+        a term for the five years in the cycle
+        with tsz'(6) [[zi6]] in their name;
+    - _lok(9) lik(9)_
+        [[lok6 lik6]]
+        be smart;
+    - _lok(9) teng(6)_
+        [[lok6 deng6]]
+        to pay bargain money;
+    - _lok(9) m(i/)n(6)_
+        [[lok6 min6-2]]
+        to upbraid, to abuse with foul language;
+    - _lok(9) (2)p(u/)n (4)ts(')(i/)n_
+        [[lok6 bun2 cin4]]
+        to advance capital;
+    - _lok(9) pat(7)_
+        [[lok6 bat1]]
+        to begin a work, to commence writing;
+    - _lok(9) tsoi(6) (1)p(i/)n ch(')(u:)(3)_
+        [[lok6 zoi6 bin1 cyu3]]
+        where has it gone to?
+        where is he at work?
+    - _lok(9) f(a/)t(8)_
+        [[lok6 faat3]]
+        to shave off the hair, to lose the hair;
+    - _lok(9) (1)kong_
+        [[lok6 gong1]],
+        sunset;
+    - _lok(9) (4)sh(u:)n_
+        [[lok6 syun4]],
+        to go aboard;
+    - _lok(9) (1)sh(a/)_
+        [[lok6 saa1]],
+        to mix in sand;
+    - _lok(9) (4)t(')au fo(3)_
+        [[lok6 tau4 fo3]]
+        export cargo;
+    - _lok(9) (1)sam_
+        [[lok6 sam1]],
+        be easy about.
+    ==
+  ====
+$$
+##>
