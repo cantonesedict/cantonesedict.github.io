@@ -286,3 +286,45 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~256 #1: 浪(6)]]
+    ==
+    - Waves, billows, surges;
+    - a drum;
+    - dissipated, extravagant, wasteful, profligate;
+    - impertinent, disrespectful;
+    - unsettled, unfixed in mind;
+    - _mong(6) long(6)_
+        [[mong6 long6]]
+        rude and unmannerly;
+    - _(1)fung long(6)_
+        [[fung1 long6]]
+        waves;
+    - _long(6) ~~t(')^ong(6)~~ ``tong(6)``_
+        [[long6 dong6]]
+        vagabondish, inconstant;
+    - _y(e/)uk(8) long(6)_
+        [[joek3 long6]]
+        ridiculing, audacious;
+    - _long(6) (2)tsz'_
+        [[long6 zi2]]
+        a spendthrift;
+    - _long(6) yung(6)_
+        [[long6 jung6]]
+        wasteful;
+    - _long(6) (5)(u:) (1)f(a/) (4)(i/)n_
+        [[long6 jyu5 faa1 jin4]],
+        foolish and lewd talk.
+    ==
+    --
+    Read _(4)long_ [[long4]],
+    in the river _(1)Ts(')ong (4)long_ [[cong1 long4]]
+    in Sh(a/)ntung [[山東]].
+    --
+  ====
+$$
+##>
