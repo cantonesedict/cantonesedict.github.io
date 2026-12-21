@@ -241,3 +241,32 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~255 #11: (5)朗]]
+    ==
+    - Clear, lustrous, bright, as the moon;
+    - distinct utterance;
+    - lustre, clearness;
+    - _(1)kwong (5)long_
+        [[gwong1 long5]],
+        light;
+    - _(1)ts(')ing (5)long_
+        [[cing1 long5]],
+        limpid, pure;
+    - _(5)long chi(u/)(3)_
+        [[long5 ziu3]]
+        to receive or ask assistance of, blessed of;
+    - _(u:)t(9) (5)long_
+        [[jyut6 long5]],
+        moonshine;
+    - _(5)long (5)long tsung(6) (1)king_
+        [[long5 long5 zung6 ging1]],
+        to recite the classics in a clear voice.
+    ==
+  ====
+$$
+##>
