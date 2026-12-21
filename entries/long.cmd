@@ -21,3 +21,43 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~255 #1: (4)郞; here normalised to 郎]]
+    ==
+    - A place or summer-house in the L(u/) [[魯]] state;
+    - a term of respect for officers and persons;
+    - a gentleman;
+    - a male;
+    - _ling(6) (4)long_
+        [[ling6 long4-2]],
+        your son;
+    - _(1)san (4)long_
+        [[san1 long4-2]],
+        a ~~brideroom~~ ``bridegroom``;
+    - _(1)ts(')an (1)k(a/) (4)long_
+        [[can1 gaa1 long4]],
+        attendants at a bridal procession;
+    - _(2)kon (1)ch(u:) (4)long_
+        [[gon2 zyu1 long4]],
+        to lead a boar to sow;
+    - _(4)long (1)kwan_
+        [[long4 gwan1]],
+        my husband;
+    - _p(u/)n(6) (4)long_
+        [[bun6 long4-2]],
+        groomsmen;
+    - _t(a/)i(6) ling(6) (4)long_ [[daai6 ling6 long4-2]],
+      _(i/)(6) ling(6) (4)long_ [[ji6 ling6 long4-2]],
+        first young gentleman, second young gentleman;
+        these terms are added by others to the names of sons;
+    - _t(a/)i(6) (4)long_
+        [[daai6 long4]]
+        is a term a wife gives her husband's eldest brother.
+    ==
+  ====
+$$
+##>
