@@ -26,6 +26,21 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~256 #7: (4)櫚]]
+    ==
+    - A kind of palm, with pointed, sharp leaves;
+    - _(4)l(u:) muk(9)_
+        [[leoi4 muk6]]
+        a fine grained red wood from Annam [[安南]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #6: (4)閭]]
     ==
     - The gate of a village or lane, a gate;
