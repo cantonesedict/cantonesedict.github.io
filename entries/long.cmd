@@ -268,6 +268,24 @@ $$
 $$
 W
   ====
+  - [[Page~722 #10: (5)塱]]
+    --
+    An unauthorized character.
+    --
+    ==
+    - A bank raised around a field, a raised field, a plateau or terrace;
+    - _(1)tung (5)long_
+        [[dung1 long5 東塱]],
+        a village near F(a/)-t(i/) [[faa dei 花地]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #11: (5)朗]]
     ==
     - Clear, lustrous, bright, as the moon;
