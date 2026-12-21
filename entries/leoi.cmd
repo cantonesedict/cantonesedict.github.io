@@ -86,6 +86,28 @@ $$
 $$
 W
   ====
+  - [[Page~256 #9: (5)侶]]
+    ==
+    - A colleague, a companion, a fellow;
+    - to associate with, to accompany;
+    - _(4)hang (5)l(u:)_
+        [[hang4 leoi5]],
+        a traveling comrade;
+    - _k(i/)t(8) (5)l(u:)_
+        [[git3 leoi5]],
+        to agree to go in a company, to make up a party;
+    - _p(u/)n(6) (5)l(u:)_
+        [[bun6 leoi5]],
+        a partner.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #8: (5)呂]]
     ==
     - The spine;---represented by the character;
