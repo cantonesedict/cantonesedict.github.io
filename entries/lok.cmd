@@ -58,6 +58,26 @@ $$
 $$
 W
   ====
+  - [[Page~254 #5: 洛(8)]]
+    ==
+    - A fine river in Hon(a/)n [[河南]], a large tributary of the Yellow River;
+    - the dazzling glare from water;
+    - _Lok(8) (4)y(e/)ung_
+        [[lok3 joeng4 洛陽]],
+        the ancient Lohy(a/)ng [[洛陽]] in Hon(a/)n [[河南]],
+        the capital of Fuhh(i/) [[伏羲]];
+    - _lok(8) (4)y(e/)ung (1)f(a/)_
+        [[lok3 joeng4 faa1]],
+        a caryophyllus.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~253 #11: 烙(8)]]
     ==
     - To burn in, to brand;
