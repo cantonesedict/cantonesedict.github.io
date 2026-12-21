@@ -80,3 +80,45 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~253 #12: 絡(8)]]
+    ==
+    - Hemp not yet rotted;
+    - silky cotton fibres, staple of cotton;
+    - continuous, joined;
+    - to bind, to tie around;
+    - to encompass;
+    - a coarse net, used to carry boxes in, slings;
+    - the blood vessels;
+    - _mak(9) lok(8)_
+        [[mak6 lok3]]
+        the pulse;
+    - _(4)l(u:)n lok(8)_
+        [[lyun4 lok3]]
+        mutual assistance, joined;
+    - _lok(8) (5)m(a/) (4)t(')au_
+        [[lok3 maa5 tau4]],
+        to halter a horse;
+    - _(1)sam (1)p(a/)u lok(8)_
+        [[sam1 baau1 lok3]]
+        the pericardium;
+    - _yat(7) t(u/)i(3) (4)t(')ang lok(8)_
+        [[jat1 deoi3 tang4 lok3]]
+        a pair of rattan slings;
+    - _s(i/)n(3) lok(8)_
+        [[sin3 lok3]]
+        netted slings;
+    - _shau(6) (4)yan (4)lung lok(8)_
+        [[sau6 jan4 lung4 lok3]]
+        duped, taken in;
+    - _lok(8) (4)ch(')au_
+        [[lok3 cau4]],
+        a sort of sarsnet.
+    ==
+  ====
+$$
+##>
