@@ -81,3 +81,28 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~256 #8: (5)呂]]
+    ==
+    - The spine;---represented by the character;
+    - tones in music;
+    - _luk(9) (5)l(u:)_
+        [[luk6 leoi5]],
+        the six flat notes;
+    - _(1)sam (5)l(u:) (1)ch(i/) (4)shan_
+        [[sam1 leoi5 zi1 san4]],
+        a loyal minister;
+    - _(5)L(u:) sung(3)_
+        [[leoi5 sung3]]
+        Spain;
+    - _(2)si(u/) (5)L(u:) sung(3)_
+        [[siu2 leoi5 sung3]]
+        Luzon or Manila.
+    ==
+  ====
+$$
+##>
