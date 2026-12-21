@@ -588,6 +588,27 @@ $$
 $$
 W
   ====
+  - [[Page~256 #4: (4)驢 _(4)L(u:)_ (leoi4); here normalised to _(4)L(o\)_ (lou4)]]
+    ==
+    - An ass;
+    - _(5)y(e/) ~~(4)l(u:)~~ ``(4)l(o\)``_
+        [[je5 lou4]],
+        a wild ass;
+    - _(2)k(i/)n ~~(4)l(u:)~~ ``(4)l(o\)``_
+        [[gin2 lou4]],
+        a limping or slow ass;
+    - _~~(4)l(u:)~~ ``(4)l(o\)`` (1)t(u/)i_
+        [[lou4 deoi1]],
+        ill-setting, as clothes, bulging out.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~250 #10: (4)鱸]]
     ==
     - A name for fishes like the Labrax family;
