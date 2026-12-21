@@ -174,6 +174,22 @@ $$
 $$
 W
   ====
+  - [[Page~254 #4: 雒(8)]]
+    ==
+    - A kind of bird;
+    - interchanged with the preceding [[駱]], and with the next [[洛]];
+    - _lok(8) lok(8) (4)(i/)n_
+        [[lok3 lok3 jin4]],
+        afraid.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~254 #3: 駱(8)]]
     ==
     - A white horse with a black mane;
