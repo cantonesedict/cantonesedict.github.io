@@ -144,6 +144,30 @@ $$
 $$
 W
   ====
+  - [[Page~255 #9: (4)蜋]]
+    ==
+    - A mantis, called _(4)t(')ong (4)long_ [[tong4 long4]],
+      _met._ ineffectual efforts;
+    - _(4)t(')ong (4)long p(o\)(6) (4)sh(i/)m_
+        [[tong4 long4 bou6 sim4]],
+        the mantis catches the cicada, (and the shrike catches the mantis).
+    ==
+    --
+    Also read _(4)l(e/)ung_ [[loeng4]]_;_
+    --
+    ==
+    - _(1)k(e/)ung (4)l(e/)ung_
+        [[goeng1 loeng4]],
+        the tumble-dung, a kind of Ateuchus.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #1: (4)郞; here normalised to 郎]]
     ==
     - A place or summer-house in the L(u/) [[魯]] state;
