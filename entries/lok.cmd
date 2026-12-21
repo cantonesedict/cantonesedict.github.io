@@ -274,6 +274,31 @@ $$
 $$
 W
   ====
+  - [[Page~254 #9: 爍(9)]]
+    --
+    Interchanged with _y(e/)uk(8)_ [[joek3]] 鑠.
+    --
+    ==
+    - Dead branches of trees;
+    - withered leaves.
+    ==
+    --
+    Read _ch(')(e/)uk(8)_ [[coek3]]
+    --
+    ==
+    - light, bright, splendid;
+    - brilliant, refulgent;
+    - to shine, to glisten;
+    - to embellish.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~254 #6: 落(9)]]
     ==
     - The fall of the leaf or of rain;
