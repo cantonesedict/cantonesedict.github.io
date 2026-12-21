@@ -85,6 +85,31 @@ $$
 $$
 W
   ====
+  - [[Page~254 #1: 犖(8)]]
+    ==
+    - A speckled or brindled cow;
+    - open, manifested, patent;
+    - _pok(8) lok(8)_
+        [[bok3 lok3]]
+        a particolored ox;
+    - _ch(')(e/)uk(8) lok(8)_
+        [[coek3 lok3]]
+        preëminent, to excel, distinguished;
+    - _lok(8) lok(8)_
+        [[lok3 lok3]]
+        clearly understood;
+    - _lok(8) hok(8)_
+        [[lok3 hok3]]
+        hard and even, like a good road.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~253 #12: 絡(8)]]
     ==
     - Hemp not yet rotted;
