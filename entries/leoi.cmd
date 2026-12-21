@@ -26,6 +26,30 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~256 #6: (4)閭]]
+    ==
+    - The gate of a village or lane, a gate;
+    - a hamlet of 25~houses;
+    - a habitation;
+    - to dwell;
+    - _(4)m(u/)n (4)l(u:)_
+        [[mun4 leoi4]],
+        a dwelling;
+    - _(2)(i/) (4)l(u:)_
+        [[ji2 leoi4]],
+        leaning against the door---and hoping for one's return;
+    - _(4)l(u:) (5)l(i/)_
+        [[leoi4 lei5]],
+        a village gate.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #8: (4)騾 _(4)Lo_ (lo4); here normalised to _(4)Lui_ (leoi4)]]
     ==
     - A mule;
