@@ -169,3 +169,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~254 #3: 駱(8)]]
+    ==
+    - A white horse with a black mane;
+    - _Lok(8) (4)t(')(i/)n_
+        [[lok3 tin4]],
+        a country near Ann(a/)m [[安南]];
+    - _lok(8) (4)t(')o_
+        [[lok3 to4]]
+        a camel.
+    ==
+  ====
+$$
+##>
