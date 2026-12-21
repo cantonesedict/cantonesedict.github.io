@@ -111,6 +111,21 @@ $$
 $$
 W
   ====
+  - [[Page~255 #7: (4)筤]]
+    ==
+    - Young bamboos,
+      called _(1)ts(')ong (4)long chuk(7)_ [[cong1 long4 zuk1]]_;_
+    - a basket;
+    - a screen for a carriage.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #1: (4)郞; here normalised to 郎]]
     ==
     - A place or summer-house in the L(u/) [[魯]] state;
