@@ -26,6 +26,29 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~255 #2: (4)廊]]
+    ==
+    - Rooms or porches on the two sides of a hong between the halls,
+      or on the sides of court, somewhat like a gallery or corridor;
+    - chambers adjoining a hall;
+    - _(4)ts(')un (4)long_
+        [[ceon4 long4]],
+        a portico or porch, where watchmen stay;
+    - _(4)long mi(u/)(6) (4)ts(')oi_
+        [[long4 miu6 coi4]],
+        distinguished talents---as of statesmen;
+    - _(4)long (5)m(o\)_
+        [[long4 mou5]],
+        side galleries.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #1: (4)郞; here normalised to 郎]]
     ==
     - A place or summer-house in the L(u/) [[魯]] state;
