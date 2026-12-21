@@ -118,3 +118,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~255 #5: (4)鋃]]
+    ==
+    - Interchanged with the last [[琅]];
+    - a kind of locket;
+    - _(1)kam (4)long (1)tong_
+        [[gam1 long4 dong1]],
+        a little bell.
+    ==
+  ====
+$$
+##>
