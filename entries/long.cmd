@@ -68,6 +68,21 @@ $$
 $$
 W
   ====
+  - [[Page~255 #4: (4)瑯(4)琅]]
+    ==
+    - Ornaments made of coral, called _(4)long (1)kon_ [[long4 gon1]]_;_
+    - _(4)long (1)tong_
+        [[long4 dong1]],
+        a sort of necklace or clasp for the neck.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #1: (4)郞; here normalised to 郎]]
     ==
     - A place or summer-house in the L(u/) [[魯]] state;
