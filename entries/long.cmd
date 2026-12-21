@@ -68,6 +68,34 @@ $$
 $$
 W
   ====
+  - [[Page~255 #6: (4)狼]]
+    ==
+    - A wolf or jackal, a beast whose howl scares animals;
+    - cruel, furious, oppressive;
+    - _(4)ch(')(a/)i (4)long (1)tong t(o\)(6)_
+        [[caai4 long4 dong1 dou6]]
+        a wolf is in the road---said of cruel rulers;
+    - _(4)long (1)sam_
+        [[long4 sam1]],
+        cruel;
+    - _(4)long tsik(9)_
+        [[long4 zik6]]
+        more than is wanted, scattered about, confused;
+    - _(4)long p(u/)i(3)_
+        [[long4 bui3]]
+        fettered, embarrassed, involved;
+    - _(4)long tuk(9)_
+        [[long4 duk6]]
+        truculent, callous and cruel.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #4: (4)瑯(4)琅]]
     ==
     - Ornaments made of coral, called _(4)long (1)kon_ [[long4 gon1]]_;_
