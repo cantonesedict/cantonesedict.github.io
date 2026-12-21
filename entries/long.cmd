@@ -26,6 +26,28 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~722 #9: ^_(2)Long_ (long2).; here assigned to {𠺘=⿰口浪}]]
+    --
+    A colloquial word.
+    --
+    ==
+    - To rinse, as the mouth;
+    - to rub around in the water;
+    - _(2)long (1)kon tseng(6)_
+        [[long2 gon1 zeng6]]
+        rinse it clean, as a plate;
+    - _(2)long (1)fan_
+        [[long2 fan1]],
+        to make thin fritters by rolling the griddle.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #2: (4)廊]]
     ==
     - Rooms or porches on the two sides of a hong between the halls,
