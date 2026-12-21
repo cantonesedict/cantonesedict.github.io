@@ -49,6 +49,25 @@ $$
 $$
 W
   ====
+  - [[Page~255 #3: (4)桹(4)榔]]
+    ==
+    - A species of palm, the wood is good for sedan thills,
+      and the pith for food;
+    - _(2)kau (4)long_
+        [[gau2 long4]],
+        a species of Prunus, found in Kw(a/)ngtung [[廣東]];
+    - _(4)ming (4)long_
+        [[ming4 long4]],
+        a kind of rattle used to drive fish into nets.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #1: (4)郞; here normalised to 郎]]
     ==
     - A place or summer-house in the L(u/) [[魯]] state;
