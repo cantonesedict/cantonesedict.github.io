@@ -259,6 +259,21 @@ $$
 $$
 W
   ====
+  - [[Page~254 #8: 濼(9)]]
+    ==
+    - Name of a river in Sh(a/)ntung [[山東]].
+    ==
+    ==
+    - A bank, a large pool or estuary.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~254 #6: 落(9)]]
     ==
     - The fall of the leaf or of rain;
