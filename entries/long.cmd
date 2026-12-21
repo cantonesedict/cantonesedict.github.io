@@ -111,6 +111,24 @@ $$
 $$
 W
   ====
+  - [[Page~255 #8: (4)稂]]
+    ==
+    - Weeds in rice or grain, or whatever hinders its growth;
+    - _(4)long (5)yau_
+        [[long4 jau5]],
+        darnel, tare;
+    - _pat(7) (4)long pat(7) (5)yau_
+        [[bat1 long4 bat1 jau5]],
+        neither darnel nor grass---good for nothing.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~255 #7: (4)筤]]
     ==
     - Young bamboos,
