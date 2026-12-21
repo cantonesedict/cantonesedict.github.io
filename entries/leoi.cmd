@@ -128,3 +128,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~256 #10: (5)裏; here normalised to 裡]]
+    --
+    This character [[裏]] is often pronounced _(5)l(u:)_ [[leoi5]],
+    in the sense of within, inside.
+    --
+  ====
+$$
+##>
