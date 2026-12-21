@@ -228,6 +228,37 @@ $$
 $$
 W
   ====
+  - [[Page~254 #7: 樂(9)]]
+    ==
+    - Pleasure, joy, happiness, ease, gratulation;
+    - to rejoice in, to delight in, to take pleasure in, to esteem a pleasure;
+    - _lok(9) ~~(4)(u/)~~ ``(4)f(u/)`` (1)t(')(i/)n ming(6)_
+        [[lok6 fu4 tin1 ming6]]
+        pleased with fate, to accord with the decrees of heaven;
+    - _(4)hang lok(9) (4)t(')(o\)_
+        [[hang4 lok6 tou4]],
+        a portrait;
+    - _tsok(8) lok(9)_
+        [[zok3 lok6]]
+        to make merry;
+    - _lok(9) tak(7) (4)wai_
+        [[lok6 dak1 wai4]],
+        pleased to do;
+    - _(4)ho lok(9) (4)(u:) (1)ch(i/)_
+        [[ho4 lok6 jyu4 zi1]],
+        where shall I be better pleased?
+    - _lok(9) (1)sam_
+        [[lok6 sam1]],
+        contented.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~254 #6: 落(9)]]
     ==
     - The fall of the leaf or of rain;
