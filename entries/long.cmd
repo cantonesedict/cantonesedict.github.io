@@ -291,6 +291,47 @@ $$
 $$
 W
   ====
+  - [[Page~256 #2: 晾(6)]]
+    ==
+    - To dry in the sun;
+    - to hang up to dry;
+    - _long(6) (1)kon_
+        [[long6 gon1]]
+        hung up till dry;
+    - _long(6) (1)hoi_
+        [[long6 hoi1]],
+        spread out to dry;
+    - _(1)yam long(6)_
+        [[jam1 long6]]
+        dry it in the shade.
+    ==
+    --
+    Read _long(3)_ [[long3]];
+    --
+    ==
+    - a colloquial word;
+    - to stand a thing on trestles,
+      or on whatever will raise it from the ground;
+    - to put a thing upon a shelf or place;
+    - to chock or shore up;
+    - _long(3) (2)h(i/) (5)k(')(u:)_
+        [[long3 hei2 keoi5]],
+        raise it from the ground;
+    - _long(3) (1)k(o\) tik(7)_
+        [[long3 gou1 dik1]]
+        raise it a little higher;
+    - _(4)sh(u:)n (2)p(i/) shek(9) long(3) ch(u:)(6)_
+        [[syun4 bei2 sek6 long3 zyu6]]
+        the ship is stranded on the rock.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #1: 浪(6)]]
     ==
     - Waves, billows, surges;
