@@ -270,3 +270,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~255 #12: 埌(6)]]
+    ==
+    - A cemetery, a tomb,
+      called _(4)f(a/)n long(6)_ [[faan4 long6]] in Sh(a/)ns(i/) [[山西]];
+    - _fong(3) long(6)_
+        [[fong3 long6]]
+        a desert waste.
+    ==
+  ====
+$$
+##>
