@@ -202,6 +202,31 @@ $$
 $$
 W
   ====
+  - [[Page~256 #3: (4)廬 _(4)L(u:)_ (leoi4); here normalised to _(4)L(o\)_ (lou4)]]
+    ==
+    - A thatched hovel, a cottage, a choultry by the roadside;
+    - a lodge or shed in a field, for workmen;
+    - a poor house;
+    - a term for one's own house;
+    - to pass the night;
+    - _pai(6) ~~(4)l(u/)~~ ``(4)l(o\)``_
+        [[bai6 lou4]],
+        my house;
+    - _~~(4)l(u:)~~ ``(4)l(o\)`` sh(e/)(3)_
+        [[lou4 se3]]
+        a cottage, my lodgings;
+    - _(4)t(')(i/)n ~~(4)l(u:)~~ ``(4)l(o\)``_
+        [[tin4 lou4]],
+        a cabin in a field.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~250 #1: (4)櫨]]
     ==
     - A queen-post;
