@@ -133,6 +133,32 @@ $$
 $$
 W
   ====
+  - [[Page~257 #5: 屢(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
+    ==
+    - Frequently, reiterated, many times, often;
+    - continually, successively;
+    - prompt;
+    - _~~l(u:)(6)~~ ``(5)l(u:)`` ts(')z'(3)_
+        [[leoi5 ci3]]
+        many times;
+    - _~~l(u:)(6)~~ ``(5)l(u:)`` (4)n(i/)n_
+        [[leoi5 nin4]],
+        for many ears;
+    - _~~l(u:)(6) l(u:)(6)~~ ``(5)l(u:) (5)l(u:)``_
+        [[leoi5 leoi5]]
+        again and again;
+    - _~~l(u:)(6) l(u:)(6)~~ ``(5)l(u:) (5)l(u:)`` hai(6) (2)k(o\)m_
+        [[leoi5 leoi5 hai6 gam2]],
+        he is always just so---he is stupid.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #11: (5)旅]]
     ==
     - A battalion of 500~men;
