@@ -263,6 +263,27 @@ $$
 $$
 W
   ====
+  - [[Page~258 #11: (5)累]]
+    ==
+    - Interchanged with _~~l(u:)(6)~~ ``(5)l(u:)``_ [[leoi5]] 屢;
+    - to bind, to detain, to tie together;
+    - to lay on or above, to heap;
+    - repeatedly, often;
+    - _hai(6) (5)lui_
+        [[hai6 leoi5]],
+        to tie up;
+    - _(5)lui (1)sz'_
+        [[leoi5 si1]]
+        to emboss, to make raised figures on a plain surface.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #7: 縷(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
     ==
     - Hempen or silken fibres not yet spun;
