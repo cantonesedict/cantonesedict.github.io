@@ -354,6 +354,29 @@ $$
 $$
 W
   ====
+  - [[Page~258 #1: (5)攂 _(5)Lui_ (leoi5); often pronounced _Lui(6)_ (leoi6)]]
+    --
+    Interchanged with _~~(1)l(u/)i~~ ``(4)l(u/)i``_ [[leoi4]] 擂,
+    and often pronounced _lui(6)_ [[leoi6]]``.``
+    --
+    ==
+    - To drum, to beat a drum or gong;
+    - to turn over stones;
+    - _s(a/)t(8) ~~(5)lui~~ ``lui(6)`` p(')(a/)u(3)_
+        [[saat3 leoi6 paau3]]
+        to beat a reveille and fire a gun;
+    - _~~(5)lui~~ ``lui(6)`` (2)k(u/)_
+        [[leoi6 gu2]],
+        to drum.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~722 #11: 濾(6)]]
     ==
     - To filter, to strain liquids through a cloth;
