@@ -133,6 +133,39 @@ $$
 $$
 W
   ====
+  - [[Page~257 #14: (5)壘]]
+    ==
+    - A military wall, a rampart;
+    - to pile up, to heap, to lay on each other;
+    - a pile;
+    - reiterated;
+    - graves in a row;
+    - _(5)lui shek(9)_
+        [[leoi5 sek6]]
+        to pile up stones;
+    - robust, vigorous;
+    - form, figure;
+    - _(5)lui (2)lun (1)ch(i/) (4)ngai_
+        [[leoi5 leon5-2 zi1 ngai4]],
+        imminent danger---as of breaking a pile of eggs;
+    - _(1)kwan (5)lui_
+        [[gwan1 leoi5]],
+        an intrenched camp;
+    - _yat(7) (5)lui shek(9)_
+        [[jat1 leoi5 sek6]]
+        a heap of stones;
+    - _(5)lui pik(7) (4)ch(')an_
+        [[leoi5 bik1 can4]],
+        a constellation including parts of Capricorn, Aquarius and Pisces.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #5: 屢(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
     ==
     - Frequently, reiterated, many times, often;
