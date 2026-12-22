@@ -240,3 +240,21 @@ C
   ==
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~257 #4: 鑢(6)]]
+    ==
+    - A file, a rasp;
+    - a polishing tool;
+    - to file smooth, to give lustre to;
+    - to correct or reform one's self;
+    - _(4)mo l(u:)(6)_
+        [[mo4 leoi6]]
+        to polish, to file.
+    ==
+  ====
+$$
+##>
