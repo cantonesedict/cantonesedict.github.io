@@ -552,6 +552,25 @@ $$
 $$
 W
   ====
+  - [[Page~258 #10: 纇(6)]]
+    ==
+    - Knots in silk thread;
+    - a defect, a flaw;
+    - out of sorts;
+    - perverse, unmanageable;
+    - harsh;
+    - _(5)fan lui(6)_
+        [[fan5 leoi6]]
+        morose.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #3: {？=⿰訁盧}(6); here corrected to {𧭜=⿰訁慮}]]
     ==
     - Deceitful;
