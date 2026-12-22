@@ -131,6 +131,20 @@ $$
 $$
 W
   ====
+  - [[Page~259 #6: (4)罍]]
+    ==
+    - A sort of porcelain wine-vase with looped ears,
+      having clouds painted on it, to show its inexhaustibility;
+    - a bowl used in sacrifices.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #6: (4)閭]]
     ==
     - The gate of a village or lane, a gate;
