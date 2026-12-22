@@ -151,6 +151,14 @@ W
     - a kind of hod or basket to carry earth;
     - creeping plants.
     ==
+  - [[Page~259 #8: (4)蔂]]
+    --
+    Interchanged with the preceding [[虆]].
+    --
+    --
+    Also read _(4)lo_ [[lo4]],
+    in _(4)lo (5)l(i/)_ [[lo4 lei5]], a basket.
+    --
   ====
 $$
 ##>
