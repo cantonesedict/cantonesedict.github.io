@@ -363,6 +363,19 @@ $$
 $$
 W
   ====
+  - [[Page~258 #4: (5)鸓]]
+    ==
+    - A flying squirrel, called _(5)lui (2)sh(u:)_ [[leoi5 syu2]];
+    - they are considered medicinal, and allied to the bat.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #2: 慮(6)]]
     ==
     - To think upon anxiously, to expect, to care about, to feel sad for;
