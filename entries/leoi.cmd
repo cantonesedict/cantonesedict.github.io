@@ -108,6 +108,27 @@ $$
 $$
 W
   ====
+  - [[Page~258 #2: (5)儡]]
+    ==
+    - To destroy, to injure mutually, as in a fight;
+    - _p(a/)i(6) (5)lui_
+        [[baai6 leoi5]],
+        to rout;
+    - _f(a/)i(3) (5)lui_
+        [[faai3 leoi5]],
+        puppets, automatons;
+    - _tsz'(6) (5)lui (4)k(')(i/) (1)shan_
+        [[zi6 leoi5 kei4 san1]],
+        he injured himself.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #8: (5)呂]]
     ==
     - The spine;---represented by the character;
