@@ -220,3 +220,23 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~257 #3: {？=⿰訁盧}(6); here corrected to {𧭜=⿰訁慮}]]
+    ==
+    - Deceitful;
+    - to deceive;
+    - a man's name, Ch(a/)u Puhl(u:) [[趙不{𧭜=⿰訁慮}]] in the Sung [[宋]] dynasty.
+    ==
+  ====
+C
+  ==
+  - Williams misprints {𧭜=⿰訁慮} as ⿰訁盧; here corrected.
+    (Despite this, a residual stroke count of 15 is given against the character
+    on Page~809 in the character index.)
+  ==
+$$
+##>
