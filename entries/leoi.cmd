@@ -468,6 +468,47 @@ $$
 $$
 W
   ====
+  - [[Page~258 #8: 淚(6)泪(6)]]
+    ==
+    - To weep, to cry;
+    - tears;
+    - grief;
+    - _(4)lau (5)ng(a/)n lui(6)_
+        [[lau4 ngaan5 leoi6]]
+        to weep;
+    - _(5)(u:) lui(6)_
+        [[jyu5 leoi6]]
+        to rain tears, to weep bitterly;
+    - _(5)man lui(6)_
+        [[man5 leoi6]]
+        to dry up the tears;
+    - _(1)ch(u:) lui(6)_
+        [[zyu1 leoi6]]
+        pearly tears;
+    - _lui(6) (5)ng(a/)n_
+        [[leoi6 ngaan5]],
+        eyes red from weeping;
+    - _lui(6) (5)m(u/)n (1)ch(i/)m (1)k(')am_
+        [[leoi6 mun5 zim1 kam1]],
+        tears bedewed the coat;
+    - _(1)p(i/) lui(6)_
+        [[bei1 leoi6]]
+        tears and sorrow;
+    - _lui(6) (4)han_
+        [[leoi6 han4]],
+        the traces of tears;
+    - _lui(6) (4)ying (1)soi_
+        [[leoi6 jing4 soi1]],
+        tears wet his cheeks.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~722 #11: 濾(6)]]
     ==
     - To filter, to strain liquids through a cloth;
