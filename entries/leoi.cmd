@@ -406,6 +406,30 @@ $$
 $$
 W
   ====
+  - [[Page~258 #5: 戾(6)]]
+    ==
+    - To stoop, to bend, to crouch;
+    - to offend;
+    - to reach to, at;
+    - determined, set;
+    - curved, distorted, crooked;
+    - perverse, rebellious, stubborn;
+    - ungovernable, impenitent, criminal;
+    - _~~tsui(6)~~ ``ts(u/)i(6)`` lui(6)_
+        [[zeoi6 leoi6]]
+        wicked;
+    - _(4)(u:)n (1)f(i/) lui(6) (1)t(')(i/)n_
+        [[jyun4 fei1 leoi6 tin1]],
+        the kite flies to heaven.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~258 #1: (5)攂 _(5)Lui_ (leoi5); often pronounced _Lui(6)_ (leoi6)]]
     --
     Interchanged with _~~(1)l(u/)i~~ ``(4)l(u/)i``_ [[leoi4]] 擂,
