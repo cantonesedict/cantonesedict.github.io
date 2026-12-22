@@ -167,6 +167,21 @@ $$
 $$
 W
   ====
+  - [[Page~257 #1: (5)膂]]
+    ==
+    - The backbone, the spine;
+    - _(5)yau (5)l(u:) lik(9)_
+        [[jau5 leoi5 lik6]]
+        he has great strength.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #10: (5)裏; here normalised to 裡]]
     --
     This character [[裏]] is often pronounced _(5)l(u:)_ [[leoi5]],
