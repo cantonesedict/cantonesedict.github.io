@@ -22,6 +22,18 @@ OrdinaryDictionaryReplacement: #.properties-override
 ==
 </nav>
 
+<##
+$$
+W
+  ====
+  - [[Page~259 #1: (1){𧒽=⿰虫雷}]]
+    ==
+    - An edible salt-water oyster or clam, found in the waters off the Bogue.
+    ==
+  ====
+$$
+##>
+
 <## TODO: {𨀤=⿰𧾷耒} leoi1 ##>
 
 <##
