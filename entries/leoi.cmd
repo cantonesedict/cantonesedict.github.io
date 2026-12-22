@@ -290,6 +290,23 @@ $$
 $$
 W
   ====
+  - [[Page~722 #11: 濾(6)]]
+    ==
+    - To filter, to strain liquids through a cloth;
+    - to cleanse, to wash;
+    - to purify;
+    - _l(u:)(6) (2)shui (4)lo_
+        [[leoi6 seoi2 lo4]],
+        a straining cloth.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #3: {？=⿰訁盧}(6); here corrected to {𧭜=⿰訁慮}]]
     ==
     - Deceitful;
