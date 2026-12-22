@@ -193,6 +193,29 @@ $$
 $$
 W
   ====
+  - [[Page~257 #7: 縷(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
+    ==
+    - Hempen or silken fibres not yet spun;
+    - a forfeit of cloth;
+    - a hank or knot;
+    - _p(o\)(3) ~~l(u:)(6)~~ ``(5)l(u:)``_
+        [[bou3 leoi5]]
+        coarse cotton cloth;
+    - _(4)t(')i(u/) (1)fan ~~l(u:)(6)~~ ``(5)l(u:)`` sik(7)_
+        [[tiu4 fan1 leoi5 sik1]]
+        to arrange and speak of points in order;
+    - _yat(7) ~~l(u:)(6)~~ ``(5)l(u:)`` (1)sz'_
+        [[jat1 leoi5 si1]]
+        a knot of floss.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #1: (5)膂]]
     ==
     - The backbone, the spine;
