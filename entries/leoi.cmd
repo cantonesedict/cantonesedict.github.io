@@ -91,6 +91,22 @@ $$
 $$
 W
   ====
+  - [[Page~259 #4: (4)縲]]
+    ==
+    - To bind with ropes, to secure one, as a criminal;
+    - a black rope;
+    - _(4)l(u/)i s(i/)t(8)_
+        [[leoi4 sit3]]
+        fetters, bonds.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #6: (4)閭]]
     ==
     - The gate of a village or lane, a gate;
