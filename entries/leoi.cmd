@@ -316,6 +316,24 @@ $$
 $$
 W
   ====
+  - [[Page~258 #3: (5)藟]]
+    ==
+    - A kind of vine or melon;
+    - _kot(8) (5)lui_
+        [[got3 leoi5]],
+        a sort of gourd;
+    - _(1)ts(')(i/)n sui(3) (5)lui_
+        [[cin1 seoi3 leoi5]],
+        a sort of vine.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #10: (5)裏; here normalised to 裡]]
     --
     This character [[裏]] is often pronounced _(5)l(u:)_ [[leoi5]],
