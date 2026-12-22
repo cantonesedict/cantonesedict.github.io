@@ -193,6 +193,22 @@ $$
 $$
 W
   ====
+  - [[Page~257 #13: (5)磊]]
+    ==
+    - A heap or pile of stones;
+    - to pile or throw stones together into a pile;
+    - _(5)lui (5)lui lok(9) lok(9)_
+        [[leoi5 leoi5 lok6 lok6]]
+        clearly understanding.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #7: 縷(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
     ==
     - Hempen or silken fibres not yet spun;
