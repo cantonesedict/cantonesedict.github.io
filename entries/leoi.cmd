@@ -79,6 +79,51 @@ $$
 $$
 W
   ====
+  - [[Page~259 #2: (4)雷]]
+    ==
+    - Thunder;
+    - a deafening, thundering noise;
+    - to imitate, to do like;
+    - _(2)t(a/) (4)l(u/)i_ [[daa2 leoi4]],
+        or
+      _~~(4)hang~~ ``(4)h(a/)ng`` (4)l(u/)i_ [[haang4 leoi4]],
+        to thunder;
+    - _yat(7) (1)shing (4)l(u/)i_
+        [[jat1 sing1 leoi4]],
+        a clap of thunder;
+    - _(4)l(u/)i (1)kung_
+        [[leoi4 gung1]],
+        the Thunderer, _sc._ Jupiter tonans;
+    - _f(a/)n(6) (4)l(u/)i_
+        [[faan6 leoi4]],
+        killed with lightning;
+    - _(4)l(u/)i (4)t(')ung_
+        [[leoi4 tung4]],
+        to hit upon the same as another has;
+    - _(4)l(u/)i (1)kung (4)(u:)_
+        [[leoi4 gung1 jyu4-2]]
+        a tadpole;
+    - _(4)l(u/)i (1)kung (1)kwang_
+        [[leoi4 gung1 gwang1]]
+        a peal of thunder;
+    - _(4)l(u/)i p(')ek(8) p(')(o\)(3)_
+        [[leoi4 pek3 pou3-2]]
+        a shaving shop where money is lent at high rates;
+    - _(4)l(u/)i (1)p(i/)n_
+        [[leoi4 bin1]],
+        a flash of lightning;
+    - _(4)p(')ing t(i/)(6) yat(7) (1)shing (4)l(u/)i_
+        [[ping4 dei6 jat1 sing1 leoi4]],
+        a clap of thunder in a field, a sudden surprise.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~247 #8: (4)騾 _(4)Lo_ (lo4); here normalised to _(4)Lui_ (leoi4)]]
     ==
     - A mule;
