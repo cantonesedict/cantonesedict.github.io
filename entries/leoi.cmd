@@ -470,6 +470,32 @@ $$
 $$
 W
   ====
+  - [[Page~258 #6: ::~~{？=⿱⿰⿱幺辛攵皿}~~``盭``(6)::]]
+    ==
+    - Like the preceding [[戾]];
+    - to bind so as to force out the blood;
+    - incurable, virulent, as a disease;
+    - a plant furnishing a green dye;
+    - _ts(')(a/)k(9) lui(6)_
+        [[caak6 leoi6]]
+        a thief;
+    - _lui(6) (1)f(u/)_
+        [[leoi6 fu1]]
+        an unreasonable man.
+    ==
+  ====
+C
+  ==
+  - Williams misprints the headword 盭 with component 辛 instead of 幸;
+    here corrected.
+  ==
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #3: {？=⿰訁盧}(6); here corrected to {𧭜=⿰訁慮}]]
     ==
     - Deceitful;
