@@ -376,6 +376,21 @@ $$
 $$
 W
   ====
+  - [[Page~258 #7: 唳(6)]]
+    ==
+    - The chirping of a bird;
+    - _(4)li(u/) lui(6)_
+        [[liu4 leoi6]]
+        the scream of storks or herons.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #2: 慮(6)]]
     ==
     - To think upon anxiously, to expect, to care about, to feel sad for;
