@@ -244,6 +244,22 @@ $$
 $$
 W
   ====
+  - [[Page~257 #8: 褸(6) _L(u:)(6)_ (leoi6); here normalised to _(5)L(u:)_ (leoi5)]]
+    ==
+    - Interchanged with the last [[縷]];
+    - the lappet of a coat;
+    - _(4)l(a/)m ~~l(u:)(6)~~ ``(5)l(u:)``_
+        [[laam4 leoi5]]
+        ragged clothes, seedy garments.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~257 #2: 慮(6)]]
     ==
     - To think upon anxiously, to expect, to care about, to feel sad for;
