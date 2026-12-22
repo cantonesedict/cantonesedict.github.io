@@ -40,6 +40,42 @@ $$
 $$
 W
   ====
+  - [[Page~259 #3: (4)擂]]
+    --
+    Interchanged with _~~(5)lui~~ ``lui(6)``_ [[leoi6 攂]], in the sense of to drum.
+    --
+    ==
+    - To rub fine, to triturate with a pestle;
+    - to treat harshly;
+    - to precipitate;
+    - _(4)l(u/)i (1)ts(e/)ung_
+        [[leoi4 zoeng1]],
+        to make flour for starching_;_
+    - _(4)l(u/)i (4)ng(a/)n li(u/)(6)_
+        [[leoi4 ngaan4 liu6-2]]
+        to grind paints;
+    - _(4)l(u/)i (4)ch(')ui_
+        [[leoi4 ceoi4-2]],
+        a pestle for triturating;
+    - _(4)l(u/)i l(a/)n(6) (5)k(')(u:)_
+        [[leoi4 laan6 keoi5]],
+        grind it fine;
+    - _(4)l(u/)i (2)k(u/)_
+        [[leoi4 gu2]]
+        to drum;
+    - _(4)l(u/)i shek(9)_
+        [[leoi4 sek6]]
+        to throw down stones.
+    ==
+  ====
+  <# TODO: remark classical distinction between level "grind" and departing "beat" #>
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #7: (4)櫚]]
     ==
     - A kind of palm, with pointed, sharp leaves;
