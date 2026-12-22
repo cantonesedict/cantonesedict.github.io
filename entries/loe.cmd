@@ -40,3 +40,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~257 #10: _L(u\)(3)_ (loe3).; here assigned to {𢶤=⿰扌靴}]]
+    ==
+    - A colloquial word;
+    - confused;
+    - _~~(1)k(u\)~~ ``(1)k(')(u\)`` l(u\)(3)_
+        [[koe1 loe3]]
+        all in disorder.
+    ==
+  ====
+$$
+##>
