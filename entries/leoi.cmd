@@ -145,6 +145,30 @@ $$
 $$
 W
   ====
+  - [[Page~259 #9: (4)羸]]
+    ==
+    - Lean, meagre, emaciated, fallen away;
+    - feeble, debilitated, infirm;
+    - entangled;
+    - turned over;
+    - _(4)l(u/)i shau(3)_
+        [[leoi4 sau3]]
+        very thin;
+    - _(4)l(u/)i (4)k(')(i/) kok(8)_
+        [[leoi4 kei4 gok3]]
+        caught by the horns;
+    - _(4)l(u/)i fuk(7)_
+        [[leoi4 fuk1]]
+        turned over or bottom up.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~259 #7: (4)虆]]
     ==
     - Same as _(5)lui_ [[leoi5]] 蘲;
