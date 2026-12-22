@@ -292,6 +292,13 @@ W
         [[ji5 lai4 cak1 hoi2]],
         to measure the ocean with a gourd---presumptuous ignorance.
     ==
+  - [[Page~257 #12: (5)蠡 _(5)Lui_ (leoi5)]]
+    ==
+    - A worm which eats wood.
+    ==
+    --
+    Usually pronounced _(5)lai_ [[lai5]], which see.
+    --
   ====
 $$
 ##>
