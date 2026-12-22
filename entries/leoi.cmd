@@ -145,6 +145,20 @@ $$
 $$
 W
   ====
+  - [[Page~259 #7: (4)虆]]
+    ==
+    - Same as _(5)lui_ [[leoi5]] 蘲;
+    - a kind of hod or basket to carry earth;
+    - creeping plants.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #6: (4)閭]]
     ==
     - The gate of a village or lane, a gate;
