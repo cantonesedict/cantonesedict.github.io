@@ -190,3 +190,33 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~257 #2: 慮(6)]]
+    ==
+    - To think upon anxiously, to expect, to care about, to feel sad for;
+    - to plan, to calculate, to devise;
+    - to cogitate, to turn over in one's mind;
+    - concern, dubious of, suspicion, anxiety;
+    - _(1)sz' l(u:)(6)_
+        [[si1 leoi6]]
+        serious thoughts of;
+    - _l(u:)(6) hau(6)_
+        [[leoi6 hau6]]
+        to think of the future;
+    - _l(u:)(6) t(o\)(3)_
+        [[leoi6 dou3]]
+        precautionary, thoughtful of;
+    - _(4)mong l(u:)(6)_
+        [[mong4 leoi6]]
+        not to particularize, a general view of;
+    - _l(u:)(6) n(i/)m(6)_
+        [[leoi6 nim6]]
+        to have anxious thoughts.
+    ==
+  ====
+$$
+##>
