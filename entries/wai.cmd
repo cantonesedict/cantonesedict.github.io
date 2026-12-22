@@ -47,3 +47,24 @@ C
   ==
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~257 #11: (5)彚 _(5)Lui_ (leoi5); here normalised to 彙]]
+    ==
+    - A hedgehog or porcupine;
+    - a class, a series, a collection, many of the same sort;
+    - to classify;
+    - dense, abundant;
+    - _tsz'(6) (5)lui_
+        [[zi6 leoi5]],
+        a dictionary.
+    ==
+    --
+    Also read _wai(6)_ [[wai6]].
+    --
+  ====
+$$
+##>
