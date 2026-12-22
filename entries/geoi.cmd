@@ -621,6 +621,11 @@ $$
 
 <##
 $$
+V
+  ==
+  - leoi5 (common)
+  - leoi6 (per Fan Wan)
+  ==
 W
   ====
   - [[Page~184 #4: ::~~窶(3)~~``窶(6)``::]]
@@ -633,6 +638,17 @@ W
     - _k(u:)(6) sh(o\)(3)_
         [[geoi6 sou3]]
         a defense for the head when carrying burdens.
+    ==
+  - [[Page~257 #6: 窶(6) _L(u:)(6)_ (leoi6)]]
+    --
+    Usually pronounced _k(u:)(6)_ [[geoi6]].
+    --
+    ==
+    - Rustic, unpolished.
+    ==
+    --
+    Read _l(u:)(6)_ [[leoi6]] in the Fan Wan.
+    --
     ==
   - [[Page~719 after #14: 埧(6)]]
     ==
