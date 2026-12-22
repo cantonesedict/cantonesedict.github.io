@@ -585,3 +585,49 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~258 #9: {𩔗=⿰娄頁}(6); here normalised to ⿰娄頁]]
+    ==
+    - Good, unselfish, excellent;
+    - a species, a sort, a class, a kind;
+    - a _lui(6)_ [[leoi6]]
+      is contained in a _p(o\)(6)_ [[bou6]],
+      and larger than a _(2)chung_ [[zung2]],
+      as a class, genus, species;
+    - imperial sacrifice or worship;
+    - to class with, to become one with;
+    - _(4)t(')ung lui(6)_
+        [[tung4 leoi6]]
+        of the same sort;
+    - _(2)sho (5)yau mat(9) lui(6)_
+        [[so2 jau5 mat6 leoi6]]
+        whatever things there are;
+    - _lui(6) (5)ts(')z'_
+        [[leoi6 ci5]]
+        similar in kind;
+    - _ch(')uk(7) lui(6)_
+        [[cuk1 leoi6]]
+        domestic animals;
+    - _pat(7) (1)s(e/)ung lui(6)_
+        [[bat1 soeng1 leoi6]]
+        unlike, not of the same sort;
+    - _lui(6) k(i/)n(3)_
+        [[leoi6 gin3]]
+        to appear at court on succeeding to a father's title;
+    - _sh(i/)n(6) lui(6)_
+        [[sin6 leoi6]]
+        the good;
+    - _lui(6) (5)ngo_
+        [[leoi6 ngo5]],
+        become like me, make one of us;
+    - _lui(6) (5)ts(')z' (5)k(')(u:) (2)k(o\)m ~~(5)y(e/)ung~~ ``y(e/)ung(6)``_
+        [[leoi6 ci5 keoi5 gam2 joeng6-2]],
+        very much like it.
+    ==
+  ====
+$$
+##>
