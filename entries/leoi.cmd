@@ -280,6 +280,21 @@ $$
 $$
 W
   ====
+  - [[Page~257 #15: (5)蕾]]
+    ==
+    - A flower-bud, flowers partly opened;
+    - _(1)f(a/) (5)lui_
+        [[faa1 leoi5]],
+        a flower-bud.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #10: (5)裏; here normalised to 裡]]
     --
     This character [[裏]] is often pronounced _(5)l(u:)_ [[leoi5]],
