@@ -573,6 +573,41 @@ $$
 $$
 W
   ====
+  - [[Page~258 #12: 累(6)]]
+    ==
+    - To involve, to compromise, to implicate;
+    - to put an affair on another, to bring trouble to;
+    - embarrassed, oppressed, troubled with many affairs;
+    - _(1)t(')o lui(6)_
+        [[to1 leoi6]]
+        to involve another;
+    - _lui(6) chui(6)_
+        [[leoi6 zeoi6]]
+        embarrassed with;
+    - _(4)l(i/)n lui(6)_
+        [[lin4 leoi6]]
+        to implicate in punishment;
+    - _(4)m(o\) kw(a/)(3) lui(6)_
+        [[mou4 gwaa3 leoi6]]
+        no care about;
+    - _lui(6) shai(3) (2)kwai_
+        [[leoi6 sai3 gwai2]],
+        a most annoying wretch;
+    - _chui(6) lui(6) k(e/)(3) sh(u:)t(8) w(a/)(6)_
+        [[zeoi6 leoi6 ge3 syut3 waa6]]
+        constant repetitions;
+    - _lui(6) k(')ap(9) (4)yan_
+        [[leoi6 kap6 jan4]],
+        to involve another.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~258 #10: 纇(6)]]
     ==
     - Knots in silk thread;
