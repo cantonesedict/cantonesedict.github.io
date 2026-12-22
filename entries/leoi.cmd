@@ -107,6 +107,30 @@ $$
 $$
 W
   ====
+  - [[Page~259 #5: (4)纍]]
+    ==
+    - To join together in a series, to concatenate;
+    - to place on, to superimpose, to add to;
+    - to die or be condemned, when innocent;
+    - to involve, to entangle;
+    - to bind, to detain, to arrest;
+    - to creep over and entangle;
+    - hooks or ties of armor;
+    - _(4)l(u/)i (4)l(u/)i_
+        [[leoi4 leoi4]],
+        forlorn, forsaken;
+    - _(4)l(u/)i hai(6)_
+        [[leoi4 hai6]]
+        to bind with cords.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~256 #6: (4)閭]]
     ==
     - The gate of a village or lane, a gate;
