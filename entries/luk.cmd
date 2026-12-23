@@ -24,6 +24,58 @@ OrdinaryDictionaryReplacement: #.properties-override
 
 <##
 $$
+W
+  ====
+  - [[Page~259 #11: 摝(7)]]
+    ==
+    - To move;
+    - to shake, to rattle;
+    - to roll over or on the ground;
+    - to rock;
+    - _luk(7) lok(9) t(i/)(6)_
+        [[luk1 lok6 dei6]]
+        rolled over and fell down;
+    - _(2)p(i/) k(e/)uk(8) luk(7)_
+        [[bei2 goek3 luk1]]
+      roll it with the foot;
+    - _luk(7) (4)m(a/)i_
+        [[luk1 maai4]],
+        rolled together, like two drops of quicksilver;
+    - _luk(7) (4)m(a/)i (1)p(i/)n ch(')(u:)(3)_
+        [[luk1 maai4 bin1 cyu3]]
+        where has it rolled to?
+    - _luk(7) (4)k(')au_
+        [[luk1 kau4]],
+        to roll a ball;
+    - _luk(7) (2)k(u/)_
+        [[luk1 gu2]],
+        a rattle drum;
+    - _luk(7) (4)nai_
+        [[luk1 nai4]],
+        to roll earth smooth;
+    - _luk(7) w(a/)t(9)_
+        [[luk1 waat6]]
+        rolled smooth;
+        also said of men well versed in;
+    - _luk(7) (4)ngau_
+        [[luk1 ngau4]],
+        a game of rolling coppers;
+    - _luk(7) (4)loi luk(7) h(u:)(3)_
+        [[luk1 loi4 luk1 heoi3]]
+        to rock to and fro;
+    - _luk(7) mak(9)_
+        [[luk1 mak6]]
+        to roll ink in printing;
+    - _luk(7) (2)t(o\) ch(')(u:)(3)_
+        [[luk1 dou2 cyu3]]
+        slipped down.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 H
 W
   ====
