@@ -220,6 +220,35 @@ $$
 $$
 W
   ====
+  - [[Page~260 #7: 陸(9)]]
+    ==
+    - High, dry land, terra firma;
+    - land, as distinguished from water;
+    - used as a complex form of the last [[六]];
+    - _luk(9) l(o\)(6)_
+        [[luk6 lou6]]
+        a land journey;
+    - _(4)hang luk(9)_
+        [[hang4 luk6]]
+        to go by land;
+    - _luk(9) tsuk(9)_
+        [[luk6 zuk6]]
+        in succession, successively;
+    - _luk(9) l(o\)(6) (1)ping_
+        [[luk6 lou6 bing1]],
+        land troops;
+    - _luk(9) tsuk(9) (4)loi_
+        [[luk6 zuk6 loi4]],
+        came one after another.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #5: 鹿(9)]]
     ==
     - A deer;
