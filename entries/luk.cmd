@@ -171,6 +171,37 @@ $$
 $$
 W
   ====
+  - [[Page~260 #6: 六(9)]]
+    ==
+    - Six;
+    - _tai(6) luk(9)_
+        [[dai6 luk6]]
+        the sixth;
+    - _luk(9) (4)fong_
+        [[luk6 fong4]],
+        the six departments in a provincial y(a/)mun [[衙門]];
+    - _luk(9) h(o\)p(9)_
+        [[luk6 hap6]]
+        zenith, nadir, and the four cardinal points;
+        the twelve horary stems coupled into six pairs;
+    - _luk(9) shap(9) (1)f(a/) k(a/)p(8)_
+        [[luk6 sap6 faa1 gaap3]]
+        the cycle of sixty years;
+    - _ch(a/)k(9) luk(9) shik(7)_
+        [[zaak6 luk6 sik1]]
+        to throw six dice;
+    - _luk(9) luk(9)_
+        [[luk6 luk6]]
+        thirty-six.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #2: 漉(7) _Luk(7)_ (luk1); here normalised to _Luk(9)_ (luk6)]]
     ==
     - A river in Ch(a/)ngsh(a/) f(u/) [[長沙府]] in H(u/)n(a/)n [[湖南]];
