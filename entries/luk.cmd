@@ -184,3 +184,23 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~260 #5: 鹿(9)]]
+    ==
+    - A deer;
+    - the 197th~radical [[U+2FC5 ⿅ "deer"]] of characters relating to cervine animals;
+    - _luk(9) (4)yung_
+        [[luk6 jung4]],
+        hartshorn;
+    - _(4)m(u/)i (1)f(a/) luk(9)_ [[mui4 faa1 luk6-2]]
+        or
+      _(1)kam (4)ts(')(i/)n luk(9)_ [[gam1 cin4 luk6-2]]
+        the white spotted axis deer.
+    ==
+  ====
+$$
+##>
