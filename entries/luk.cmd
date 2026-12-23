@@ -132,3 +132,21 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~260 #2: 漉(7) _Luk(7)_ (luk1); here normalised to _Luk(9)_ (luk6)]]
+    ==
+    - A river in Ch(a/)ngsh(a/) f(u/) [[長沙府]] in H(u/)n(a/)n [[湖南]];
+    - to ooze out;
+    - water drained off, dregs;
+    - to drag from the water;
+    - _~~luk(7)~~ ``luk(9)`` chap(7) (2)sh(a/) t(i/)(6)_
+        [[luk6 zap1 saa2 dei6]]
+        the dripping water sprinkled the ground.
+    ==
+  ====
+$$
+##>
