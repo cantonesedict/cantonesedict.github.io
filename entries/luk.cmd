@@ -115,6 +115,22 @@ $$
 $$
 W
   ====
+  - [[Page~260 #4: 簏(7)]]
+    ==
+    - A high pannier basket for inclosing fowls;
+    - _(1)sh(u:) luk(7)_
+        [[syu1 luk1]]
+        a basket for books;
+        _met._ a stupid pedant.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #1: 轆(7)]]
     ==
     - The rut of a wheel;
