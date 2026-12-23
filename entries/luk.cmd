@@ -135,6 +135,24 @@ $$
 
 <##
 $$
+  ⿅ + 8
+  ⽊ + 15
+W
+  ====
+  - [[Page~260 #3: 麓(7)]]
+    ==
+    - The foot of a hill;
+    - woody places on a hill-side;
+    - _luk(7) (2)shau_
+        [[luk1 sau2]],
+        a forest ranger, a forester.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~260 #2: 漉(7) _Luk(7)_ (luk1); here normalised to _Luk(9)_ (luk6)]]
