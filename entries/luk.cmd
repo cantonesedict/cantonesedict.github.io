@@ -30,7 +30,7 @@ W
     ==
     - To move;
     - to shake, to rattle;
-    - to roll over or on the ground;
+    - to roll over or on the ground; <# TODO: $轆luk1 #>
     - to rock;
     - _luk(7) lok(9) t(i/)(6)_
         [[luk1 lok6 dei6]]
@@ -85,7 +85,7 @@ W
     - stony, rocky, uneven, rough ground;
     - laborsome, toilsome;
     - small;
-    - a chunk of timber;
+    - a chunk of timber; <# TODO: $轆luk1 #>
     - _luk(7) luk(7)_
         [[luk1 luk1]]
         rough;
@@ -96,7 +96,7 @@ W
         unwearying, painstaking;
     - _yat(7) luk(7) sh(u:)(6)_
         [[jat1 luk1 syu6]]
-        a length cut off from a tree;
+        a length cut off from a tree; <# TODO: $轆luk1 #>
     - _(4)yung luk(7)_
         [[jung4 luk1]]
         an inefficient man, a drudge;
@@ -106,6 +106,28 @@ W
     - _(1)p(o\) luk(7)_
         [[bou1 luk1]]
         a vulgar name for a pumelo.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
+  - [[Page~260 #1: 轆(7)]]
+    ==
+    - The rut of a wheel;
+    - a roller or wheel;
+    - _luk(7) (4)l(o\)_
+        [[luk1 lou4]],
+        a windlass;
+    - _(1)ch(')(e/) luk(7)_
+        [[ce1 luk1]]
+        a colloquial word for a wheel;
+    - _luk(7) (1)ch(')(e/)_
+        [[luk1 ce1]],
+        a waggon.
     ==
   ====
 $$
