@@ -275,6 +275,25 @@ $$
 $$
 W
   ====
+  - [[Page~722 #12: 戮(9); here normalised to 熝]]
+    --
+    A colloquial ~~work~~ ``word``.
+    --
+    ==
+    - To scald, as a fowl for plucking;
+    - to steep in boiling water;
+    - _luk(9) (4)(u:) chuk(7)_
+        [[luk6 jyu4-2 zuk1]]
+        a kind of fish soup, congee and fish, chowder.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #10: 祿(9)]]
     ==
     - Emoluments of office, salary, rations, pay, income;
