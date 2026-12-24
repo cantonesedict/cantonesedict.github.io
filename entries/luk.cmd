@@ -232,6 +232,39 @@ $$
 $$
 W
   ====
+  - [[Page~260 #9: 綠(9)]]
+    ==
+    - Green color;
+    - _(1)ts(')ing luk(9)_
+        [[cing1 luk6]]
+        color of young leaves;
+    - _~~(1)mung~~ ``(4)mung`` luk(9)_
+        [[mung4 luk6]]
+        dark green;
+    - _t(a/)i(3) luk(9) m(o\)(6)_
+        [[daai3 luk6 mou6-2]]
+        to be a cuckold;
+    - _shek(9) luk(9)_
+        [[sek6 luk6]]
+        malachite;
+    - _luk(9) (4)f(a/)n_
+        [[luk6 faan4]],
+        green vitriol;
+    - _(5)L(u:) sung(3) luk(9)_
+        [[leoi5 sung3 luk6]]
+        an emerald;
+    - _luk(9) (1)(i/) (4)long_
+        [[luk6 ji1 long4]],
+        a rising man, a distinguished man.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #7: 陸(9)]]
     ==
     - High, dry land, terra firma;
