@@ -90,3 +90,36 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~261 #11: (4)掄(4){𫐮=⿺辶侖}]]
+    ==
+    - To choose fit persons for office;
+    - to select, to pick out;
+    - to connect with;
+    - to come in turn, to take by turns;
+    - _(4)lun ~~s(u:)n(6)~~ ``(2)s(u:)n``_
+        [[leon4 syun2]]
+        to select fit ones;
+    - _(4)lun (4)ts(')oi_
+        [[leon4 coi4]],
+        to select men of talent;
+    - _(4)lun (1)p(a/)n_
+        [[leon4 baan1]],
+        to attend to in turn;
+    - _(4)(i/) (1)k(a/) (4)lun t(o\)(3) (5)n(i/)_
+        [[ji4 gaa1 leon4 dou3 nei5]],
+        it is your turn now;
+    - _(4)lun lok(9) (4)loi_
+        [[leon4 lok6 loi4]],
+        come in regular rotation.
+    ==
+    --
+    The second character [[^{𫐮=⿺辶侖}]] also means to walk with difficulty; parsimonious.
+    --
+  ====
+$$
+##>

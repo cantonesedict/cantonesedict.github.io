@@ -277,8 +277,8 @@ W
     - _hau(6) (2)p(o\)_
         [[hau6 bou2]]
         waiting for confirmation in office;
-    - _hau(6) s(u:)n(6)_
-        [[hau6 syun6]]
+    - _hau(6) ~~s(u:)n(6)~~ ``(2)s(u:)n``_
+        [[hau6 syun2]]
         wait for appointment;
     - _(2)tang hau(6)_
         [[dang2 hau6]]
