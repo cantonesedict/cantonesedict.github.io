@@ -220,6 +220,18 @@ $$
 $$
 W
   ====
+  - [[Page~260 #8: 穋(9)稑(9)]]
+    ==
+    - Late planted grain, which yet ripens early in the season.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #7: 陸(9)]]
     ==
     - High, dry land, terra firma;
