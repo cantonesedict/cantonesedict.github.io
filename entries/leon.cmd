@@ -151,3 +151,33 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #2: (4)綸]]
+    ==
+    - To arrange or twist raw silk for weaving;
+    - to wind silk;
+    - a silken cord;
+    - to compare and distinguish, to classify, to adjust;
+    - to know;
+    - _(4)lun (1)yam_
+        [[leon4 jam1]],
+        "silken sounds" are His Majesty's words;
+    - _(1)sz' (4)lun_
+        [[si1 leon4]],
+        sorted silk, fine thoughts;
+    - _(5)m(u/)n fuk(7) (1)king (4)lun_
+        [[mun5 fuk1 ging1 leon4]],
+        eloquent, full of just thoughts.
+    ==
+    --
+    Read _(1)kw(a/)n_ [[gwaan1]],
+    in the phrase _(1)kw(a/)n (1)kan_ [[gwaan1 gan1]],
+    the cap of Kung-ming [[孔明]].
+    --
+  ====
+$$
+##>
