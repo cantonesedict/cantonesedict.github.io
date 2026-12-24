@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cung
-* %date-modified --> 2026-12-14
+* %date-modified --> 2026-12-25
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -831,7 +831,7 @@ W
         the onion bulb;
     - _(1)ts(')ung ~~(5)ling~~ ``(5)leng``_
         [[cung1 leng5 蔥嶺]],
-        the ~~Karakorum~~ ``Pamir`` Mts [[Kangxi 葱: 山名 etc.]].
+        the ~~Karakorum~~ ``Pamir``~Mts [[Kangxi 葱: 山名 etc.]].
     ==
   ====
 C

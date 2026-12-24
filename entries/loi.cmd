@@ -159,7 +159,7 @@ W
   ====
   - [[Page~253 #1: (4)崍]]
     ==
-    - A mountain in Sz'chuen [[四川]], one of the peaks of the Min Mts.,
+    - A mountain in Sz'chuen [[四川]], one of the peaks of the Min~Mts.,
       near the confines of Shens(i/) [[陝西]].
     ==
   ====
