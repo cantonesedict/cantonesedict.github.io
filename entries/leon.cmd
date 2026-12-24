@@ -100,7 +100,7 @@ W
     - To choose fit persons for office;
     - to select, to pick out;
     - to connect with;
-    - to come in turn, to take by turns;
+    - to come in turn, to take by turns; <# TODO: correct to $輪leon4 #>
     - _(4)lun ~~s(u:)n(6)~~ ``(2)s(u:)n``_
         [[leon4 syun2]]
         to select fit ones;
@@ -206,6 +206,54 @@ W
     - Crawling of insects or snakes;
     - a large frog;
     - others say, a kind of serpent.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #5: (4)輪]]
+    ==
+    - A wheel with spokes;
+    - a wheel;
+    - a disc;
+    - a round face;
+    - a round, a revolution, a circuit, a turn;
+    - large;
+    - to rotate, to roll round;
+    - _(4)lun (2)ch(u:)n_
+        [[leon4 zyun2]],
+        to turn round and round;
+    - _(4)lun (4)m(u/)n_
+        [[leon4 mun4]],
+        to go from one door to the next;
+    - _fong(3) yat(7) (4)lun p(')(a/)u(3)_
+        [[fong3 jat1 leon4 paau3]]
+        to fire a volley of cannon;
+    - _(4)lun (4)(u/)i_
+        [[leon4 wui4]],
+        transmigration;
+    - _~~(5)^ch(u:)n~~ ``(2)ch(u:)n`` (4)lun_
+        [[zyun2 leon4]],
+        to reënter life;
+    - _(2)k(u:) (1)ch(')(e/) (4)lun_
+        [[geoi2 ce1 leon4]],
+        to lift th``e`` [stone] wheel---a trial of strength;
+    - _(4)lun (4)lau (1)hon (2)shau_
+        [[leon4 lau4-2 hon1 sau2]],
+        to watch in rotation;
+    - _(2)kwong (4)lun_
+        [[gwong2 leon4]],
+        latitude and longitude, the area or expanse of a country;
+    - _(4)lun ~~ch(e/)uk(8)~~ ``ch(e/)uk(9)`` (5)k(')(u:)_
+        [[leon4 zoek6 keoi5]],
+        it is his turn;
+    - _(4)lun (1)hoi ts(o\)(6)_
+        [[leon4 hoi1 zou6]]
+        do it by turns.
     ==
   ====
 $$
