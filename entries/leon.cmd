@@ -46,3 +46,34 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~261 #9: (4)倫]]
+    ==
+    - Constant, regular, that which is acknowledged by men as right, proper;
+    - a species, class, sex;
+    - relationships, affinity of things and classes with each other,
+      a natural law;
+    - to distinguish or choose;
+    - _(5)'ng (4)lun_
+        [[ng5 leon4]],
+        the five relationships of society;
+    - _yik(9) (4)lun_
+        [[jik6 leon4]],
+        to violate these duties by inhuman and atrocious acts;
+    - _(4)lun ts(')z'(3)_
+        [[leon4 ci3]]
+        a series;
+    - _(1)t(')(i/)n (4)lun_
+        [[tin1 leon4]],
+        one's parents;
+    - _ts(u:)t(9) (4)lun_
+        [[zyut6 leon4]],
+        to exterminate people.
+    ==
+  ====
+$$
+##>
