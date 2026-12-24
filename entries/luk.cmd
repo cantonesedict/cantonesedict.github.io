@@ -389,6 +389,21 @@ $$
 $$
 W
   ====
+  - [[Page~261 #7: 蓼(9)]]
+    ==
+    - Long and large, like vegetation or grass;
+    - _luk(9) luk(9) (2)ch(')(e/) (4)ngo_
+        [[luk6 luk6 ce2 ngo4]],
+        the long, large rush.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~261 #3: 醁(9)]]
     ==
     - A pleasant kind of spirit, called _(4)ling luk(9)_ [[ling4 luk6]],
