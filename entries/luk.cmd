@@ -446,6 +446,25 @@ $$
 $$
 W
   ====
+  - [[Page~261 #4: ::~~{？=⿰馬彖}~~``騄``(9)::]]
+    ==
+    - A famous steed called _luk(9) (5)(i/)_ [[luk6 ji5]],
+      belonging to the ~~emperor~~ ``king`` Muh [[穆]]~~-wang~~ of ``the`` Chau [[周]] dynasty.
+    ==
+  ====
+C
+  ==
+  - Williams misprints 騄 as ⿰馬彖; here corrected.
+    (Despite this, a residual stroke count of 8 is given against the character
+    on Page~824 in the character index.)
+  ==
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #5: 鹿(9)]]
     ==
     - A deer;
