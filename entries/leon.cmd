@@ -196,3 +196,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #4: (4)蜦]]
+    ==
+    - Crawling of insects or snakes;
+    - a large frog;
+    - others say, a kind of serpent.
+    ==
+  ====
+$$
+##>
