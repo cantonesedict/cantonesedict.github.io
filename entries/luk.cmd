@@ -171,6 +171,25 @@ $$
 $$
 W
   ====
+  - [[Page~261 #5: 僇(9)]]
+    ==
+    - To disgrace, to injure, to put contempt on;
+    - to act foolishly;
+    - _si(u/)(3) luk(9)_
+        [[siu3 luk6]]
+        opprobrium, ridicule of men;
+    - _luk(9) yuk(9)_
+        [[luk6 juk6]]
+        to act disgracefully.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #6: 六(9)]]
     ==
     - Six;
