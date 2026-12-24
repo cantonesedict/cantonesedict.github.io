@@ -281,6 +281,23 @@ $$
 $$
 W
   ====
+  - [[Page~261 #2: 籙(9)]]
+    ==
+    - A map or chart;
+    - a book;
+    - ancient records;
+    - _(4)f(u/) luk(9)_
+        [[fu4 luk6]]
+        a charm, a magic writing.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #9: 綠(9)]]
     ==
     - Green color;
