@@ -312,6 +312,22 @@ $$
 
 <##
 $$
+H
+W
+  ====
+  - [[Page~260 #12: 菉(9)]]
+    ==
+    - A plant or grass of which cloth can be made;
+    - _luk(9) tau(6)_
+        [[luk6 dau6-2]]
+        a green-colored bean. <# TODO: normalise to $綠luk6 #>
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~260 #7: 陸(9)]]
