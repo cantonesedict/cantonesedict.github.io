@@ -330,6 +330,63 @@ $$
 $$
 W
   ====
+  - [[Page~261 #1: 錄(9)]]
+    ==
+    - A metallic lustre or color;
+    - veins on a shell;
+    - to copy, to transcribe;
+    - to record, to make a note of;
+    - a record, a narration;
+    - an order, a series, an index;
+    - the teeth;
+    - _(1)ch(')(a/)u luk(9)_
+        [[caau1 luk6]]
+        to copy;
+    - _luk(9) ch(')ut(7) (4)lai_
+        [[luk6 ceot1 lai4]],
+        to compose, to write;
+    - _muk(9) luk(9)_
+        [[muk6 luk6]]
+        an index;
+    - _(4)(i/)n hang(6) luk(9)_
+        [[jin4 hang6 luk6-2]]
+        record of one's words and acts;
+    - _(2)ts(')(u:) luk(9)_
+        [[ceoi2 luk6]]
+        to be selected out from the candidates for a degree;
+    - _luk(9) sz'(6)_
+        [[luk6 si6]]
+        to detail, to write an account of;
+    - _yat(7) (4)ch(')(e/)ung tsuk(7) luk(9)_
+        [[jat1 coeng4 zuk1 luk6]]
+        one act worth noting;
+    - _(2)k(i/) luk(9) shap(9) ts(')z'(3)_
+        [[gei2 luk6 sap6 ci3]]
+        to be recorded ten times---as worthy officers are;
+    - _luk(9) tsik(9)_
+        [[luk6 zik6]]
+        a record of a family, a register;
+    - _luk(9) (4)wai_
+        [[luk6 wai4]],
+        to inscribe and to reject candidates for degree of k(u:)jin [[舉人]];
+    - _t(a/)i(6) kai(3) luk(9)_
+        [[daai6 gai3 luk6]]
+        the triennial report of officers;
+    - _sh(i/)(3) luk(9)_
+        [[si3 luk6]]
+        inscribed as a k(u:)jin [[舉人]];
+    - _luk(9) (2)hau (1)kung_
+        [[luk6 hau2 gung1]],
+        to take minutes of evidence.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #7: 陸(9)]]
     ==
     - High, dry land, terra firma;
