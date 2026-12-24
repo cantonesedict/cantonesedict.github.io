@@ -181,3 +181,18 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #3: (4)䑳]]
+    ==
+    - _(4)Lun (u:)(6)_
+        [[leon4 jyu6]]
+        the name of a boat;
+    - the bow timbers of a vessel.
+    ==
+  ====
+$$
+##>
