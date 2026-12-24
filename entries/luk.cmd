@@ -202,6 +202,19 @@ $$
 $$
 W
   ====
+  - [[Page~260 #11: 淥(9)]]
+    ==
+    - Interchanged with _~~luk(7)~~ ``luk(9)``_ [[luk6]] 漉``;``
+    - clear water.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #2: 漉(7) _Luk(7)_ (luk1); here normalised to _Luk(9)_ (luk6)]]
     ==
     - A river in Ch(a/)ngsh(a/) f(u/) [[長沙府]] in H(u/)n(a/)n [[湖南]];
