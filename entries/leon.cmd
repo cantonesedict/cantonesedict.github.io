@@ -123,3 +123,31 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #1: (4)淪]]
+    ==
+    - A ripple, "white caps;"
+    - an eddy, a whirl of waters;
+    - chaos, turbulent water;
+    - to sink or be engulfed, submerged, drowned;
+    - to be lost in perdition, damned;
+    - _(4)lun lok(9)_
+        [[leon4 lok6]]
+        sinking in destitution and vice;
+    - _(4)ch(')am (4)lun_
+        [[cam4 leon4]],
+        lost for ever;
+    - _(4)lun song(3)_
+        [[leon4 song3]]
+        extinct, as a dynasty or family;
+    - _(4)lun m(u/)t(9)_
+        [[leon4 mut6]]
+        destroyed utterly.
+    ==
+  ====
+$$
+##>
