@@ -77,3 +77,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~261 #10: (4)崙]]
+    ==
+    - A range of mountains, called _~~(1)Kwan~~ ``(1)Kw(')an`` (4)lun_ [[kwan1 leon4]],
+      the Koulkoun~Mts. in Koko-nor [[青海]].
+    ==
+  ====
+$$
+##>
