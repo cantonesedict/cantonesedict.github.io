@@ -220,6 +220,42 @@ $$
 $$
 W
   ====
+  - [[Page~260 #10: 祿(9)]]
+    ==
+    - Emoluments of office, salary, rations, pay, income;
+    - prosperity, the enjoyment of a thing;
+    - to enjoy an income;
+    - to salary;
+    - _pat(7) luk(9)_
+        [[bat1 luk6]]
+        a defunct scholar---one who died before entering office;
+    - _luk(9) wai(6)_
+        [[luk6 wai6]]
+        an office;
+    - _(2)fung luk(9)_
+        [[fung6-2 luk6]]
+        a salary;
+    - _shik(9) luk(9)_
+        [[sik6 luk6]]
+        pleasures of the table, gusto;
+    - _(1)(i/) luk(9) pat(7) tsuk(7)_
+        [[ji1 luk6 bat1 zuk1]]
+        insufficient food and raiment;
+    - _(4)m(o\) luk(9) shik(9)_
+        [[mou4 luk6 sik6]]
+        no salary;
+    - _(1)Kwong Luk(9) tsz'(6)_
+        [[gwong1 luk6 zi6-2]]
+        the Banqueting Office at Peking [[北京]]---also applied ironically to cooks.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #8: 穋(9)稑(9)]]
     ==
     - Late planted grain, which yet ripens early in the season.
