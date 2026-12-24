@@ -347,6 +347,19 @@ $$
 $$
 W
   ====
+  - [[Page~261 #3: 醁(9)]]
+    ==
+    - A pleasant kind of spirit, called _(4)ling luk(9)_ [[ling4 luk6]],
+      made with the water from the Lake~Ling [[酃]] in H(u/)n(a/)n [[湖南]].
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~261 #1: 錄(9)]]
     ==
     - A metallic lustre or color;
