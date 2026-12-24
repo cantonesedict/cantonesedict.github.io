@@ -221,6 +221,29 @@ $$
 $$
 W
   ====
+  - [[Page~261 #6: 戮(9)]]
+    ==
+    - To kill in war or for crimes, to massacre;
+    - to mangle a body, to disgrace a corpse by exposure and cruelty;
+    - to act foolishly, to disgrace;
+    - _sh(a/)t(8) luk(9)_
+        [[saat3 luk6]]
+        to slaughter;
+    - _luk(9) (4)ts(')au_
+        [[luk6 cau4]],
+        to put prisoners to death;
+    - _luk(9) lik(9)_
+        [[luk6 lik6]]
+        united effort.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~260 #11: 淥(9)]]
     ==
     - Interchanged with _~~luk(7)~~ ``luk(9)``_ [[luk6]] 漉``;``
