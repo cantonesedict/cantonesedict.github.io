@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zung
-* %date-modified --> 2026-12-13
+* %date-modified --> 2026-12-25
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -2133,7 +2133,7 @@ F
   ==
 W
   ====
-  - [[Page~607 #5: (2)粽(2)糉 _(2)Tsung_ (zung2)]]
+  - [[Page~607 #5: (2)粽(2)糉 _(2)Tsung_ (zung3-2)]]
     ==
     - Dumplings made by boiling glutinous rice first soaked in weak lye,
       and then wrapped in leaves [[Kangxi 糉: 蘆葉裹米角黍也 etc.]],
