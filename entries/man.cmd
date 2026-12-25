@@ -21,3 +21,20 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~263 #8: 紊(6) _Lun(6)_ (leon6); here normalised to _Man(6)_ (man6)]]
+    ==
+    - Raveled, as thread;
+    - confused, intricate, involved;
+    - to embroil, to confuse;
+    - _pat(7) (4)yung ~~lun(6)~~ ``man(6)``_
+        [[bat1 jung4 man6]]
+        to disallow any confusion.
+    ==
+  ====
+$$
+##>
