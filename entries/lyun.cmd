@@ -82,6 +82,44 @@ $$
 $$
 W
   ====
+  - [[Page~264 #3: (4)鑾]]
+    ==
+    - Little bells, such as are hung on imperial cars;
+    - imperial, royal;
+    - _(4)l(u:)n (4)(u:)_
+        [[lyun4 jyu4]],
+        His Majesty's chair;
+    - _(1)kam (4)l(u:)n t(i/)n(6)_
+        [[gam1 lyun4 din6-2]]
+        the palace;
+    - _(1)kam (4)l(u:)n (1)po_
+        [[gam1 lyun4 bo1]],
+        a term for the H(a/)nlin [[翰林]] college;
+    - _(4)l(u:)n tso(6)_
+        [[lyun4 zo6]]
+        an idol's shrine;
+    - _(4)(u/)i (4)l(u:)n_
+        [[wui4 lyun4]],
+        H.~M.'s return;
+        also applied to the reinstalment of Sh(a/)ngt(i/) [[上帝]];
+    - _(4)l(u:)n (4)(i/) wai(6)_
+        [[lyun4 ji4 wai6]]
+        the emperor's guardsmen;
+    - _(4)l(u:)n k(a/)(3)_
+        [[lyun4 gaa3]]
+        his godship;
+    - _(4)l(u:)n (4)ling_
+        [[lyun4 ling4]],
+        small bells.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~264 #2: (4)鸞]]
     ==
     - A fabulous bird, the embodiment of every beauty and grace, a phœnix;
