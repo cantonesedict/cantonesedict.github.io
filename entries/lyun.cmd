@@ -21,3 +21,43 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~263 #11: (1)攣]]
+    ==
+    - To bind or tie in any way, to connect; <# $攣lyun4 #>
+    - the hands or feet contracted by disease, bent over; <# $攣lyun4 (but actually 龍眷切) #>
+    - crooked, winding;
+    - to crook or bend;
+    - to take hold of and drag along;
+    - _(1)l(u:)n ~~kuk(7)~~ ``k(')uk(7)``_
+        [[lyun1 kuk1]]
+        crooked;
+    - _(1)l(u:)n (4)m(o\)_
+        [[lyun1 mou4]],
+        curly hair;
+    - _(1)l(u:)n (1)i(u/)_
+        [[lyun1 jiu1]],
+        bent over, as a hunchback;
+    - _~~(1)l(u:)n~~ ``(4)l(u:)n`` (1)shang_
+        [[lyun4 sang1]],
+        twins;
+    - _(1)l(u:)n (1)k(u:)n_
+        [[lyun1 gyun1]],
+        winding, devious;
+    - _(1)l(u:)n (4)m(a/)i_
+        [[lyun1 maai4]],
+        bent up, cuddled, as from cold;
+    - _wat(7) (1)l(u:)n_
+        [[wat1 lyun1]],
+        to bend, to warp;
+    - _sat(7) ~~(1)l(u:)n~~ ``(4)l(u:)n``_
+        [[sat1 lyun4]],
+        bandy-legged.
+    ==
+  ====
+$$
+##>
