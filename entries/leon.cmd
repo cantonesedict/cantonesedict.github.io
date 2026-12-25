@@ -367,6 +367,43 @@ $$
 $$
 W
   ====
+  - [[Page~262 #13: (4)鄰]]
+    ==
+    - Near, contiguous, proximate;
+    - connected with, supporting, assisting, as ministers do a prince;
+    - conterminous, neighboring;
+    - a neighborhood, neighbors;
+    - five families;
+    - _(4)lun (5)l(i/)_
+        [[leon4 lei5]],
+        the neighbors;
+    - _k(a/)k(8) (4)lun_
+        [[gaak3 leon4]],
+        next house, near to one's house;
+    - _kan(6) (4)lun_
+        [[gan6 leon4]],
+        a neighboring village;
+    - _sz'(3) (4)lun_
+        [[si3 leon4]],
+        neighbors;
+    - _(4)lun kwok(8)_
+        [[leon4 gwok3]]
+        contiguous countries;
+    - _cham(3) (4)lun_
+        [[zam3 leon4]],
+        adjoining;
+    - _(4)lun kan(6)_
+        [[leon4 gan6]]
+        near to.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
     ==
     - Feeling ashamed, abashed, disconcerted.
