@@ -107,6 +107,20 @@ $$
 
 <##
 $$
+V
+W
+  ====
+  - [[Page~722 #14: (1)臠 _(1)L(u:)n_ (lyun1); here corrected to _(2)L(u:)n_ (lyun2)]]
+    ==
+    - To mince meat, to slice it into thin strips;
+    - a fish's maw or stomach cut into strips.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~264 #4: (4)巒]]
