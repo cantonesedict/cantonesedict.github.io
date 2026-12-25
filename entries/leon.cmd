@@ -275,3 +275,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
+    ==
+    - Feeling ashamed, abashed, disconcerted.
+    ==
+  ====
+S
+  ==
+  - ($僯leon6)
+  ==
+$$
+##>
