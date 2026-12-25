@@ -95,6 +95,21 @@ $$
 $$
 W
   ====
+  - [[Page~262 #8: (4)嶙]]
+    ==
+    - Precipitous, lofty peaks of mountains;
+    - _(4)lun (1)sun_
+        [[leon4 seon1]],
+        lofty mountain cliffs.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~261 #11: (4)掄(4){𫐮=⿺辶侖}]]
     ==
     - To choose fit persons for office;
