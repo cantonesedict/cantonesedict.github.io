@@ -156,6 +156,23 @@ $$
 $$
 W
   ====
+  - [[Page~262 #6: (4)燐(4)粦]]
+    ==
+    - An ignis fatuus,
+      supposed to be an exhalation from the blood of murdered persons;
+    - shining;
+    - _(2)kwai (2)fo (4)lun (4)lun_
+        [[gwai2 fo2 leon4 leon4]],
+        devil's fires abounding and shining.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #2: (4)綸]]
     ==
     - To arrange or twist raw silk for weaving;
