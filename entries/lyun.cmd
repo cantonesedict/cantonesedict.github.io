@@ -66,6 +66,31 @@ $$
 $$
 W
   ====
+  - [[Page~264 #6: 戀(6) _L(u:)n(6)_ (lyun6); here normalised to _(2)L(u:)n_ (lyun2)]]
+    ==
+    - Ardently loving, to long for, to think of continually;
+    - to dote on, to hanker for;
+    - _~~l(u:)n(6)~~ ``(2)l(u:)n`` m(o\)(6)_
+        [[lyun2 mou6]]
+        strong attachment;
+    - _~~l(u:)n(6)~~ ``(2)l(u:)n`` (2)tsau_
+        [[lyun2 zau2]],
+        to hanker for spirits;
+    - _~~l(u:)n(6)~~ ``(2)l(u:)n`` shik(7)_
+        [[lyun2 sik1]]
+        lecherous;
+    - _~~l(u:)n(6) l(u:)n(6)~~ ``(2)l(u:)n (2)l(u:)n`` pat(7) (4)mong_
+        [[lyun2 lyun2 bat1 mong4]],
+        in tender recollection.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~264 #4: (4)巒]]
     ==
     - The vertex or peak of a hill, a pointed summit;
