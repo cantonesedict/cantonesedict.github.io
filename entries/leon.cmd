@@ -404,6 +404,19 @@ $$
 $$
 W
   ====
+  - [[Page~263 #1: (4)驎]]
+    ==
+    - A piebald horse;
+    - a horse with black lips.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
     ==
     - Feeling ashamed, abashed, disconcerted.
