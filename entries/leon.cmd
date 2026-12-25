@@ -507,6 +507,35 @@ $$
 $$
 W
   ====
+  - [[Page~263 #7: 吝(6)恡(6)悋(6)]]
+    ==
+    - Avaricious, stingy, mean, sordid, sparing;
+    - to dislike, to part with, to spare;
+    - to be ashamed of;
+    - _lun(6) sik(7)_
+        [[leon6 sik1]]
+        close, to hold on to;
+    - _(1)sau lun(6)_
+        [[sau1 leon6]]
+        ashamed of, reddening;
+    - _lun(6) p(o\)(6)_
+        [[leon6 bou6]]
+        afraid of one's steps;
+    - _hang(6) mat(9) lun(6) yuk(9)_
+        [[hang6 mat6 leon6 juk6]]
+        I hope you will not regret your steps---a phrase on an invitation;
+    - _pat(7) lun(6)_
+        [[bat1 leon6]]
+        unsparing, liberal.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~263 #6: 論(6)]]
     ==
     - To discourse upon, to consider about and discuss;
