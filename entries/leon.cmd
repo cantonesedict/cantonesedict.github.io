@@ -188,6 +188,30 @@ $$
 $$
 W
   ====
+  - [[Page~262 #9: (4)粼(4)磷]]
+    ==
+    - Water murmuring over the stones;
+    - stones by the brook;
+    - clear water of a brook;
+    - _(2)shui lok(8) (4)lun (4)lun_
+        [[seoi2 lok3 leon4 leon4]],
+        the water tumbling clear over the stones.
+    ==
+    --
+    Read _lun(6)_ [[leon6]]_;_
+    --
+    ==
+    - to rub a stone thin, to make thin;
+    - shingle, gravel.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #2: (4)綸]]
     ==
     - To arrange or twist raw silk for weaving;
