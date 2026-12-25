@@ -608,6 +608,19 @@ $$
 $$
 W
   ====
+  - [[Page~263 #10: 躙(6); here normalised to 躪]]
+    ==
+    - The rut of a wheel;
+    - to run against or drive over one when riding.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~263 #4: (4)遴 _(4)Lun_ (leon4); here normalised to _Lun(6)_ (leon6)]]
     ==
     - To walk with difficulty;
