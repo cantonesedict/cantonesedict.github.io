@@ -66,6 +66,19 @@ $$
 $$
 W
   ====
+  - [[Page~264 #4: (4)巒]]
+    ==
+    - The vertex or peak of a hill, a pointed summit;
+    - to surround.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~264 #1: (1)欒 _(1)L(u:)n_ (lyun1); here normalised to _(4)L(u:)n_ (lyun4)]]
     ==
     - A kind of tree, slender like a spear,
