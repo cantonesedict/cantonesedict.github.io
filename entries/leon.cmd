@@ -536,6 +536,25 @@ $$
 $$
 W
   ====
+  - [[Page~263 #9: 藺(6)]]
+    ==
+    - A rush proper for making mats;
+    - a surname;
+    - _(5)m(a/) lun(6)_
+        [[maa5 leon6]]
+        the iris or fleur-de-lis;
+    - _lun(6) shek(9)_
+        [[leon6 sek6]]
+        stones on walls for throwing down upon an enemy.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~263 #6: 論(6)]]
     ==
     - To discourse upon, to consider about and discuss;
