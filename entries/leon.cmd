@@ -171,6 +171,19 @@ $$
 $$
 W
   ====
+  - [[Page~262 #10: (4)潾]]
+    ==
+    - Name of a river;
+    - clear water, issuing from rocks and running among hills.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #6: (4)燐(4)粦]]
     ==
     - An ignis fatuus,
