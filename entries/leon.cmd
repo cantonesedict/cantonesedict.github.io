@@ -417,6 +417,29 @@ $$
 $$
 W
   ====
+  - [[Page~263 #2: (4)鱗]]
+    ==
+    - Scales of fishes, soft and overlying;
+    - scaly animals, as snakes and fishes;
+    - repeated, succeeding, like scales;
+    - _(4)(u:) (4)lun_
+        [[jyu4 leon4]],
+        fish-scales;
+    - _(1)fung sai(3) (2)shui (4)lun (4)lun_
+        [[fung1 sai3 seoi2 leon4 leon4]],
+        the breeze raises the scaly ripples;
+    - _(4)lun p(o\)(6)_
+        [[leon4 bou6]]
+        scaly tribes.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
     ==
     - Feeling ashamed, abashed, disconcerted.
