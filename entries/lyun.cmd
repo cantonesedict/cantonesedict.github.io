@@ -225,3 +225,46 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~264 #7: 亂(6)乱(6)]]
+    ==
+    - To confuse, to disorder, to throw into trouble;
+    - discord, anarchy, insurrection, commotion;
+    - in confusion, tumultuous, out of place, disarranged, raveled;
+    - wrong;
+    - to regulate, to put in order;
+    - _t(a/)i(6) l(u:)n(6)_
+        [[daai6 lyun6]]
+        commotion, turmoil, in a house or in a state;
+    - _l(u:)n(6) chong(6)_
+        [[lyun6 zong6]]
+        to meet rudely;
+    - _(4)mong kwok(8) k(o\)m(3) l(u:)n(6)_
+        [[mong4 gwok3 gam3 lyun6]]
+        all in confusion, at sixes and sevens;
+    - _tsok(8) l(u:)n(6)_
+        [[zok3 lyun6]]
+        to rebel, insurrection;
+    - _(1)sam l(u:)n(6)_
+        [[sam1 lyun6]]
+        disturbed in mind;
+    - _(5)mai (2)t(a/) l(u:)n(6)_
+        [[mai5 daa2 lyun6]]
+        don't mix them up;
+    - _l(u:)n(6) (4)lai_
+        [[lyun6-2 lai4]],
+        disordered, it is all wrong;
+    - _l(u:)n(6) shai(3)_
+        [[lyun6 sai3]]
+        to disturb the country, to turn the world upside down;
+    - _l(u:)n(6) tso(6)_
+        [[lyun6 zo6]]
+        to sit awkwardly.
+    ==
+  ====
+$$
+##>
