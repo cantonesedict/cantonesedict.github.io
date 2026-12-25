@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zeoi
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -651,7 +651,7 @@ W
         [[mou4 zeoi1 毛錐]],
         a pencil [[Kangxi: 毛錐筆也]];
     - _(1)chui (1)lung_
-        [[zeoi1 lung4-1 錐窿]],
+        [[zeoi1 lung1 錐窿]],
         to bore a hole;
     - _(4)p(')an (4)m(o\) lap(9) (1)chui (1)ch(i/) t(i/)(6)_
         [[pan4 mou4 lap6 zeoi1 zi1 dei6 貧無立錐之地]]

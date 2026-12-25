@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cyun
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -228,7 +228,7 @@ E
     ++
     1. To have a secret or embarrassing information exposed.
     ++
-  - 【穿窿】 (cyun1 lung4-1)
+  - 【穿窿】 (cyun1 lung1)
     ++
     1. To develop a hole.
     ++

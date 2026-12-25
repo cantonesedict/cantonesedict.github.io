@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fat
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -592,7 +592,7 @@ W
     - A hole in the ground [[Kangxi: 窟室也孔穴也]];
     - a stable or sty dug out of the earth;
     - _~~fat(9)~~ ``fat(7)`` ~~(5)lung~~ ``(1)lung``_
-        [[fat1 lung4-1 窟窿]],
+        [[fat1 lung1 窟窿]],
         a hole, a grotto;
     - _(2)sh(u:) ~~fat(9)~~ ``fat(7)``_
         [[syu2 fat1 鼠窟]]
@@ -608,7 +608,7 @@ W
 C
   ==
   - Williams' 窟窿, 鼠窟, 狡兔三窟: Corrected _fat(9)_ (fat6) to _fat(7)_ (fat1).
-  - Williams' 窟窿: Corrected _(5)lung_ (lung5) to _(1)lung_ (lung4-1).
+  - Williams' 窟窿: Corrected _(5)lung_ (lung5) to _(1)lung_ (lung1).
   ==
 L
   ====
@@ -624,7 +624,7 @@ E
     ++
     1. Arse (mostly the buttocks, sometimes the anus).
        ==
-       - 屎窟窿 (si2 fat1 lung4-1): "[The] arsehole."
+       - 屎窟窿 (si2 fat1 lung1): "[The] arsehole."
        - 屎窟痕 (si2 fat1 han4): "[His] arse [must have been] itchy" (i.e. he had no good reason to do that).
        - 正屎窟鬼 (zing3 si2 fat1 gwai2): "[What a] right arsehole."
        - 生仔冇屎窟 (saang1 zai2 mou5 si2 fat1): "Have [a] kid without [an] arse" (as a divine punishment for unethical behaviour).

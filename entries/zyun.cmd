@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zyun
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -954,7 +954,7 @@ W
         [[sing1 zyun3 ？鑽]]
         a centre-bit;
     - _ts(u:)n(3) (1)lung ts(u:)n(3) l(a/)(3)_
-        [[zyun3 lung4-1 zyun3 laa3 鑽窿鑽罅]]
+        [[zyun3 lung1 zyun3 laa3 鑽窿鑽罅]]
         to pry into every nook and corner, to search thoroughly;
     - _(1)ch(i/) (4)m(a/) ts(u:)n(3)_
         [[zi1 maa4 zyun3 芝麻鑽]]

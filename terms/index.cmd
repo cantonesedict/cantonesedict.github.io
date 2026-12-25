@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> Index of Cantonese terms by Jyutping
-* %date-modified --> 2026-11-30
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 * %meta-description --> searchable index of Cantonese terms by Jyutping
 
@@ -499,7 +499,7 @@ window.onload = applyFilter;
     , cyun1 bou1
     , [穿煲](/entries/cyun#cantonese-穿煲)
   //
-    , cyun1 lung4-1
+    , cyun1 lung1
     , [穿窿](/entries/cyun#cantonese-穿窿)
   //
     , cyun3

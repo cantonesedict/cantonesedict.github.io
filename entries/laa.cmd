@@ -103,7 +103,7 @@ W
         leaky;
         to escape, to elude;
     - _l(a/)(3) (1)l(i/) l(a/)(3) (1)lung_
-        [[laa3 lei1 laa3 lung4-1]],
+        [[laa3 lei1 laa3 lung1]],
         a cranny, a hole, by-place;
     - _k(a/)(3) l(a/)(3) (2)s(e/)_
         [[gaa3 laa3-2 se2]],

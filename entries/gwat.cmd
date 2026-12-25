@@ -196,7 +196,7 @@ W
     ==
     - To dig into the ground, to excavate, to scoop, to open, to hollow out;
     - _kwat(9) (1)lung_
-        [[gwat6 lung4-1]],
+        [[gwat6 lung1]],
         to dig a hole;
     - _kwat(9) (1)kam_
         [[gwat6 gam1]],
