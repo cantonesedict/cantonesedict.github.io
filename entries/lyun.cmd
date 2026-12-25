@@ -77,3 +77,35 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~264 #2: (4)鸞]]
+    ==
+    - A fabulous bird, the embodiment of every beauty and grace, a phœnix;
+    - the _(4)l(u:)n (1)kai_ [[lyun4 gai1]], or argus pheasant,
+      seems to have furnished the type;
+    - the cock is _(4)l(u:)n_ [[lyun4]],
+      the hen is _(4)wo_ [[wo4]]_;_
+    - _(4)l(u:)n fung(6) (4)wo (4)ming_
+        [[lyun4 fung6 wo4 ming4]],
+        the phœnixes sing in concert---a marriage;
+    - _(1)k(u/) (4)l(u:)n (2)kw(a/) suk(7)_
+        [[gu1 lyun4 gwaa2 suk1]]
+        the solitary phœnix and lone star---unmarried;
+    - _(1)hung (4)l(u:)n_
+        [[hung1 lyun4]],
+        a star lucky for marrying;
+    - _(1)ch(u:) (4)l(u:)n (2)ts(')oi_
+        [[zyu1 lyun4 coi2]],
+        elegantly colored.
+    ==
+    --
+    Used for the next [[鑾]],
+    because the bells were suspended from a phœnix's bill.
+    --
+  ====
+$$
+##>
