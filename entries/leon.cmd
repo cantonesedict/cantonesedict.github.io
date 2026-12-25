@@ -440,6 +440,28 @@ $$
 $$
 W
   ====
+  - [[Page~263 #3: (4)麟]]
+    ==
+    - The female of the unicorn;
+    - _(4)k(')(i/) (4)lun tsoi(6) (2)ts(')z'_
+        [[kei4 leon4 zoi6 ci2]]
+        the unicorn is here---written on bridal sedans;
+    - _(4)lun (2)ch(i/) (4)ch(')ing (4)ts(')(e/)ung_
+        [[leon4 zi2 cing4 coeng4]],
+        the unicorn's hoof has brought luck---an heir is born.
+    ==
+    --
+    The idea of the Chinese unicorn
+    may have been derived from a one-horned Tibetan equine animal.
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
     ==
     - Feeling ashamed, abashed, disconcerted.
