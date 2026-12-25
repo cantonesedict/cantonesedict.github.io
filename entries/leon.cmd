@@ -507,6 +507,59 @@ $$
 $$
 W
   ====
+  - [[Page~263 #6: 論(6)]]
+    ==
+    - To discourse upon, to consider about and discuss;
+    - to reason, to think upon, to consult;
+    - discourse, deliberation, counsel;
+    - a process or regular train of reasoning, a full account of a matter;
+    - according to, by the, speaking of;
+    - _lun(6) (1)kan m(a/)i(6)_
+        [[leon6 gan1 maai6]]
+        sold by the catty;
+    - _(4)'m lun(6) (1)to (2)shi(u/)_
+        [[m4 leon6 do1 siu2]],
+        no matter how many;
+    - _(4)t(')(a/)m lun(6)_
+        [[taam4 leon6]]
+        to converse upon;
+    - _p(i/)n(6) lun(6)_
+        [[bin6 leon6]]
+        to dispute, to argue;
+    - _kok(8) (5)yau (1)t(')(u/)i lun(6)_
+        [[gok3 jau5 teoi1 leon6]]
+        each maintains his own views;
+    - _(1)ch(')ui lun(6)_
+        [[ceoi1 leon6]]
+        to infer;
+    - _tsok(8) mak(9) lun(6)_
+        [[zok3 mak6 leon6]]
+        to write a diagnosis of a disease;
+    - _(5)(u:) (4)m(o\) lun(6) ts(')z'(3)_
+        [[jyu5 mou4 leon6 ci3]]
+        to discourse without method;
+    - _y(e/)uk(9) lun(6)_
+        [[joek6 leon6]]
+        if we admit, premising;
+    - _lun(6) (2)h(i/)_
+        [[leon6 hei2]],
+        to talk about;
+    - _lun(6) (4)yan_
+        [[leon6 jan4]],
+        to speak about people.
+    ==
+  ====
+S
+  ==
+  - $論leon4 (TODO)
+  ==
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~263 #4: (4)遴 _(4)Lun_ (leon4); here normalised to _Lun(6)_ (leon6)]]
     ==
     - To walk with difficulty;
