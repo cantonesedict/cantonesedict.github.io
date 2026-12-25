@@ -171,6 +171,21 @@ $$
 $$
 W
   ====
+  - [[Page~262 #11: (4)璘]]
+    ==
+    - A veined appearance, like that of agate;
+    - _(4)lun (1)pan_
+        [[leon4 ban1]],
+        chatoyant, variegated.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #10: (4)潾]]
     ==
     - Name of a river;
