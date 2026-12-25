@@ -95,6 +95,46 @@ $$
 $$
 W
   ====
+  - [[Page~264 #5: (4)聯]]
+    ==
+    - Connected, joined to, as the ear is to the head;
+    - to combine with, to make alliance with;
+    - to associate, to assemble, to unite;
+    - to join in a regular order;
+    - a distich or parallel aphorisms;
+    - _(4)l(u:)n (4)kw(')an_
+        [[lyun4 kwan4]],
+        to crowd together, a company or flock;
+    - _(4)l(u:)n (1)(i/) fuk(9)_
+        [[lyun4 ji1 fuk6]]
+        to baste or stitch clothes;
+    - _(4)l(u:)n (2)tong_
+        [[lyun4 dong2]],
+        to combine in cabals;
+    - _t(u/)i(3) (4)l(u:)n_
+        [[deoi3 lyun4]],
+        antithetical couplets hung up in houses;
+    - _(4)l(u:)n (1)k(u:)_
+        [[lyun4 geoi1]],
+        dwelling in a row or near to;
+    - _(4)l(u:)n (4)ming_
+        [[lyun4 ming4]],
+        to subscribe names, as to a petition;
+    - _(4)l(u:)n (2)shau_
+        [[lyun4 sau2]],
+        united strength;
+    - _(4)l(u:)n (1)sam h(o\)p(9) tsok(8)_
+        [[lyun4 sam1 hap6 zok3]]
+        to do with united purpose.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~264 #3: (4)鑾]]
     ==
     - Little bells, such as are hung on imperial cars;
