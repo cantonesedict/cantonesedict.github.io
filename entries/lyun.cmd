@@ -64,6 +64,24 @@ $$
 
 <##
 $$
+V
+W
+  ====
+  - [[Page~722 #13: (1)孌 _(1)L(u:)n_ (lyun1); here corrected to _(2)L(u:)n_ (lyun2)]]
+    ==
+    - Handsome, beautiful, as a female;
+    - to long after, to love;
+    - attached to;
+    - _(2)(u:)n ~~(1)l(u:)n~~ ``(2)l(u:)n``_
+        [[jyun2 lyun2]],
+        elegant, graceful.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
 W
   ====
   - [[Page~264 #6: 戀(6) _L(u:)n(6)_ (lyun6); here normalised to _(2)L(u:)n_ (lyun2)]]
