@@ -478,6 +478,35 @@ $$
 $$
 W
   ====
+  - [[Page~263 #5: (2)卵 _(2)Lun_ (leon5-2)]]
+    ==
+    - An egg;
+    - the roe of fish;
+    - testicles;
+    - _(1)kai (2)lun_
+        [[gai1 leon5-2]],
+        hen's eggs;
+    - _(2)lun (2)tsz'_
+        [[leon5-2 zi2]]
+        the testes;
+    - _(2)lun (1)shang_
+        [[leon5-2 sang1]],
+        oviparous;
+    - _(2)lun yik(9)_
+        [[leon5-2 jik6]]
+        to bring up, to cherish;
+    - _shai(3) (4)(u:) ~~fuk(9)~~ ``fau(6)`` (2)lun_
+        [[sai3 jyu4 fau6 leon5-2]],
+        like one screening or setting on eggs.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~263 #4: (4)遴 _(4)Lun_ (leon4); here normalised to _Lun(6)_ (leon6)]]
     ==
     - To walk with difficulty;
