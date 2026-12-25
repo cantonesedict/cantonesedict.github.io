@@ -473,3 +473,16 @@ S
   ==
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~263 #4: (4)遴 _(4)Lun_ (leon4); here normalised to _Lun(6)_ (leon6)]]
+    ==
+    - To walk with difficulty;
+    - covetous, avaricious, grasping.
+    ==
+  ====
+$$
+##>
