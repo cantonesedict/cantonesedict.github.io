@@ -347,6 +347,26 @@ $$
 $$
 W
   ====
+  - [[Page~262 #12: (4)轔]]
+    ==
+    - The rumbling of wheels, for which the next [[鄰]] is also used;
+    - a threshold;
+    - abundant, full;
+    - _chung(3) ~~(1)ch(')(e/)~~ ``(1)k(u:)`` (4)lun (4)lun_
+        [[zung3 geoi1 leon4 leon4]],
+        the noise of many chariots;
+    - _(u/)(6) (4)lun_
+        [[wu6 leon4]],
+        a doorway.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~262 #7: (4)僯 _(4)Lun_ (leon4); here normalised to _(5)Lun_ (leon5)]]
     ==
     - Feeling ashamed, abashed, disconcerted.
