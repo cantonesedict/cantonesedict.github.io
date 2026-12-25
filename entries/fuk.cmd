@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fuk
-* %date-modified --> 2026-12-14
+* %date-modified --> 2026-12-25
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -556,6 +556,8 @@ C
     or as genuine alternatives for those two senses.
   - Fan Wan _fau(6)_ (fau6) for the "overspread" sense is not strictly correct,
     and ought to be _fau(3)_ (fau3) if one insists on the departing tone.
+    The word _fau(6)_ (fau6) meaning "brood"
+    is actually the departing-tone reading of 伏; see $伏fau6.
   - According to 段玉裁's annotations of 《說文》, the "overspread" and "overturn" senses
     have the same olden reading 芳福切 _fuk(7)_ (fuk1),
     and distinguishing 敷救切 _fau(3)_ (fau3) or _f(u/)(3)_ (fu3) for the "overspread" sense
