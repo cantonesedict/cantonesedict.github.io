@@ -61,3 +61,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~264 #1: (1)欒 _(1)L(u:)n_ (lyun1); here normalised to _(4)L(u:)n_ (lyun4)]]
+    ==
+    - A kind of tree, slender like a spear,
+      from which a drug called _~~(1)l(u:)n~~ ``(4)l(u:)n`` (1)king_ [[lyun4 ging1]],
+      is procured;
+    - a sort of gynandrous plant;
+    - the ends of an angular bell.
+    ==
+  ====
+$$
+##>
