@@ -111,6 +111,33 @@ $$
 $$
 W
   ====
+  - [[Page~266 #2: (4)櫳]]
+    ==
+    - A cage, stockade, or inclosure of wood for birds or animals;
+    - _(4)ts(')au (4)lung_
+        [[cau4 lung4]],
+        a cage to carry prisoners in;
+    - _(4)fong (4)lung_
+        [[fong4 lung4]],
+        to confine behind bars;
+    - _(4)l(i/)m (4)lung_
+        [[lim4 lung4]],
+        to screen off for privacy;
+    - _shau(6) (4)yan (4)l(o\) (4)lung_
+        [[sau6 jan4 lou4 lung4]],
+        to be taken in, deluded.
+    ==
+    --
+    Interchanged with the next [[籠]].
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~266 #1: (4)瓏]]
     ==
     - A dragon-shaped gem used in deprecating drought;
