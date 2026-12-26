@@ -257,6 +257,24 @@ $$
 $$
 W
   ====
+  - [[Page~266 #5: (4)蘢]]
+    ==
+    - A species of water polygonum;
+    - _(4)mung (4)lung_
+        [[mung4 lung4]],
+        overgrown with weeds, concealed, hidden by something;
+    - _(4)lung (1)s(u/) ts(')oi(3)_
+        [[lung4 sou1 coi3]]
+        asparagus(?)
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
