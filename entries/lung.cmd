@@ -62,6 +62,24 @@ $$
 $$
 W
   ====
+  - [[Page~265 #3: (4)嚨]]
+    ==
+    - The throat;
+    - _(4)hau (4)lung_
+        [[hau4 lung4]],
+        the gullet;
+    - _(4)hau (4)lung (2)h(e/)ung_
+        [[hau4 lung4 hoeng2]],
+        a sound in the throat.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
