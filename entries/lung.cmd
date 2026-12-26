@@ -80,6 +80,22 @@ $$
 $$
 W
   ====
+  - [[Page~265 #5: (4)曨]]
+    ==
+    - The rising sun obscured;
+    - _(4)t(')ung (4)lung_
+        [[tung4 lung4]],
+        break of day;
+        the sun scarcely seen.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
