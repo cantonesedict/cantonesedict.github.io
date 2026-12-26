@@ -111,6 +111,33 @@ $$
 $$
 W
   ====
+  - [[Page~265 #7: (4)礱]]
+    ==
+    - A wooden mill for hulling rice;
+    - to rub, to grind down, to sharpen;
+    - to grind;
+    - _(4)mo (4)lung_
+        [[mo4 lung4]],
+        to grind;
+        to study hard;
+    - _(4)lung kuk(7)_
+        [[lung4 guk1]]
+        to hull grain;
+    - _kuk(7) (4)lung_
+        [[guk1 lung4]],
+        a wooden hand-mortar;
+    - _(4)lung lai(6)_
+        [[lung4 lai6]]
+        to sharpen, to rub and make bright.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
