@@ -155,6 +155,24 @@ $$
 $$
 W
   ====
+  - [[Page~266 #8: (4)癃]]
+    ==
+    - Infirm, weak in the back;
+    - _(4)lung peng(6)_
+        [[lung4 beng6]]
+        diseased from age;
+    - _(4)lung pai(3)_
+        [[lung4 bai3]]
+        costive.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #7: (4)礱]]
     ==
     - A wooden mill for hulling rice;
