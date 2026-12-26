@@ -111,6 +111,23 @@ $$
 $$
 W
   ====
+  - [[Page~266 #1: (4)瓏]]
+    ==
+    - A dragon-shaped gem used in deprecating drought;
+    - _(4)ling (4)lung_
+        [[ling4 lung4]],
+        the tinkling of gems;
+        also clear;
+        the sighing of the wind.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #7: (4)礱]]
     ==
     - A wooden mill for hulling rice;
