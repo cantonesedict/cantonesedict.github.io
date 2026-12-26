@@ -493,6 +493,36 @@ $$
 $$
 W
   ====
+  - [[Page~266 #11: (5)槓]]
+    --
+    An unauthorized character;
+    --
+    ==
+    - a trunk, a box, a case for carrying articles;
+    - _(4)p(')(i/) (5)lung_
+        [[pei4-2 lung5]],
+        a leathern trunk;
+    - _(1)(i/) (5)lung_
+        [[ji1 lung5]],
+        a clothes trunk;
+    - _(1)shau lok(9) (5)lung_
+        [[sau1 lok6 lung5]],
+        pack it in the trunk;
+    - _(2)fo shik(9) (5)lung_
+        [[fo2 sik6 lung5]],
+        a case for eatables.
+    ==
+    --
+    [[Alternative form of 籠. See $籠lung5.]] [[TODO]]
+    --
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~266 #10: (5)隴]]
     ==
     - A dike to prevent the irruption of waters;
