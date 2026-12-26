@@ -287,6 +287,37 @@ $$
 $$
 W
   ====
+  - [[Page~266 #7: (4)隆]]
+    ==
+    - Grand, eminent, high above what surrounds, exalted, conspicuous;
+    - abundant, overfilled, opulent, fertile;
+    - exalting, glorious;
+    - to glorify, to exalt, to magnify;
+    - to rise up;
+    - _(1)hing (4)lung_
+        [[hing1 lung4]],
+        prosperous;
+    - _(4)lung pok(9)_
+        [[lung4 bok6]]
+        generous and mean;
+    - _(1)sham (5)ling (4)lung (4)ts(')ing_
+        [[sam1 ling5 lung4 cing4]],
+        to receive distinguished favors;
+    - _(1)ts(u:)n (4)lung_
+        [[zyun1 lung4]],
+        highly honored;
+    - _(4)lung shing(6)_
+        [[lung4 sing6]]
+        affluent.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
