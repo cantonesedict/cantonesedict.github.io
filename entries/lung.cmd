@@ -57,3 +57,78 @@ W
   <# Not actually a changed-tone reading of 窿 lung4 #>
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~265 #2: (4)龍]]
+    ==
+    - A dragon, the chief of scaly animals,
+      thought to have supernatural powers,
+      and of which many kinds are supposed to exist;
+    - geomancers say much of them;
+    - an emblem or badge of imperial power and awe;
+    - the emperor's power;
+    - imperial, dragon-like;
+    - to pervade;
+    - to bud;
+    - gracious, kind;
+    - _(4)lung (4)sh(u:)n_
+        [[lung4 syun4]],
+        dragon boats, so named from the carving on the bow;
+    - _(4)lung (1)h(e/)ung_
+        [[lung4 hoeng1]],
+        the ancestral effigy at weddings;
+    - _(2)hoi (4)lung (4)wong_
+        [[hoi2 lung4 wong4]],
+        the Neptune of the Chinese;
+    - _(4)lung wai(6)_
+        [[lung4 wai6]]
+        the throne;
+    - _(4)lung (2)t(')ai_
+        [[lung4 tai2]],
+        the emperor's person;
+    - _(4)lung (4)ng(a/)n_
+        [[lung4 ngaan4]],
+        His Majesty's presence;
+    - _(4)lung (5)ng(a/)n (2)kwo_
+        [[lung4 ngaan5 gwo2]],
+        the lungan _(Dimocarpus _[_Euphora_]_ longan)_, a fruit;
+    - _(4)p(')(a/) (4)lung_
+        [[paa4 lung4]],
+        paddling boats, that go fast;
+    - _(4)lung (4)p(')(a/)i_
+        [[lung4 paai4]],
+        the imperial tablet, adored by officers;
+    - _(4)lung t(i/)n(6)_
+        [[lung4 din6]]
+        a shed or erection for the _(2)t(a/) tsi(u/)(3)_ [[daa2 ziu3]]_;_
+    - _(4)shing (4)lung_
+        [[sing4 lung4]],
+        to get married;
+    - _t(i/)(6) (4)lung_
+        [[dei6 lung4]],
+        an earthworm;
+    - _(5)(u/)i (4)n(a/) (4)lung_
+        [[wui5 naa4 lung4]],
+        can seize a dragon---clever;
+    - _(4)ts(')am (4)lung (4)(u:)_
+        [[cam4 lung4 jyu4]],
+        the sturgeon;
+    - _(4)lung mak(9)_
+        [[lung4 mak6]]
+        the "dragon's pulse," refers to subtle geomantic influences and tokens;
+    - _(4)lung (1)chung (1)ch(i/) (4)n(i/)n_
+        [[lung4 zung1 zi1 nin4]],
+        decrepid, old;
+    - _(4)lung lui(6)_
+        [[lung4 leoi6]]
+        the class of lizards, dragons, serpents, &c.;
+    - _(4)lung (u:)t(9)_
+        [[lung4 jyut6]]
+        the "Dragon's Cave," or Lankeet~I. near the Bogue.
+    ==
+  ====
+$$
+##>
