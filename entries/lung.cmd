@@ -488,3 +488,27 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~266 #10: (5)隴]]
+    ==
+    - A dike to prevent the irruption of waters;
+    - _(5)lung (5)mau (1)ch(i/) (1)k(a/)n_
+        [[lung5 mau5 zi1 gaan1]],
+        among dikes and fields---in agricultural pursuits;
+    - _(5)lung (1)sai_
+        [[lung5 sai1]],
+        an old name for the west of Shens(i/) [[陝西]], now a district in K(a/)nsuh [[甘肅]];
+    - _(5)lung (2)tsung_
+        [[lung5 zung2]],
+        all, the whole;
+    - _tak(7) (5)Lung mong(6) Shuk(9)_
+        [[dak1 lung5 mong6 suk6]]
+        having got Shens(i/) [[陝西]] he wanted Sz'chuen [[四川]].
+    ==
+  ====
+$$
+##>
