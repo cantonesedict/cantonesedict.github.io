@@ -192,6 +192,7 @@ ins {
   color: var(--modern-colour);
 }
 ins.modern {
+  font-style: normal;
   text-decoration: none;
 }
 
