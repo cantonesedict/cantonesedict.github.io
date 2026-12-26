@@ -96,6 +96,21 @@ $$
 $$
 W
   ====
+  - [[Page~265 #6: (4)朧]]
+    ==
+    - The rising moon;
+    - _(4)mung (4)lung_
+        [[mung4 lung4]],
+        obscure, dim, as the beclouded moon or a dirty glass.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
