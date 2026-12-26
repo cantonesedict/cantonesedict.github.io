@@ -411,6 +411,43 @@ $$
 $$
 W
   ====
+  - [[Page~266 #9: (5)壟]]
+    ==
+    - A mound in a field;
+    - a grave, a tomb, a tumulus;
+    - to engross or buy up goods;
+    - _(5)lung t(u:)n(6)_
+        [[lung5 dyun6]]
+        undulating, as a road or country;
+        to speculate in, as a broker;
+    - _(1)yau (5)lung_
+        [[jau1 lung5]],
+        a mound, a grave, a hillock;
+    - _(1)sz' (5)lung t(u:)n(6)_
+        [[si1 lung5 dyun6]]
+        peculation, to use other's money in speculation.
+    ==
+    --
+    A colloquial word; <# TODO: normalise to 籠 lung5-2 #>
+    --
+    ==
+    - the inside of a thing;
+    - hollow, empty of, nothing in;
+    - _(1)k(u/)n (4)ts(')oi (5)lung_
+        [[gun1 coi4 lung5-2]],
+        inside of a coffin;
+    - _(1)hung (5)lung_
+        [[hung1 lung5-2]],
+        empty, all taken out.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #4: (4)攏 _(4)Lung_ (lung4); here normalised to _(5)Lung_ (lung5)]]
     ==
     - To grasp, to seize, to drag;
