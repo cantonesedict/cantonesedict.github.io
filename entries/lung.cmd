@@ -542,3 +542,53 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #1: 弄(6)]]
+    ==
+    - To play with, to trifle and toy with;
+    - to dally with, to use badinage, to treat disrespectfully;
+    - to make, to handle, to do, to feel;
+    - _h(i/)(3) lung(6)_
+        [[hei3 lung6]]
+        to sport with;
+    - _lung(6) (5)ng(a/)_
+        [[lung6 ngaa5]],
+        to bear a daughter;
+    - _lung(6) tek(9)_
+        [[lung6 dek6]]
+        to play a fife;
+    - _(5)m(o\) lung(6) (1)ts(u:)n (2)ch(e/)ung_
+        [[mou5 lung6 zyun1 zoeng2]],
+        to despise dignities;
+    - _lung(6) f(a/)n(6)_
+        [[lung6 faan6]]
+        to cook rice;
+    - _lung(6) (2)p(a/) h(i/)(3)_
+        [[lung6 baa2 hei3]]
+        to play tricks of hand;
+    - _lung(6) (2)k(a/) (4)shing (1)chan_
+        [[lung6 gaa2 sing4 zan1]],
+        to fullfil what was promised in joke;
+    - _lung(6) w(a/)i(6)_
+        [[lung6 waai6]]
+        to spoil;
+    - _lung(6) kw(a/)n(3) (5)li(u/)_
+        [[lung6 gwaan3 liu5]],
+        thoroughly practiced in;
+    - _m(a/)i(6) lung(6)_
+        [[maai6 lung6]]
+        to show off, bragging;
+    - _(5)m(o\) lung(6) ts(')o(3) (2)p(i/) (4)yan_
+        [[mou5 lung6 co3 bei2 jan4]],
+        don't give it to the wrong man;
+    - _lung(6) (4)shan lung(6) (2)kwai_
+        [[lung6 san4 lung6 gwai2]],
+        to make much ado about the gods.
+    ==
+  ====
+$$
+##>
