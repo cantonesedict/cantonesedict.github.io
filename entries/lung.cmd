@@ -235,6 +235,28 @@ $$
 $$
 W
   ====
+  - [[Page~266 #4: (4)聾]]
+    ==
+    - Deaf, hard of hearing;
+    - unperceived or hidden, like things covered up;
+    - _(a/)(3) (4)lung_
+        [[aa3 lung4]],
+        a deaf person;
+    - _(1)chong (4)lung ch(a/)(3) (2)(a/)_
+        [[zong1 lung4 zaa3 aa2]],
+        feigning to be deaf and dumb;
+    - _(1)ch(')(i/) (4)lung_
+        [[ci1 lung4]],
+        silly and deaf.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
