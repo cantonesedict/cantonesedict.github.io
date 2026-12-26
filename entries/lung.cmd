@@ -150,3 +150,48 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~265 #4: (4)攏 _(4)Lung_ (lung4); here normalised to _(5)Lung_ (lung5)]]
+    ==
+    - To grasp, to seize, to drag;
+    - to attack, to charge on;
+    - to collect or assemble;
+    - to effect an end, to exert one's self;
+    - to work on, to operate;
+    - to lay hold of, to act with;
+    - _~~(4)lung~~ ``(5)lung`` (4)m(a/)i (2)shau_
+        [[lung5 maai4 sau2]],
+        to sleeve the hands;
+    - _~~(4)lung~~ ``(5)lung`` kan(6)_
+        [[lung5 gan6]]
+        bring [the boat] near;
+        to cause to approach, to near;
+    - _(5)m(a/) ~~(4)lung~~ ``(5)lung`` (4)t(')an_
+        [[maa5 lung5 tan4]],
+        a headstall;
+    - _~~(4)lung~~ ``(5)lung`` f(a/)t(8)_
+        [[lung5 faat3]]
+        to tie up the hair;
+    - _(5)m(o\) (1)l(a/)i ~~(4)lung~~ ``(5)lung``_
+        [[mou5 laai1 lung5]],
+        no intercourse or business with;
+    - _(2)p(i/) (1)t(o\) ~~(4)lung~~ ``(5)lung`` kwo(3) h(u:)(3)_
+        [[bei2 dou1 lung5 gwo3 heoi3]]
+        he was cut with a knife;
+    - _~~(4)lung~~ ``(5)lung`` l(e/)uk(9)_
+        [[lung5 loek6]]
+        to capture;
+    - _~~(4)lung~~ ``(5)lung`` tik(9)_
+        [[lung5 dik6]]
+        to charge an enemy's force;
+    - _~~(4)lung~~ ``(5)lung`` lok(8) ch(u:)(6)_
+        [[lung5 lok3 zyu6]]
+        to detain by excuses.
+    ==
+  ====
+$$
+##>
