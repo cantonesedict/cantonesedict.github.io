@@ -671,7 +671,7 @@ W
     - To ask for, to seek;
     - bit of a bridle;
     - a labiate plant, used in ulcers, &c.,
-      called _(4)k(')(i/) ng(a/)i(6)_ [[kei4 ngaai6]]_;_
+      called _(4)k(')(i/) ng(a/)i(6) [[kei4 ngaai6]];_
     - a district in H(u/)peh [[湖北]].
     ==
   ====

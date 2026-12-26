@@ -205,7 +205,7 @@ W
     - a sign of comparison, great, much, too;
     - the 28th and 62d~diagrams,
       are called _t(a/)i(6) kwo(3)_ [[daai6 gwo3]]
-      and _(2)si(u/) kwo(3)_ [[siu2 gwo3]]_;_
+      and _(2)si(u/) kwo(3) [[siu2 gwo3]];_
     - _kwo(3) h(u:)(3)_
         [[gwo3 heoi3]]
         to go, to go by;

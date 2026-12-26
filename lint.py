@@ -1393,7 +1393,10 @@ LINTING_MISSPELT_JYUTPING_YOD_RUN_PATTERN = re.compile(
 
 LINTING_DUAL_ROMANISATION_PATTERN = re.compile(
     pattern=r'''
-        (?: _ | [<][|] ) (?P<williams> \S [^_|\n]*? \S ) (?: _ | [|][>] )
+        (?: _ | [<][|] )
+            (?: [(][|] _or_ \s+ )?
+            (?P<williams> \S [^_|\n]*? \S )
+        (?: (?P<close_before_punctuation> _ )? | [|][>] )
         \s+
         (?: \[\[ | \( )
             (?P<jyutping_caret> \^? )
@@ -1401,6 +1404,8 @@ LINTING_DUAL_ROMANISATION_PATTERN = re.compile(
             (?P<character_content> [^a-z1-6 \]\)]*? )
             (?P<character_caret> \^? )
         (?: \]\] | \) )
+        (?: \s+ \[\[ Kangxi .*? \]\] )
+        (?(close_before_punctuation) | [);] _ )
     ''',
     flags=re.VERBOSE,
 )

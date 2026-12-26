@@ -29,7 +29,7 @@ W
   - [[Page~167 (1)哥]]
     ==
     - An elder brother;
-    - a designation of the emperor's sons is _(a/)(3) (1)ko_ [[aa3 go1]]_;_
+    - a designation of the emperor's sons is _(a/)(3) (1)ko [[aa3 go1]];_
     - _(1)ko (1)ko_
         [[go1 go1]],
         a polite term for a stranger, or an elder;

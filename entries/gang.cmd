@@ -117,7 +117,7 @@ W
   - [[Page~132 (1)粳]]
     ==
     - A kind of rice, a little fragrant when cooked,
-      called _(1)h(e/)ung (1)kang (5)mai_ [[hoeng1 gang1 mai5]]_;_
+      called _(1)h(e/)ung (1)kang (5)mai [[hoeng1 gang1 mai5]];_
     - it has very little viscidity.
     ==
   ====
@@ -191,7 +191,7 @@ W
   - [[Page~132 (1)鶊]]
     ==
     - A kind of pie, with yellow plumage and black tail,
-      called _(1)ts(')ong (1)kang_ [[cong1 gang1]]_;_
+      called _(1)ts(')ong (1)kang [[cong1 gang1]];_
     - perhaps a species of thrush.
     ==
   ====

@@ -63,7 +63,7 @@ W
         with parade, showy.
     ==
     --
-    Read _K(u/)n(3)_ [[gun3]]_;_
+    Read _K(u/)n(3) [[gun3]];_
     --
     ==
     - to cap a young man, now done at marriage,

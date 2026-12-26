@@ -32,8 +32,8 @@ W
     --
     ==
     - a jingle of tin or glass vessels is called
-      _(1)kwang (1)lang_
-      [[gwang1 lang1]]_;_
+      _(1)kwang (1)lang
+      [[gwang1 lang1]];_
     - _(1)m(a/) (1)lang (5)t(')eng_
         [[maa1 lang1 teng5]]
         a kind of tanka boat pushed by two oars, common at Canton [[廣州]].

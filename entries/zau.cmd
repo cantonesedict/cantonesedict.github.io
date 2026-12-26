@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zau
-* %date-modified --> 2026-12-14
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -2295,8 +2295,8 @@ W
   - [[Page~26|n69 #8: 籒(6); here normalised to 籀]]
     ==
     - The framer of the seal character,
-      _Chau(6) ~~t(')^(a/)i(6)~~ ``t(')(a/)i(3)`` (2)sz'_
-        [[zau6 taai3 si2 籀太史]] [[Kangxi 籒: 史籒周宣王太史名造大篆]]_;_
+      _Chau(6) ~~t(')^(a/)i(6)~~ ``t(')(a/)i(3)`` (2)sz'
+        [[zau6 taai3 si2 籀太史]] [[Kangxi 籒: 史籒周宣王太史名造大篆]];_
     - _chau(6) (4)man_
         [[zau6 man4 籀文]],
         the seal character [[Kangxi 籒: 籒文者史籒所作也 etc.]].

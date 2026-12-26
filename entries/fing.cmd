@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fing
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -287,7 +287,7 @@ W
   - [[Page~714 after #10: ^_Fing(6)_ (fing6).]]
     ==
     - The character 捹, has no authority;
-    - ~~it is read _pan(3)_ [[ban3]]_;_~~
+    - ~~it is read _pan(3) [[ban3]];_~~
     - ~~the hands rapidly moving.~~
     ==
   ====

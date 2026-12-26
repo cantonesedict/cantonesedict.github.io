@@ -119,7 +119,7 @@ W
         blazing.
     ==
     --
-    Read _wan(6)_ [[wan6]]_;_
+    Read _wan(6) [[wan6]];_
     --
     ==
     - flame;

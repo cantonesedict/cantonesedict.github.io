@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zoeng
-* %date-modified --> 2026-10-30
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -412,7 +412,7 @@ W
   ====
   - [[Page~33|n76 #11: (1)樟]]
     ==
-    - The camphor _(Laurus camphora)_ [[Kangxi: 豫樟木也 etc.]]_;_
+    - The camphor _(Laurus camphora) [[Kangxi: 豫樟木也 etc.]];_
     - _(1)ch(e/)ung muk(9)_
         [[zoeng1 muk6 樟⽊]]
         camphor wood;

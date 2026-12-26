@@ -445,7 +445,7 @@ W
         to teach boxing;
     - _k(a/)u(3) shau(6)_
         [[gaau3 sau6]]
-        a superintendent of education in a _f(u/)_ [[府]]_;_
+        a superintendent of education in a _f(u/) [[府]];_
     - _k(a/)u(3) (u:)(6)_
         [[gaau3 jyu6]]
         the same in a _hien_ [[縣]];
@@ -532,11 +532,11 @@ W
     - now made of bamboo roots split;
     - Arca shells are also used;
     - in throwing, if both plane surfaces come up, it is called
-        _(1)yam k(a/)u(3)_
-        [[jam1 gaau3]]_;_
+        _(1)yam k(a/)u(3)
+        [[jam1 gaau3]];_
     - if both are convex,
-        _(4)y(e/)ung k(a/)u(3)_
-        [[joeng4 gaau3]]_;_
+        _(4)y(e/)ung k(a/)u(3)
+        [[joeng4 gaau3]];_
     - if one of each (the most favorable),
         _shing(3) k(a/)u(3)_
         [[sing3 gaau3]].

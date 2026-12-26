@@ -43,7 +43,7 @@ W
         cochineal.
     ==
     --
-    Read _(4)l(a/)n_ [[laan4]]_;_
+    Read _(4)l(a/)n [[laan4]];_
     --
     ==
     - a jargon, an unintelligible talk.

@@ -103,7 +103,7 @@ W
         the imperial tablet, adored by officers;
     - _(4)lung t(i/)n(6)_
         [[lung4 din6]]
-        a shed or erection for the _(2)t(a/) tsi(u/)(3)_ [[daa2 ziu3]]_;_
+        a shed or erection for the _(2)t(a/) tsi(u/)(3) [[daa2 ziu3]];_
     - _(4)shing (4)lung_
         [[sing4 lung4]],
         to get married;

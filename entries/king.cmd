@@ -259,7 +259,7 @@ W
     - _(4)k(')ing m(i/)n(6)_
         [[king4 min6]]
         to brand the faces of criminals;
-        called also _ts(')ik(7) tsz'(6)_ [[cik1 zi6]]_;_
+        called also _ts(')ik(7) tsz'(6) [[cik1 zi6]];_
     - _mak(9) (4)k(')ing_
         [[mak6 king4]],
         to ink the face, to tattoo.

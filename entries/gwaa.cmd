@@ -63,7 +63,7 @@ W
         a greengrocer's stall;
     - _ts(e/)ung(3) (1)kw(a/)_
         [[zoeng3 gwaa1]],
-        a kind of pickle made of the tender _p(a/)k(8) (1)kw(a/)_ [[baak3 gwaa1]]_;_
+        a kind of pickle made of the tender _p(a/)k(8) (1)kw(a/) [[baak3 gwaa1]];_
     - _(1)kw(a/) (4)k(')(i/) (4)(i/) toi(6)_
         [[gwaa1 kei4 ji4 doi6]]
         change it when melons are ripe, _i.~e._ next year;

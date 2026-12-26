@@ -454,7 +454,7 @@ W
   ====
   - [[Page~234 #1: (5)娌]]
     ==
-    - Brother's wives are called _chuk(9) (5)l(i/)_ [[zuk6 lei5]]_;_
+    - Brother's wives are called _chuk(9) (5)l(i/) [[zuk6 lei5]];_
     - or vulgo, _(2)sham (5)m(o\)_ [[sam2 mou5]].
     ==
   ====

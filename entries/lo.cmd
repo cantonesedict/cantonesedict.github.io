@@ -118,7 +118,7 @@ W
   ====
   - [[Page~248 #4: (2)瘰]]
     ==
-    - The king^'s evil, called _(2)lo lik(9)_ [[lo2 lik6]]_;_
+    - The king^'s evil, called _(2)lo lik(9) [[lo2 lik6]];_
     - this name refers to scrofula only as it appears in the neck.
     ==
   ====
@@ -199,7 +199,7 @@ W
     ==
     - A river in H(u/)n(a/)n [[湖南]],
       in which Kiuh Yuen [[屈原]] drowned himself,
-      called _~~Mat(7)~~ ``Mik(9)`` (4)lo (1)kong_ [[mik6 lo4 gong1]]_;_
+      called _~~Mat(7)~~ ``Mik(9)`` (4)lo (1)kong [[mik6 lo4 gong1]];_
     - it enters Tungting Lake [[洞庭]].
     ==
   ====
@@ -281,7 +281,7 @@ W
     - _(4)lo l(i/)t(9) shap(9) p(a/)t(8) (1)ch(e/)ung_
         [[lo4 lit6 sap6 baat3 zoeng1]],
         he arranges the eighteen essays, he talks confusedly;
-    - _(4)lo (1)king _(_or _(1)k(a/)ng_ [[gaang1]]_)_
+    - _(4)lo (1)king_ [[lo4 ging1]] _(|_or_ (1)k(a/)ng [[gaang1]])_
         or
       _(4)lo ``(4)``p(')(u/)n_ [[lo4 pun4-2]],
         a compass;

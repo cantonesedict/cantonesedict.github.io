@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cai
-* %date-modified --> 2026-12-01
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -454,7 +454,7 @@ W
     [[...]]
     --
     --
-    Also read _ts(')ai(3)_ [[cai3]]_;_
+    Also read _ts(')ai(3) [[cai3]];_
     --
     ==
     - to give a daughter as wife to one [[Kangxi: 以女嫁人曰妻之]].

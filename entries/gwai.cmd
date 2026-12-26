@@ -542,7 +542,7 @@ W
   - [[Page~204 #6: 瑰(3)]]
     ==
     - A perfect pearl, which is lustrous by night,
-      called _(4)m(u/)i kwai(3)_ [[mui4 gwai3]]_;_
+      called _(4)m(u/)i kwai(3) [[mui4 gwai3]];_
     - hence _(4)m(u/)i kwai(3) (1)f(a/)_ [[mui4 gwai3 faa1]], the red rose;
     - rare, precious, excellent, admirable;
     - _(4)k(')ing kwai(3)_

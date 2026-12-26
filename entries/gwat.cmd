@@ -59,7 +59,7 @@ W
         to confuse.
     ==
     --
-    Read _~~Mat(7)~~ ``Mik(9)``_ [[mik6]]_;_ <# TODO: correct to $汨mik6 #>
+    Read _~~Mat(7)~~ ``Mik(9)`` [[mik6]];_ <# TODO: correct to $汨mik6 #>
     --
     ==
     - a river in H(u/)n(a/)n [[湖南]],

@@ -83,7 +83,7 @@ W
         involved in sedition and death.
     ==
     --
-    Read _Kok(8)_ [[gok3]]_;_
+    Read _Kok(8) [[gok3]];_
     --
     ==
     - self-restrained;

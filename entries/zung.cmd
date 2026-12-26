@@ -1132,7 +1132,7 @@ W
   ====
   - [[Page~39* #2: (1)鍾]]
     ==
-    - ~~A measure equal to 4~_tau_ [[dau 斗]]_;_~~
+    - ~~A measure equal to 4~_tau [[dau 斗]];_~~
     - [[...]];
     - to collect``, to concentrate`` [[Kangxi: 聚也]];
     - ~~to bestow, to confer~~ ``that bestowed or conferred from Heaven`` [[Kangxi: 天所賦予亦曰鍾]];

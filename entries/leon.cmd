@@ -226,7 +226,7 @@ W
         the water tumbling clear over the stones.
     ==
     --
-    Read _lun(6)_ [[leon6]]_;_
+    Read _lun(6) [[leon6]];_
     --
     ==
     - to rub a stone thin, to make thin;

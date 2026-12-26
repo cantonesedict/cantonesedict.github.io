@@ -1086,7 +1086,7 @@ W
   - [[Page~64 #6: 茯(9)]]
     ==
     - China-root _(Smilax ~~China~~ ``glabra``)_
-      called _fuk(9) (4)ling_ [[fuk6 ling4 茯苓]]_;_
+      called _fuk(9) (4)ling [[fuk6 ling4 茯苓]];_
     - _(2)t(')(o\) fuk(9) (4)ling_
         [[tou2 fuk6 ling4 土茯苓]],
         Canton [[廣州]] China-root;

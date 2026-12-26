@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fau
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -317,8 +317,8 @@ W
     - _(4)fau f(a/)n(3)_
         [[fau4 faan3 浮泛]]
         floating;
-    - _vulg._ _~~(4)^p(o\) (4)^p(o\) p(a/)n(3)~~ ``(4)p(')(o\) (4)p(')(o\) p(')(a/)n(3)``_
-        [[pou4 pou4 paan3 浮浮泛]]_;_
+    - _vulg._ _~~(4)^p(o\) (4)^p(o\) p(a/)n(3)~~ ``(4)p(')(o\) (4)p(')(o\) p(')(a/)n(3)``
+        [[pou4 pou4 paan3 浮浮泛]];_
     - _(4)fau (4)(i/)n_
         [[fau4 jin4 浮言]],
         unmeaning words;
@@ -480,8 +480,8 @@ W
   - [[Page~52 #3: (2)芣 _(2)Fau_ (fau2); here corrected to _(4)Fau_ (fau4)]]
     ==
     - The plantago or plantain leaf,
-      called _~~(2)fau~~ ``(4)fau`` (5)(i/)_
-        [[fau4 ji5 芣苡]] [[Kangxi: ::芣苢馬舄[馬舄車前]::]]_;_
+      called _~~(2)fau~~ ``(4)fau`` (5)(i/)
+        [[fau4 ji5 芣苡]] [[Kangxi: ::芣苢馬舄[馬舄車前]::]];_
     - _(1)ch(')(e/) (4)``t``s(')(i/)n (2)ts(')(o\)_
         [[ce1 cin4 cou2 車前草]]^
         is the common name;

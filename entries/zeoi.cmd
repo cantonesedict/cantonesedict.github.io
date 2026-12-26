@@ -502,7 +502,7 @@ W
     [[...]]
     --
     --
-    Read _(1)tsui_ [[zeoi1]]_;_
+    Read _(1)tsui [[zeoi1]];_
     --
     ==
     - the horns of an owl [[Kangxi: ::鴟[舊]頭上角觜也::]];
@@ -987,7 +987,7 @@ W
     [[...]]
     --
     --
-    ~~Read _(1)tsui_ [[zeoi1]]_;_~~
+    ~~Read _(1)tsui [[zeoi1]];_~~
     --
     ==
     - [[...]];
@@ -1324,7 +1324,7 @@ W
     [[...]]
     --
     ==
-    - The second [[蕞]] is otherwise read _tsui(3)_ [[zeoi3]]_;_
+    - The second [[蕞]] is otherwise read _tsui(3) [[zeoi3]];_
     - small, vile, base, insignificant [[Kangxi 蕞: 小貌]];
     - ~~_tsui(3) ts(u:)(6)_
         [[zeoi3 zeoi6 蕞聚]]
@@ -1356,7 +1356,7 @@ W
     [[...]]
     --
     --
-    Read _~~ts(u:)(6)~~ ``ts(u:)(3)``_ [[zeoi3]]_;_
+    Read _~~ts(u:)(6)~~ ``ts(u:)(3)`` [[zeoi3]];_
     --
     ==
     - ~~to act respectfully in order to flatter one~~ ``excessive`` [[Kangxi: 過也]];

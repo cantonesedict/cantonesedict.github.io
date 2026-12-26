@@ -208,7 +208,7 @@ W
   ====
   - [[Page~179 #5: (1)蛄]]
     ==
-    - A variety of the mole-cricket, called _(4)lau (1)k(u/)_ [[lau4 gu1]]_;_
+    - A variety of the mole-cricket, called _(4)lau (1)k(u/) [[lau4 gu1]];_
     - _wai(6) (1)k(u/)_
         [[wai6 gu1]],
         a variety of the cicada.

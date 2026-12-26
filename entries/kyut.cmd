@@ -287,7 +287,7 @@ W
     ==
     - Tongue of a buckle, a hasp;
     - a ring on a carriage for fastening the reins to,
-      called _~~k(u:)t(8)~~ ``k(')(u:)t(8)`` n(a/)p(9)_ [[kyut3 naap6]]_;_
+      called _~~k(u:)t(8)~~ ``k(')(u:)t(8)`` n(a/)p(9) [[kyut3 naap6]];_
     - a ring with a tongue or hook for fastening to;
     - part of a lock.
     ==

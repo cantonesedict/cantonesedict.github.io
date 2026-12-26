@@ -228,7 +228,7 @@ W
         ugly as a potato.
     ==
     --
-    Read _long(6)_ [[long6]]_;_
+    Read _long(6) [[long6]];_
     --
     ==
     - a kind of rush or sedgy grass;
@@ -469,7 +469,7 @@ W
         an over-estimate of one's self.
     ==
     --
-    Read _(4)l(e/)ung_ [[loeng4]]_;_
+    Read _(4)l(e/)ung [[loeng4]];_
     --
     ==
     - to measure;

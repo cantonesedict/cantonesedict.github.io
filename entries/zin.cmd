@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zin
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 ReplacementSequence: #.ensure-baxter
@@ -1700,7 +1700,7 @@ W
     [[...]]
     --
     --
-    Read _ts(i/)n(3)_ [[zin3]]_;_
+    Read _ts(i/)n(3) [[zin3]];_
     --
     ==
     - to decoct, to boil, to digest with heat;

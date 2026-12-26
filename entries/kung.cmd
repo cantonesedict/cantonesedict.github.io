@@ -34,7 +34,7 @@ W
     - To scheme for, to seek, to undertake.
     ==
     --
-    Read _(4)wing_ [[wing4]]_;_
+    Read _(4)wing [[wing4]];_
     --
     ==
     - far;

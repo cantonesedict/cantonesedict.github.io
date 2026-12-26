@@ -757,7 +757,7 @@ W
   - [[Page~149 (2)芑]]
     ==
     - A kind of succory or sow thistle, often cooked and eaten,
-      called _(2)k(i/) ts(')oi(3)_ [[gei2 coi3]]_;_
+      called _(2)k(i/) ts(')oi(3) [[gei2 coi3]];_
     - a sort of white millet.
     ==
   ====

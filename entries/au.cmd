@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> au
-* %date-modified --> 2026-12-14
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -221,7 +221,7 @@ W
     [[...]]
     --
     --
-    Read _(1)au_ [[au1]]_;_
+    Read _(1)au [[au1]];_
     --
     ==
     - bubbles on the water [[Kangxi: 浮漚也]];

@@ -418,7 +418,7 @@ W
   ====
   - [[Page~142 {𦸅=⿱艹宼}(3); here normalised to 蔻]]
     ==
-    - The nutmeg, called _tau(6) k(')au(3)_ [[dau6 kau3]]_;_
+    - The nutmeg, called _tau(6) k(')au(3) [[dau6 kau3]];_
     - _tau(6) k(')au(3) (1)f(a/)_
         [[dau6 kau3 faa1]],
         mace;
@@ -879,9 +879,9 @@ W
   - [[Page~141 (5)桕]]
     ==
     - The tallow tree _(Stillingia sebifera)_,
-      called _(1)(u/) (5)k(')au muk(9)_ [[wu1 kau5 muk6]]_;_
+      called _(1)(u/) (5)k(')au muk(9) [[wu1 kau5 muk6]];_
     - in Macao [[澳門]], this tree is known as
-      the _~~(4)^kung~~ ``(4)k(')ung`` sh(u:)(6)_ [[kung4 syu6]]_;_
+      the _~~(4)^kung~~ ``(4)k(')ung`` sh(u:)(6) [[kung4 syu6]];_
     - _(1)(u/) (5)k(')au (4)yau_
         [[wu1 kau5 jau4]],
         vegetable tallow.
@@ -922,8 +922,8 @@ W
     ==
     - Maternal uncles,
       called _(5)k(')au f(u/)(6)_ [[kau5 fu6-2]]
-      and _(5)m(o\) (5)k(')au_ [[mou5 kau5]]_;_
-    - a wife's brothers, called _(1)ts(')ai (5)k(')au_ [[cai1 kau5]]_;_
+      and _(5)m(o\) (5)k(')au [[mou5 kau5]];_
+    - a wife's brothers, called _(1)ts(')ai (5)k(')au [[cai1 kau5]];_
     - _t(a/)i(6) (5)k(')au_
         [[daai6 kau5]],
         wife's elder brother;

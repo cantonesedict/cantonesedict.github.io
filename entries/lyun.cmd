@@ -236,7 +236,7 @@ W
     - the _(4)l(u:)n (1)kai_ [[lyun4 gai1]], or argus pheasant,
       seems to have furnished the type;
     - the cock is _(4)l(u:)n_ [[lyun4]],
-      the hen is _(4)wo_ [[wo4]]_;_
+      the hen is _(4)wo [[wo4]];_
     - _(4)l(u:)n fung(6) (4)wo (4)ming_
         [[lyun4 fung6 wo4 ming4]],
         the phœnixes sing in concert---a marriage;

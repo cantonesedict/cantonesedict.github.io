@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zaai
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -368,7 +368,7 @@ W
     [[...]]
     --
     --
-    Read _ch(a/)i(3)_ [[zaai3]]_;_
+    Read _ch(a/)i(3) [[zaai3]];_
     --
     ==
     - a strainer for spirits [[Kangxi: 壓酒具]].

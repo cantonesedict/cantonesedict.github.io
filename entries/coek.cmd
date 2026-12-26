@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> coek
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -483,7 +483,7 @@ W
     [[...]]
     --
     --
-    Read _ch(')(e/)uk(8)_ [[coek3]]_;_
+    Read _ch(')(e/)uk(8) [[coek3]];_
     --
     ==
     - to leap far and high [[Kangxi: 踔高遠也]];

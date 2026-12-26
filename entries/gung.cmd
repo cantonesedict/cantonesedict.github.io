@@ -64,7 +64,7 @@ W
         to pay back to the club one's proportion.
     ==
     --
-    Read _Kung(3)_ [[gung3]]_;_
+    Read _Kung(3) [[gung3]];_
     --
     ==
     - to nourish, to support;
@@ -522,7 +522,7 @@ W
     ==
     - A medicinal plant, the root of which resembles tormentilla;
     - the best is from Sz'ch(')uen [[四川]],
-      called _(1)ch(')(u:)n (1)kung_ [[cyun1 gung1]]_;_
+      called _(1)ch(')(u:)n (1)kung [[cyun1 gung1]];_
     - the decoction is used to purify the blood.
     ==
   ====

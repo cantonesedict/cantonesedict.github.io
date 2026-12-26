@@ -85,7 +85,7 @@ W
   - [[Page~173 #1: (1)柑]]
     ==
     - The coolie-mandarin orange _(Citrus margarita)_,
-      called _(4)ch(')(a/) (1)ch(i/) (1)k(o\)m_ [[caa4 zi1 gam1]]_;_
+      called _(4)ch(')(a/) (1)ch(i/) (1)k(o\)m [[caa4 zi1 gam1]];_
     - _(1)k(o\)m (4)p(')(i/)_
         [[gam1 pei4]],
         orange peel;
@@ -111,7 +111,7 @@ W
   - [[Page~173 #3: (1)泔]]
     ==
     - Water in which rice has been washed,
-      called _(5)mai (1)k(o\)m (2)shui_ [[mai5 gam1 seoi2]]_;_
+      called _(5)mai (1)k(o\)m (2)shui [[mai5 gam1 seoi2]];_
     - it is used for washing sores.
     ==
   ====
@@ -712,7 +712,7 @@ W
         a turnkey.
     ==
     --
-    Read _(1)k(')am_ [[kam1]]_;_
+    Read _(1)k(')am [[kam1]];_
     --
     ==
     - to endure, to bear;

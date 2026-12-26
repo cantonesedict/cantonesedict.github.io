@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zi
-* %date-modified --> 2026-12-14
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -6258,7 +6258,7 @@ W
     [[...]]
     --
     --
-    Read _~~(2)ch(i/)~~ ``ch(i/)(6)``_ [[zi6]]_;_
+    Read _~~(2)ch(i/)~~ ``ch(i/)(6)`` [[zi6]];_
     --
     ==
     - the 153d~radical [[U+2F98 ⾘ "badger"]] of characters of ~~feline~~ ``long-backed`` beasts ``ready to pounce`` [[Kangxi: ::獸長[脊]行豸豸然欲有所司殺形::]];

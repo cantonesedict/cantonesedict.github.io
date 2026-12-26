@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caang
-* %date-modified --> 2026-10-30
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -445,7 +445,7 @@ W
     [[...]]
     --
     --
-    Read _ch(')(a/)ng(3)_ [[caang3]]_;_ a colloquial word``.``
+    Read _ch(')(a/)ng(3) [[caang3]];_ a colloquial word``.``
     --
     ==
     - To stretch out, to open;
@@ -546,7 +546,7 @@ W
     [[...]]
     --
     --
-    Read _ch(')(a/)ng(3)_ [[caang3]]_;_ a colloquial word``.``
+    Read _ch(')(a/)ng(3) [[caang3]];_ a colloquial word``.``
     --
     ==
     - [[...]];

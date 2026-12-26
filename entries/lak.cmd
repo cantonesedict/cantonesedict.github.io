@@ -85,7 +85,7 @@ W
         to stick a thorn in the foot.
     ==
     ==
-    - The ~~first~~ ``second`` character [[竻]] is also read _(1)kan_ [[gan1]]_;_
+    - The ~~first~~ ``second`` character [[竻]] is also read _(1)kan [[gan1]];_
     - the ~~second~~ ``first`` [[簕]] is unauthorized.
     ==
   ====
@@ -105,7 +105,7 @@ W
     - _~~lak(7)~~ ``lak(9)`` sh(a/)k(8) kwat(7)_
         [[lak6 saak3 gwat1]]
         the ribs;
-    - _(2)t(a/)_ [[daa2]] (or _t(')(u:)t(8)_ [[tyut3]]_)_
+    - _(2)t(a/)_ [[daa2]] (or _t(')(u:)t(8) [[tyut3]])_
       _ch(')ik(8) ~~lak(7)~~ ``lak(9)``_ [[cik3 lak6]]
         barebacked;
         to strip;

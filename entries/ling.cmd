@@ -345,7 +345,7 @@ W
         a poetical name for a mirror;
     - _(4)ling (2)fan_
         [[ling4 fan2]],
-        flour made of the _(4)ling kok(8)_ [[ling4 gok3]]_;_
+        flour made of the _(4)ling kok(8) [[ling4 gok3]];_
     - a three horned sort is called _k(i/)(6)_ [[gei6]] 芰
       and is perhaps another species of Trapa.
     ==
@@ -489,7 +489,7 @@ W
         [[ling4 zin2]],
         to cut off for retail;
     - _(2)kau (2)t(i/)m (4)ling_ [[gau2 dim2 ling4]]
-      _(_or _(4)leng_ [[leng4]]_)_, a little past nine o'clock;
+      _(|_or_ (4)leng [[leng4]])_, a little past nine o'clock;
     - _(4)ling (2)k(i/) (1)to_
         [[ling4 gei2 do1]],
         how many over?
@@ -514,7 +514,7 @@ W
       as man of created beings,
       or the unicorn, phœnix, tortoise, and dragon
       of all hairy, feathered, shelly, and scaly beings,
-      which are called the "four _(4)ling_ [[ling4]]_;_"
+      which are called the "four _(4)ling [[ling4]];_"
     - what is opportune, subtle, ingenious or obscure, as
       ==
       - _(4)ling (5)(u:)_

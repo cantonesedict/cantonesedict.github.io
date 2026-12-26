@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fu
-* %date-modified --> 2026-12-20
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -981,7 +981,7 @@ W
     ==
   - [[Page~715 #8: (1)玞]]
     ==
-    - Is the same as 砆 _(1)f(u/)_ [[fu1]]_;_
+    - Is the same as 砆 _(1)f(u/) [[fu1]];_
     - it is probably a veined jasper.
     ==
   ====

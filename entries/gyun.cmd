@@ -206,7 +206,7 @@ W
     ==
     - The cuckoo, or a species of goatsucker
       of the same habit of laying its eggs in other nests,
-      called _t(o\)(6) (1)k(u:)n_ [[dou6 gyun1]]_;_
+      called _t(o\)(6) (1)k(u:)n [[dou6 gyun1]];_
     - _t(o\)(6) (1)k(u:)n (1)f(a/)_
         [[dou6 gyun1 faa1]],
         the Azalea;
@@ -245,7 +245,7 @@ W
         books;
     - _mak(9) (2)k(u:)n_
         [[mak6 gyun2]],
-        original essays of the candidates for _k(u:)jin_ [[舉人]]_;_
+        original essays of the candidates for _k(u:)jin [[舉人]];_
     - _lok(9) (2)k(u:)n_
         [[lok6 gyun2]],
         rejected essays.

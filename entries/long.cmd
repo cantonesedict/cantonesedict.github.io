@@ -120,7 +120,7 @@ W
   ====
   - [[Page~255 #4: (4)瑯(4)琅]]
     ==
-    - Ornaments made of coral, called _(4)long (1)kon_ [[long4 gon1]]_;_
+    - Ornaments made of coral, called _(4)long (1)kon [[long4 gon1]];_
     - _(4)long (1)tong_
         [[long4 dong1]],
         a sort of necklace or clasp for the neck.
@@ -154,7 +154,7 @@ W
   - [[Page~255 #7: (4)筤]]
     ==
     - Young bamboos,
-      called _(1)ts(')ong (4)long chuk(7)_ [[cong1 long4 zuk1]]_;_
+      called _(1)ts(')ong (4)long chuk(7) [[cong1 long4 zuk1]];_
     - a basket;
     - a screen for a carriage.
     ==
@@ -175,7 +175,7 @@ W
         the mantis catches the cicada, (and the shrike catches the mantis).
     ==
     --
-    Also read _(4)l(e/)ung_ [[loeng4]]_;_
+    Also read _(4)l(e/)ung [[loeng4]];_
     --
     ==
     - _(1)k(e/)ung (4)l(e/)ung_

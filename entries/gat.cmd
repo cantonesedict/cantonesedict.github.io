@@ -125,7 +125,7 @@ W
   ====
   - [[Page~135 桔(7)橘(7)]]
     ==
-    - A well-sweep, called _kat(7) (1)k(o\)_ [[gat1 gou1]]_;_
+    - A well-sweep, called _kat(7) (1)k(o\) [[gat1 gou1]];_
     - a kind of water-wheel or bucket, worked by a pulley;
     - _kat(7) (2)kang_
         [[gat1 gang2]],

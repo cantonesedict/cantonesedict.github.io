@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zan
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -353,7 +353,7 @@ W
     [[...]]
     --
     --
-    Read _(2)chan_ [[zan2]]_;_
+    Read _(2)chan [[zan2]];_
     --
     ==
     - rich, affluent, wealthy [[Kangxi: 富也]].

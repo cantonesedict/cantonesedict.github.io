@@ -51,7 +51,7 @@ W
   - [[Page~222 #7: (4)嵐]]
     ==
     - Vapor or cloudy mist on a hill top
-      is called _(1)sh(a/)n (4)l(a/)m_ [[saan1 laam4]]_;_
+      is called _(1)sh(a/)n (4)l(a/)m [[saan1 laam4]];_
     - name of a hill near T(a/)``i``yuen f(u/) [[太原府]] in Sh(a/)ns(i/) [[山西]].
     ==
   ====
@@ -135,7 +135,7 @@ W
   ====
   - [[Page~721 #1: {𨅏=⿰𧾷嵐}(3)]]
     --
-    Read _(4)l(a/)m_ [[laam4]]_;_
+    Read _(4)l(a/)m [[laam4]];_
     --
     ==
     - to walk fast.

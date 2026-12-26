@@ -83,7 +83,7 @@ W
         celery;
     - _(2)ts(')oi (4)k(')an_
         [[coi2 kan4]],
-        to 'pluck the cress,' _i.~e._ to become a _si(u/)ts(')(a/)i_ [[秀才]]_;_
+        to 'pluck the cress,' _i.~e._ to become a _si(u/)ts(')(a/)i [[秀才]];_
     - _(4)k(')an (i/)n(3)_
         [[kan4 jin3]]
         a festal cup given to _si(u/)ts(')(a/)i_ [[秀才]] graduates.

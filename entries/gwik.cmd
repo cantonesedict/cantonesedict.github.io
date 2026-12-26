@@ -106,7 +106,7 @@ W
   ====
   - [[Page~199 #14: 鵙(8) _K(u:)t(8)_ (gyut3); here normalised to _Kwik(7)_ (gwik1)]]
     ==
-    - A shrike, called _p(a/)k(8) (4)l(o\)_ [[baak3 lou4]]_;_
+    - A shrike, called _p(a/)k(8) (4)l(o\) [[baak3 lou4]];_
     - it sings in the seventh month, and is said to eat its dam;
     - _(1)sh(a/)n p(a/)k(8) (4)l(o\)_
         [[saan1 baak3 lou4]],

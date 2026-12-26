@@ -578,7 +578,7 @@ W
   ====
   - [[Page~227 #8: (4)螻]]
     ==
-    - The mole-cricket, called _(1)k(u/) (4)lau_ [[gu1 lau4]]_;_
+    - The mole-cricket, called _(1)k(u/) (4)lau [[gu1 lau4]];_
     - a kind of ant;
     - _(2)t(')(o\) (4)lau_
         [[tou2 lau4]],

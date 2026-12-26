@@ -139,7 +139,7 @@ W
     - a name often given to babies,
       as _(a/)(3) (2)kau_ [[aa3 gau2]];
     - a second boy is called _(i/)(6) (2)kau_ [[ji6 gau2]], 'the second dog,'
-      and the former _t(a/)i(6) (2)kau_ [[daai6 gau2]]_;_
+      and the former _t(a/)i(6) (2)kau [[daai6 gau2]];_
     - _t(a/)i(6) (2)kau_ [[daai6 gau2]] is also applied to waiters,
       like "John;"
     - _(1)hon (4)m(u/)n (2)kau_

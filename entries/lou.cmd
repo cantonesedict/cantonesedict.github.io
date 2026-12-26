@@ -82,7 +82,7 @@ W
     ==
     - A colloquial and somewhat demeaning word
       for a man, a person, a fellow, one of a class;
-    - it is often equivalent to the termination _er_ [[兒]]_;_
+    - it is often equivalent to the termination _er [[兒]];_
     - _(4)m(a/)ng (2)l(o\)_
         [[maang4 lou2]],
         a blind man;
@@ -510,7 +510,7 @@ W
     ==
     - A kind of univalve shell-fish;
     - a small species of cicada,
-      called _(4)t(')ai (4)l(o\)_ [[tai4 lou4]]_;_
+      called _(4)t(')ai (4)l(o\) [[tai4 lou4]];_
     - _(4)k(')am (4)l(o\)_
         [[kam4 lou4]],
         a gold spotted spider.

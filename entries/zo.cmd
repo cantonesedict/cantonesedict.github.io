@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zo
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-26
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -164,7 +164,7 @@ W
     --
     ==
     - A sign of ~~the past tense~~ ``completion``,
-      placed after verbs``,`` like _(1)hi(u/)_ [[hiu1 嘵]]_;_
+      placed after verbs``,`` like _(1)hi(u/) [[hiu1 嘵]];_
     - _~~(1)ning~~ ``(1)ling`` (2)cho (4)lai_
         [[ling1 zo2 lai4 拎咗嚟]],
         brought it;

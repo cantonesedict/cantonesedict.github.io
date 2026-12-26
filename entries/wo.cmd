@@ -29,7 +29,7 @@ W
   - [[Page~248 #2: (2)婐 _(2)Lo_ (lo2) for "maid" sense; here normalised to _(2)Wo_ (wo2)]]
     <ins>
     --
-    Read _(2)wo_ [[wo2]]_;_
+    Read _(2)wo [[wo2]];_
     --
     </ins>
     ==
@@ -37,7 +37,7 @@ W
     ==
     <del>
     --
-    Read _(2)wo_ [[wo2]]_;_
+    Read _(2)wo [[wo2]];_
     --
     </del>
     ==

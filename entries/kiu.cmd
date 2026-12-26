@@ -86,8 +86,8 @@ W
     - a vacant part, where the ends are supported;
     - a stately tree, whose branches grow upward like a cypress or poplar;
     - _met._ a father, in the phrase
-        _(4)k(')i(u/) (2)tsz'_
-        [[kiu4 zi2]]_;_
+        _(4)k(')i(u/) (2)tsz'
+        [[kiu4 zi2]];_
     - _ling(6) (4)k(')i(u/) (2)tsz'_
         [[ling6 kiu4 zi2]]
         you father and son;
