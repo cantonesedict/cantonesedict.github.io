@@ -275,6 +275,18 @@ $$
 $$
 W
   ====
+  - [[Page~266 #6: (4)襱]]
+    ==
+    - The leggings or overalls worn by Chinese in winter.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
