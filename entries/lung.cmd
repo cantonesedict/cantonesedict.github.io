@@ -182,6 +182,59 @@ $$
 $$
 W
   ====
+  - [[Page~266 #3: (4)籠]]
+    ==
+    - A cage, a den;
+    - an open worked basket, for holding earth or animals;
+    - a quiver;
+    - to monopolize or engross goods;
+    - _(2)t(a/) (4)lung_
+        [[daa2 lung4]],
+        to entrap birds;
+    - _ch(')(i/)t(8) (2)t(a/) (4)lung_
+        [[cit3 daa2 lung4]],
+        to inveigle people;
+    - _p(u/)i(6) (4)lung_
+        [[bui6 lung4]],
+        a frame for drying clothes;
+    - _ts(e/)uk(8) (4)lung_
+        [[zoek3 lung4]],
+        a birdcage;
+    - _(1)ch(u:) (4)lung_
+        [[zyu1 lung4]],
+        a pig basket;
+    - _(1)ch(u:) (4)lung (1)f(a/)_
+        [[zyu1 lung4 faa1]],
+        the Nepenthes flower;
+    - _(1)h(a/) (4)lung_
+        [[haa1 lung4]],
+        a shrimp net;
+    - _(4)lung fo(3) mat(9)_
+        [[lung4 fo3 mat6]]
+        to hoard up or buy up goods;
+    - _(4)lung ch(a/)u(3)_
+        [[lung4 zaau3]]
+        a fish-net made like a basket to cover fish;
+        _met._ a sentence giving the key or subject-matter of a book or essay;
+    - _(4)lung lok(8)_
+        [[lung4 lok3]]
+        a bridle;
+        _met._ to insnare by words, to get control of.
+    ==
+    --
+    Also read _(5)lung_ [[lung5]],
+    --
+    ==
+    - a trunk.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~265 #2: (4)龍]]
     ==
     - A dragon, the chief of scaly animals,
