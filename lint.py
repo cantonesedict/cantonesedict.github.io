@@ -2879,6 +2879,7 @@ class CharacterEntry:
         l_content = content_from_key.get('L')
         e_content = content_from_key.get('E')
         alternative_forms = CharacterEntry.extract_alternative_forms(content_from_key.get('A'), jyutping)
+        reading_attestations = CharacterEntry.extract_reading_variations(t_content)
         reading_variations = CharacterEntry.extract_reading_variations(content_from_key.get('V'))
         williams_locators = CharacterEntry.extract_williams_locators(w_content)
         literary_renderings = CharacterEntry.extract_literary_renderings(l_content, character, page_heading_jyutping)
@@ -2899,6 +2900,7 @@ class CharacterEntry:
         CharacterEntry.lint_additionality(is_canonical, is_added, character_run, williams_run, character,
                                           williams_locators, w_content, heading_content)
         CharacterEntry.lint_fan_wan_same_romanisation(williams_run, f_content, heading_content)
+        CharacterEntry.lint_reading_attestation_consistency(jyutping, reading_attestations, heading_content)
 
         CharacterEntry.lint_reading_variation_order(reading_variations)
         CharacterEntry.lint_literary_rendering_order(literary_renderings)
@@ -3306,6 +3308,18 @@ class CharacterEntry:
                 f'same-romanisation Fan Wan locator under `{heading_content}` '
                 f'(suppress with caret before opening underscore if legitimate (e.g. for uncertainty))'
             )
+
+    @staticmethod
+    def lint_reading_attestation_consistency(jyutping: str, reading_attestations: Optional[list['ReadingVariation']],
+                                             heading_content: str):
+        if not reading_attestations:
+            return
+
+        if len(reading_attestations) > 1:
+            raise LintException(f'reading attestation under `{heading_content}` has multiple items')
+
+        if reading_attestations[0].jyutping != jyutping:
+            raise LintException(f'reading attestation under `{heading_content}` does not match canonical reading')
 
     @staticmethod
     def lint_reading_variation_order(reading_variations: Optional[list['ReadingVariation']]):
