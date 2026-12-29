@@ -83,6 +83,8 @@ RegexDictionaryReplacement: #.syntax.entry-key-abbreviations
                 ,{.modern}
 * ^A$ --> ; Alternative forms
                 ,{.modern}
+* ^T$ --> ; Reading attestation
+                ,{.modern}
 * ^V$ --> ; Reading variations
                 ,{.modern}
 * ^F$ --> ; Fan Wan entry

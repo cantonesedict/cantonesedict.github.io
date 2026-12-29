@@ -1072,7 +1072,7 @@ CHARACTER_ENTRY_NON_CANONICAL_GROUP = 'non_canonical'
 CHARACTER_ENTRY_HINT_GROUP = 'hint'
 CHARACTER_ENTRY_CONTENT_GROUP = 'entry_content'
 
-CHARACTER_ENTRY_KEYS_PATTERN_READABLE = 'R U [H] [A] [V] F W [C] [P] [L] [E] [S] '
+CHARACTER_ENTRY_KEYS_PATTERN_READABLE = 'R U [H] [A] [T] [V] F W [C] [P] [L] [E] [S] '
 CHARACTER_ENTRY_KEYS_PATTERN_REGEX = re.sub(
     pattern=r'\[ (?P<optional_key> \S+ ) \] [ ]',
     repl=r'(?:\g<optional_key> )?',
