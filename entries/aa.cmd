@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aa
-* %date-modified --> 2026-11-29
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -85,6 +85,10 @@ R
   ⼁ + 2
 U
   U+4E2B
+T
+  ==
+  - aa1 (per 《廣韻》於加切)
+  ==
 V
   ==
   - ngaa1 (hypercorrected initial)
@@ -278,6 +282,10 @@ A
   - 唖
   - 哑 (Mainland simplified)
   ==
+T
+  ==
+  - aa1 (per 《集韻》扵加切)
+  ==
 V
   ==
   - ngaa1 (hypercorrected initial)
@@ -311,6 +319,10 @@ A
   - 雅
   - 鵶
   - 鸦 (Mainland simplified)
+  ==
+T
+  ==
+  - aa1 (per 《廣韻》於加切)
   ==
 V
   ==
@@ -374,6 +386,10 @@ A
   - 唖
   - $瘂2
   - 哑 (Mainland simplified)
+  ==
+T
+  ==
+  - aa2 (per 《廣韻》烏下切)
   ==
 V
   ==
@@ -452,6 +468,10 @@ A
   ==
   - 痖 (Mainland simplified)
   ==
+T
+  ==
+  - aa2 (per Kangxi 烏下切)
+  ==
 F
   ==
   - (F2.75 啞) 口不能言曰啞
@@ -498,6 +518,10 @@ A
   ==
   - 亜
   - 亚 (Mainland simplified)
+  ==
+T
+  ==
+  - aa3 (per 《廣韻》衣嫁切)
   ==
 V
   ==
@@ -645,6 +669,10 @@ A
   ==
   - $亞3
   - 娅 (Mainland simplified)
+  ==
+T
+  ==
+  - aa3 (per 《廣韻》衣嫁切)
   ==
 V
   ==
