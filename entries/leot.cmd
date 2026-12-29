@@ -54,6 +54,21 @@ $$
 $$
 W
   ====
+  - [[Page~267 #11: 凓(9)]]
+    ==
+    - Cold;
+    - _lut(9) l(i/)t(9)_
+        [[leot6 lit6]]
+        a piercing, cold wind.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~267 #5: 律(9)]]
     ==
     - A statute, an ordinance, a fixed law or regulation,
