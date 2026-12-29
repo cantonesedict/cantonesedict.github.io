@@ -198,3 +198,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~268 #7: 膟(9)]]
+    ==
+    - The fat around the inwards of a sacrifice, which was anciently burned in temples,
+      called _lut(9) (4)li(u/) [[leot6 liu4]];_
+    - fat.
+    ==
+  ====
+$$
+##>
