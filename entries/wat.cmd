@@ -88,3 +88,15 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #9: 驈(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
+    ==
+    - A black horse with white hind quarters.
+    ==
+  ====
+$$
+##>
