@@ -112,3 +112,16 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~268 #6: 窵(9) _Lut(9)_ (leot6); here corrected to 鴥 and normalised to _Wat(9)_ (wat6)]]
+    ==
+    - To dart down upon, as a hawk does;
+    - to fly swiftly and high.
+    ==
+  ====
+$$
+##>
