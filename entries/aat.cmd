@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aat
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -70,6 +70,10 @@ A
   ==
   - 压
   ==
+T
+  ==
+  - aat3 (per Fan Wan)
+  ==
 V
   ==
   - aap3 (per 《廣韻》烏甲切)
@@ -130,6 +134,10 @@ R
   ⼼ + 6
 U
   U+605D
+T
+  ==
+  - aat3 (per Fan Wan)
+  ==
 V
   ==
   - gaat3 (per 《正韻牋》訖黠切)
@@ -216,6 +224,10 @@ R
   ⼿ + 5
 U
   U+62BC
+T
+  ==
+  - aat3 (per Williams for pawn senses)
+  ==
 V
   ==
   - aap3 (per 《廣韻》烏甲切)
@@ -332,6 +344,10 @@ R
   ⼿ + 9
 U
   U+63E0
+T
+  ==
+  - aat3 (per ::《廣韻》烏[黠]切::)
+  ==
 V
   ==
   - ngaat3 (hypercorrected initial)
@@ -391,6 +407,10 @@ R
   ⾡ + 9
 U
   U+904F
+T
+  ==
+  - aat3 (per 《廣韻》烏葛切)
+  ==
 V
   ==
   - ngaat3 (hypercorrected initial)
@@ -438,6 +458,10 @@ A
   ==
   - 阏 (Mainland simplified)
   ==
+T
+  ==
+  - aat3 (per 《廣韻》烏葛切)
+  ==
 V
   ==
   - ngaat3 (hypercorrected initial)
@@ -478,6 +502,10 @@ U
 A
   ==
   - 齃
+  ==
+T
+  ==
+  - aat3 (per 《廣韻》烏葛切)
   ==
 V
   ==
