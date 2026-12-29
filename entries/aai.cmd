@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aai
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -61,6 +61,10 @@ U
 A
   ==
   - {𢰇=⿰扌俟}
+  ==
+T
+  ==
+  - aai1 (per 《廣韻》乙諧切 for {𢰇=⿰扌俟})
   ==
 V
   ==
@@ -140,6 +144,10 @@ R
   ⼝ + 10
 U
   U+55CC
+T
+  ==
+  - aai3 (per 《集韻》烏懈切)
+  ==
 V
   ==
   - ngaai3 (hypercorrected initial)
@@ -241,6 +249,10 @@ U
 A
   ==
   - $阨3
+  ==
+T
+  ==
+  - aai3 (per 《廣韻》烏懈切)
   ==
 V
   ==
