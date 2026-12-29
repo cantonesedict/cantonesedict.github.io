@@ -109,6 +109,24 @@ $$
 $$
 W
   ====
+  - [[Page~268 #1: 慄(9)]]
+    ==
+    - Afraid, pale, ~~apprehenvive~~ ``apprehensive``, trembling, fearful;
+    - _ch(i/)n(3) lut(9)_
+        [[zin3 leot6]]
+        trembling from fear;
+    - _lut(9) lut(9) (4)ngai k(u:)(6)_
+        [[leot6 leot6 ngai4 geoi6]]
+        quaking with dread.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~267 #10: 栗(9)]]
     ==
     - A chestnut;
