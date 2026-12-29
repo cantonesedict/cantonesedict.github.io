@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> am
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -67,6 +67,10 @@ R
   ⼝ + 9
 U
   U+557D
+T
+  ==
+  - am1 (per 《正韻牋》烏含切)
+  ==
 V
   ==
   - ngam1 (hypercorrected initial)
@@ -83,11 +87,6 @@ W
         to be silent; to give no answer~~, as one whs is very sleepy~~.
     ==
   ====
-C
-  ==
-  - The reading _(1)(o\)m_ (am1) is not unattested;
-    《正韻牋》 has the reading 烏含切, explained 啽嘿不言.
-  ==
 S
   ==
   - $啽ngam4 (TODO) <## sleep-talk ##>
@@ -105,6 +104,10 @@ U
 A
   ==
   - $菴1
+  ==
+T
+  ==
+  - am1 (per 《廣韻》烏含切)
   ==
 V
   ==
@@ -171,6 +174,10 @@ A
   ==
   - $闇1
   - 谙 (Mainland simplified)
+  ==
+T
+  ==
+  - am1 (per 《廣韻》烏含切)
   ==
 V
   ==
@@ -240,6 +247,10 @@ A
   - 鶕
   - $䳺1
   - 鹌 (Mainland simplified)
+  ==
+T
+  ==
+  - am1 (per 《廣韻》烏含切 for 䳺)
   ==
 V
   ==
@@ -312,6 +323,10 @@ R
   ⼝ + 8
 U
   U+5535
+T
+  ==
+  - am2 (per 《廣韻》烏感切)
+  ==
 V
   ==
   - ngam2 (hypercorrected initial)
@@ -374,6 +389,10 @@ U
 A
   ==
   - $掩2 (Cantonese)
+  ==
+T
+  ==
+  - am2 (per 《廣韻》烏感切)
   ==
 V
   ==
@@ -559,6 +578,10 @@ R
   ⿊ + 9
 U
   U+9EEF
+T
+  ==
+  - am2 (per 《廣韻》乙減切)
+  ==
 V
   ==
   - ngam2 (hypercorrected initial)
@@ -614,6 +637,10 @@ U
 A
   ==
   - $闇3
+  ==
+T
+  ==
+  - am3 (per 《廣韻》烏紺切)
   ==
 V
   ==
@@ -693,6 +720,10 @@ R
   ⾨ + 9
 U
   U+95C7
+T
+  ==
+  - am3 (per 《廣韻》烏紺切)
+  ==
 V
   ==
   - am2 (per Fan Wan)
