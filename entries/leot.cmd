@@ -179,3 +179,22 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~268 #4: 繂(9)]]
+    ==
+    - A bamboo rope or hawser for tracking boats, or letting down into mines;
+    - cords used in lowering a coffin;
+    - _lut(9) (4)lo_
+        [[leot6 lo4]],
+        a pulley;
+    - _lut(9) ~~(5)i(u/)~~ ``(2)i(u/)``_
+        [[leot6 jiu2]],
+        cords for letting down a coffin.
+    ==
+  ====
+$$
+##>
