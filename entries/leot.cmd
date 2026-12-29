@@ -49,3 +49,43 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #5: 律(9)]]
+    ==
+    - A statute, an ordinance, a fixed law or regulation,
+      a command, a penal law;
+    - a military code;
+    - to divide, to distinguish;
+    - the sharped musical notes, or _luk(9) lut(9)_ [[luk6 leot6]],
+      are the _y(a/)ng_ [[陽]] ones;
+    - a stanzas or distich;
+    - the rules of versification;
+    - to state, to record;
+    - to estimate the merits of, to adjust;
+    - to trim the hair;
+    - _f(a/)t(8) lut(9)_
+        [[faat3 leot6]]
+        laws;
+    - _(2)h(o\) (1)yam lut(9)_
+        [[hou2 jam1 leot6]]
+        in good tune, good rhythm;
+    - _yat(7) (2)shau lut(9) (1)sh(i/)_
+        [[jat1 sau2 leot6 si1]],
+        a stanzas of eight lines;
+    - _lut(9) lai(6)_
+        [[leot6 lai6]]
+        the statutes and ordinances, the code of a country;
+    - _k(a/)i(3) lut(9)_
+        [[gaai3 leot6]]
+        precepts, commandments;
+    - _lut(9) (1)sh(u:)_
+        [[leot6 syu1]],
+        law books.
+    ==
+  ====
+$$
+##>
