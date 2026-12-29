@@ -45,6 +45,21 @@ $$
 $$
 W
   ====
+  - [[Page~267 #7: 繘(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
+    ==
+    - A well rope;
+    - _~~lut(9)~~ ``wat(9)`` sok(8)_
+        [[wat6 sok3]]
+        a rope for drawing water.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~267 #4: 聿(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
     ==
     - A pencil, style, or writing utensil;
