@@ -143,6 +143,8 @@ A
   - $呀1 (Cantonese)
   - $啊1 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - a1 (shorter syllable)
@@ -601,6 +603,8 @@ A
   ==
   - $呀3 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - a3 (shorter syllable)
@@ -708,6 +712,8 @@ A
   ==
   - $亞3
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -768,6 +774,8 @@ R
   ⼝ + 4
 U
   U+5440
+T
+  [[Not applicable]]
 V
   ==
   - a4 (shorter syllable)
@@ -828,6 +836,8 @@ A
   ==
   - 十
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -894,6 +904,8 @@ A
   ==
   - $呀6 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - a6 (shorter syllable)
