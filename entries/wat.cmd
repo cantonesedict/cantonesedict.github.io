@@ -71,3 +71,20 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #8: 遹(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
+    ==
+    - To follow, to comply with, to obey;
+    - to narrate;
+    - an initial particle;
+    - _~~lut(9)~~ ``wat(9)`` (4)k(')(i/) (4)man (4)ts(')ing_
+        [[wat6 kei4 man4 cing4]],
+        to review or examine his writings.
+    ==
+  ====
+$$
+##>
