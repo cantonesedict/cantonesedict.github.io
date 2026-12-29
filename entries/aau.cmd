@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aau
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -59,6 +59,8 @@ R
   ⼟ + 5
 U
   U+5773
+T
+  [[Not applicable]]
 V
   ==
   - ngaau1 (hypercorrected initial)
@@ -111,6 +113,10 @@ U
 A
   ==
   - 抝
+  ==
+T
+  ==
+  - aau2 (per 《廣韻》於絞切)
   ==
 V
   ==
@@ -207,6 +213,10 @@ R
   ⼐ + 3
 U
   U+51F9
+T
+  ==
+  - aau3 (per Fan Wan)
+  ==
 V
   ==
   - aau1 (per 《集韻》於交切)
@@ -249,6 +259,10 @@ A
   ==
   - 㘭
   ==
+T
+  ==
+  - aau3 (per Kangxi 於敎切)
+  ==
 V
   ==
   - aau1 (per 《廣韻》於交切 for literary "uneven-ground" senses)
@@ -281,11 +295,6 @@ W
         turn the corner.
     ==
   ====
-C
-  ==
-  - The reading _(a/)u(3)_ (aau3) is not unattested;
-    Kangxi has 《集韻》於敎切音拗義同.
-  ==
 L
   ====
   * 【坳】 ('aew, 'aewH)
@@ -310,6 +319,10 @@ A
   ==
   - 㑃
   - 抝
+  ==
+T
+  ==
+  - aau3 (per 《正韻牋》於教切)
   ==
 V
   ==
@@ -361,6 +374,10 @@ U
 A
   ==
   - $拗3 (Cantonese)
+  ==
+T
+  ==
+  - aau3 (per Kangxi 於敎切)
   ==
 V
   ==
