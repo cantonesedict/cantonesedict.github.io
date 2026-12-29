@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ap
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -60,6 +60,8 @@ R
   ⽔ + 6
 U
   U+6D3D
+T
+  [[Not applicable]]
 V
   ==
   - ngap1 (alternative)
@@ -142,6 +144,10 @@ R
   ⼴ + 8
 U
   U+5EB5
+T
+  ==
+  - ap3 (per 《集韻》遏合切)
+  ==
 V
   ==
   - ngap3 (hypercorrected initial)
