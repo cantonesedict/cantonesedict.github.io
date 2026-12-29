@@ -551,7 +551,7 @@ W
     ==
     - The note or song of a bird, to chirp;
     - _ts(o\)(6) sz'(6) kon(3) (2)h(o\) lung(6) ch(')ung(3)_
-        [[zou6 si6 kon3 hou2 lung6 cung3]]
+        [[zou6 si6 gon3 hou2 lung6 cung3]]
         he does things very carelessly.
     ==
   ====

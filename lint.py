@@ -1404,7 +1404,7 @@ LINTING_DUAL_ROMANISATION_PATTERN = re.compile(
             (?P<character_content> [^a-z1-6 \]\)]*? )
             (?P<character_caret> \^? )
         (?: \]\] | \) )
-        (?: \s+ \[\[ Kangxi .*? \]\] )
+        (?: \s+ \[\[ Kangxi .*? \]\] )?
         (?(close_before_punctuation) | [);] _ )
     ''',
     flags=re.VERBOSE,
