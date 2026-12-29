@@ -270,6 +270,7 @@ RegexDictionaryReplacement: #.syntax.round-bracket-wrap
 OrdinaryDictionaryReplacement: #.syntax.modern-contextual-non-insertions
 - queue_position: BEFORE #specified-links
 * [[...]] --> <span class="modern">(...)</span>
+* [[Not applicable]] --> <span class="modern">(Not applicable)</span>
 * [[Not present]] --> <span class="modern">(Not present)</span>
 
 

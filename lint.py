@@ -1290,6 +1290,7 @@ LINTING_INSERTION_DELETION_EXEMPT_PATTERN = re.compile(
             (?P=block_delimiter) $
         ''',
         r'<span [ ] class="williams"> .*? </span>',
+        re.escape('[[Not applicable]]'),  # contextual non-insertions
         re.escape('[[Not present]]'),  # contextual non-insertions
     ]),
     flags=re.MULTILINE | re.VERBOSE,
@@ -2871,6 +2872,7 @@ class CharacterEntry:
         radical_strokes_list = CharacterEntry.extract_radical_strokes_list(content_from_key['R'])
         unicode_code_point = CharacterEntry.extract_unicode_code_point(content_from_key['U'])
         h_content = content_from_key.get('H')
+        t_content = content_from_key.get('T')
         f_content = content_from_key['F']
         w_content = content_from_key['W']
         p_content = content_from_key.get('P')
@@ -2885,6 +2887,7 @@ class CharacterEntry:
 
         CharacterEntry.lint_character_against_unicode_code_point(character, unicode_code_point)
         CharacterEntry.lint_residual_stroke_count_consistency(radical_strokes_list, h_content, heading_content)
+        CharacterEntry.lint_reading_attestation_presence(is_canonical, t_content, heading_content)
         CharacterEntry.lint_consecutive_lists(w_content, heading_content)
         CharacterEntry.lint_williams_ellipsis_item_punctuation(w_content)
         CharacterEntry.lint_williams_romanisation_punctuation(w_content)
@@ -2914,6 +2917,7 @@ class CharacterEntry:
         self.radical_strokes_list = radical_strokes_list
         self.unicode_code_point = unicode_code_point
         self.h_content = h_content
+        self.t_content = t_content
         self.f_content = f_content
         self.w_content = w_content
         self.p_content = p_content
@@ -3031,6 +3035,20 @@ class CharacterEntry:
                 raise LintException(
                     f'`{assumed_context}` inconsistent with residual stroke count of {counts} '
                     f'under `{heading_content}`'
+                )
+
+    @staticmethod
+    def lint_reading_attestation_presence(is_canonical: bool, t_content: Optional[str], heading_content: str):
+        if is_canonical:
+            if not t_content:
+                raise LintException(
+                    f'missing reading attestation under canonical entry `{heading_content}` '
+                    f'(use `[[Not applicable]]` for non-literary characters)'
+                )
+        else:
+            if t_content is not None:
+                raise LintException(
+                    f'unexpected reading attestation under non-canonical entry `{heading_content}`'
                 )
 
     @staticmethod
@@ -3468,6 +3486,7 @@ class CharacterEntry:
         text = text.replace('œ', 'oe')
 
         # Remove boilerplate
+        text = text.replace('[[Not applicable]]', '')
         text = text.replace('[[Not present]]', '')
         if INDEXING_ELLIPSIS_ITEM_NECESSITY in text:
             text = INDEXING_ELLIPSIS_ITEM_PATTERN.sub(repl='', string=text)
