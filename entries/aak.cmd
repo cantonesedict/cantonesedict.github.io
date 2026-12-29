@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aak
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -92,6 +92,8 @@ A
   ==
   - $阨1 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - ak1 (shorter syllable)
@@ -189,6 +191,10 @@ A
   - 軶
   - 轭 (Mainland simplified)
   ==
+T
+  ==
+  - aak1 (per 《廣韻》於革切 for 軶)
+  ==
 V
   ==
   - ak1 (shorter syllable)
@@ -265,6 +271,8 @@ R
   ⾦ + 4
 U
   U+922A
+T
+  [[Not applicable]]
 V
   ==
   - aak3-2 (vernacular rising-tone noun)
