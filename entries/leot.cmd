@@ -149,3 +149,19 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~268 #2: 溧(9)]]
+    ==
+    - The name of a river in Ki(a/)ngs(u/) [[江蘇]],
+      and of a district (Lihshwui hien [[溧水縣]]) near N(a/)nking [[南京]];
+    - _Lut(9) (1)chau_
+        [[leot6 zau1]],
+        an island in the Y(a/)ngtsz' ki(a/)ng [[揚子江]] near it.
+    ==
+  ====
+$$
+##>
