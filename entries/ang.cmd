@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ang
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -90,6 +90,10 @@ A
   ==
   - 鸎
   - 莺 (Mainland simplified)
+  ==
+T
+  ==
+  - ang1 (per 《廣韻》烏莖切)
   ==
 V
   ==
@@ -211,6 +215,8 @@ A
   ==
   - $哽2 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - ngang2 (alternative)
@@ -287,6 +293,8 @@ R
   ⽈ + 3
 U
   U+66F4
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
