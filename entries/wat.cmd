@@ -21,3 +21,19 @@ OrdinaryDictionaryReplacement: #.properties-override
 - (Work in progress)
 ==
 </nav>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #4: 聿(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
+    ==
+    - A pencil, style, or writing utensil;
+    - to narrate, to obey, to follow;
+    - to declare, to write;
+    - an initial word, forthwith, then, straightway, accordingly;
+    - the 129th~radical [[U+2F80 ⾀ "brush"]].
+    ==
+  ====
+$$
+##>
