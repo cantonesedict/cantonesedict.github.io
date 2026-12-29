@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ai
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -65,6 +65,8 @@ A
   - ${𫫃=⿰口挨}1 (Cantonese)
   - 唉 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -167,8 +169,13 @@ A
   ==
   - 躷
   ==
+T
+  ==
+  - ai2 (per Fan Wan)
+  ==
 V
   ==
+  - aai2 (per 《廣韻》烏蟹切)
   - ngai2 (hypercorrected initial)
   ==
 F
@@ -233,6 +240,8 @@ A
   - 屓
   - 屃 (Mainland simplified)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - ngai3 (hypercorrected initial)
@@ -262,6 +271,10 @@ R
   ⽇ + 12
 U
   U+66C0
+T
+  ==
+  - ai3 (per 《廣韻》於計切)
+  ==
 V
   ==
   - ngai3 (hypercorrected initial)
@@ -302,6 +315,10 @@ U
 A
   ==
   - 缢 (Mainland simplified)
+  ==
+T
+  ==
+  - ai3 (per 《廣韻》於計切)
   ==
 V
   ==
@@ -348,6 +365,10 @@ U
 A
   ==
   - $屭3 (in Cantonese 閉翳 spelt 贔屭)
+  ==
+T
+  ==
+  - ai3 (per 《廣韻》於計切)
   ==
 V
   ==
@@ -433,6 +454,10 @@ R
   ⾁ + 12
 U
   U+26809
+T
+  ==
+  - ai3 (per 《集韻》壹計切)
+  ==
 V
   ==
   - ngai3 (hypercorrected initial)
