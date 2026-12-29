@@ -89,3 +89,30 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~267 #10: 栗(9)]]
+    ==
+    - A chestnut;
+    - chestnut wood, used for tablets;
+    - firm, solid, durable;
+    - severe, strict, exact;
+    - to overpass, to exceed;
+    - to respect;
+    - full grown grain;
+    - _(1)fung lut(9)_
+        [[fung1 leot6]]
+        the chestnut;
+    - _shek(9) lut(9)_
+        [[sek6 leot6]]
+        a sort of acorn;
+    - _(2)shui lut(9)_
+        [[seoi2 leot6]]
+        water caltrops.
+    ==
+  ====
+$$
+##>
