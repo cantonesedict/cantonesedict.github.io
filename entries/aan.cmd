@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> aan
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -59,6 +59,10 @@ R
   ⽇ + 6
 U
   U+664F
+T
+  ==
+  - aan3 (per 《廣韻》烏㵎切)
+  ==
 V
   ==
   - aan3-2 (rising second in vernacular 晏晏地)
@@ -188,6 +192,10 @@ U
 A
   ==
   - $鴳3
+  ==
+T
+  ==
+  - aan3 (per 《廣韻》烏㵎切)
   ==
 V
   ==
