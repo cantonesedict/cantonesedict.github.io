@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> au
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -69,6 +69,10 @@ A
   ==
   - 区 (Mainland simplified)
   ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
+  ==
 V
   ==
   - ngau1 (hypercorrected initial)
@@ -123,6 +127,10 @@ A
   ==
   - 呕 (Mainland simplified)
   ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
+  ==
 F
   [[Not present]]
 W
@@ -160,6 +168,10 @@ U
 A
   ==
   - 欧 (Mainland simplified)
+  ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
   ==
 V
   ==
@@ -206,6 +218,10 @@ A
   ==
   - 沤 (Mainland simplified)
   ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
+  ==
 V
   ==
   - ngau1 (hypercorrected initial)
@@ -247,6 +263,10 @@ U
 A
   ==
   - 瓯 (Mainland simplified)
+  ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
   ==
 V
   ==
@@ -297,6 +317,10 @@ A
   - $嘔1
   - $歐1
   - 讴 (Mainland simplified)
+  ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
   ==
 V
   ==
@@ -361,6 +385,10 @@ A
   - 䳼
   - 鸥 (Mainland simplified)
   ==
+T
+  ==
+  - au1 (per 《廣韻》烏侯切)
+  ==
 V
   ==
   - ngau1 (hypercorrected initial)
@@ -410,6 +438,10 @@ A
   ==
   - $歐2
   - 呕 (Mainland simplified)
+  ==
+T
+  ==
+  - au2 (per 《廣韻》烏后切)
   ==
 V
   ==
@@ -509,8 +541,13 @@ U
   U+6BC6
 A
   ==
+  - 敺
   - $歐2
   - 殴 (Mainland simplified)
+  ==
+T
+  ==
+  - au2 (per 《廣韻》烏后切)
   ==
 V
   ==
@@ -567,6 +604,10 @@ U
 A
   ==
   - 沤 (Mainland simplified)
+  ==
+T
+  ==
+  - au3 (per 《廣韻》烏候切)
   ==
 V
   ==
