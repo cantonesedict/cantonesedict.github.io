@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ak
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -71,6 +71,10 @@ A
   - 戹
   - $阨1 (for "adversity" sense)
   ==
+T
+  ==
+  - ak1 (per 《廣韻》於革切)
+  ==
 V
   ==
   - aak1 (longer syllable)
@@ -133,9 +137,13 @@ A
   - 唖
   - 哑 (Mainland simplified)
   ==
+T
+  ==
+  - ak1 (per 《廣韻》於革切)
+  ==
 V
   ==
-  - aak1 (longer syllable)
+  - aak1 (per 《廣韻》烏格切)
   - ngak1 (hypercorrected initial)
   ==
 F
@@ -169,10 +177,15 @@ R
   ⼱ + 9
 U
   U+5E44
+T
+  ==
+  - ak1 (per Fan Wan)
+  ==
 V
   ==
   - aak1 (longer syllable)
   - ngak1 (hypercorrected initial)
+  - ok3 (per 《廣韻》於角切)
   ==
 F
   ==
@@ -208,6 +221,10 @@ A
   - 㧖
   - 搤
   - 搹
+  ==
+T
+  ==
+  - ak1 (per 《廣韻》於革切 for 搤 and 㧖)
   ==
 V
   ==
@@ -253,10 +270,15 @@ R
   ⼿ + 9
 U
   U+63E1
+T
+  ==
+  - ak1 (per Fan Wan)
+  ==
 V
   ==
   - aak1 (longer syllable)
   - ngak1 (hypercorrected initial)
+  - ok3 (per 《廣韻》於角切)
   ==
 F
   ==
@@ -306,10 +328,15 @@ R
   ⽔ + 9
 U
   U+6E25
+T
+  ==
+  - ak1 (per Fan Wan)
+  ==
 V
   ==
   - aak1 (longer syllable)
   - ngak1 (hypercorrected initial)
+  - ok3 (per 《廣韻》於角切)
   ==
 F
   ==
@@ -357,7 +384,12 @@ U
   U+9628
 A
   ==
+  - 阸
   - $隘1
+  ==
+T
+  ==
+  - ak1 (per 《集韻》乙革切)
   ==
 V
   ==
