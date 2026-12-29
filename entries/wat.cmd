@@ -26,6 +26,25 @@ OrdinaryDictionaryReplacement: #.properties-override
 $$
 W
   ====
+  - [[Page~267 #6: 潏(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
+    ==
+    - Water flowing rapidly.
+    ==
+    --
+    Also read _k(')(u:)t(8)_ [[kyut3]]
+    --
+    ==
+    - to gush out as a fountain;
+    - an islet.
+    ==
+  ====
+$$
+##>
+
+<##
+$$
+W
+  ====
   - [[Page~267 #4: 聿(9) _Lut(9)_ (leot6); here normalised to _Wat(9)_ (wat6)]]
     ==
     - A pencil, style, or writing utensil;
