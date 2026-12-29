@@ -165,3 +165,17 @@ W
   ====
 $$
 ##>
+
+<##
+$$
+W
+  ====
+  - [[Page~268 #3: 率(9)]]
+    ==
+    - A scope, a mark;
+    - a stretch, as of a bow;
+    - the opening of the lappel of a garment.
+    ==
+  ====
+$$
+##>
