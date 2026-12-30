@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cek
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2024--
 
 %%%
@@ -61,6 +61,10 @@ R
   ⼫ + 1
 U
   U+5C3A
+T
+  ==
+  - cek3 (per 《廣韻》昌石切)
+  ==
 V
   ==
   - cek3-2 (in 間尺)
@@ -167,6 +171,8 @@ A
   ==
   - $赤3 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - cek3-2 (rising second in vernacular {𤷫=⿸疒刺}{𤷫=⿸疒刺}地)
