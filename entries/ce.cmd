@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ce
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -61,6 +61,8 @@ R
   ⼝ + 7
 U
   U+5513
+T
+  [[Not applicable]]
 V
   ==
   - ce5 (lower-pitch alternative)
@@ -102,6 +104,10 @@ H
 A
   ==
   - 奓
+  ==
+T
+  ==
+  - ce1 (per Fan Wan)
   ==
 V
   ==
@@ -150,6 +156,8 @@ A
   - 伬 (for an octave lower)
   - 鿈 (for an octave higher)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - ce2 (possibly from Mandarin-matching)
@@ -178,6 +186,10 @@ U
 A
   ==
   - 车 (Mainland simplified)
+  ==
+T
+  ==
+  - ce1 (per 《廣韻》尺遮切)
   ==
 F
   ==
@@ -276,6 +288,10 @@ R
   ⼀ + 4
 U
   U+4E14
+T
+  ==
+  - ce2 (per 《廣韻》七也切)
+  ==
 F
   ==
   - (F2.84 且) 語詞
@@ -364,6 +380,10 @@ R
   ⼝ + 6
 U
   U+54C6
+T
+  ==
+  - ce2 (per 《廣韻》昌者切)
+  ==
 F
   [[Not present]]
 W
@@ -402,6 +422,10 @@ U
 A
   ==
   - $撦2
+  ==
+T
+  ==
+  - ce2 (per 《廣韻》昌者切 for 撦)
   ==
 F
   ==
@@ -519,6 +543,10 @@ R
   ⽃ + 7
 U
   U+659C
+T
+  ==
+  - ce3 (per Williams)
+  ==
 V
   ==
   - ce3-2 (rising second in vernacular 斜斜地)
@@ -609,6 +637,10 @@ A
   - $衺4
   - $邪4
   ==
+T
+  ==
+  - ce4 (per 《廣韻》似嗟切)
+  ==
 F
   ==
   - (F2.84 斜) 歪斜
@@ -692,6 +724,10 @@ U
 A
   ==
   - $衺4
+  ==
+T
+  ==
+  - ce4 (per 《廣韻》似嗟切)
   ==
 V
   ==
