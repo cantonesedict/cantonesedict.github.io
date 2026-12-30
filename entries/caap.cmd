@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caap
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -56,6 +56,10 @@ R
   ⼿ + 4
 U
   U+6271
+T
+  ==
+  - caap3 (per 《廣韻》楚洽切)
+  ==
 F
   ==
   - (F2.66 挿) ::以手[刺]人::
@@ -127,6 +131,10 @@ A
   ==
   - $挿3
   - $揷3
+  ==
+T
+  ==
+  - caap3 (per 《廣韻》楚洽切)
   ==
 F
   ==
