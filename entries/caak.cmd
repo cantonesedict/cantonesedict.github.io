@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caak
-* %date-modified --> 2026-12-12
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -126,7 +126,12 @@ U
 A
   ==
   - $册3
+  - {𠕋=⿻冊一}
   - $策3 (for "bamboo-slip" sense)
+  ==
+T
+  ==
+  - caak3 (per 《廣韻》楚革切 for {𠕋=⿻冊一})
   ==
 F
   ==
@@ -192,7 +197,12 @@ U
   U+577C
 A
   ==
+  - {𡍩=⿰土㡿}
   - $拆3
+  ==
+T
+  ==
+  - caak3 (per 《廣韻》丑格切)
   ==
 F
   [[Not present]]
@@ -259,6 +269,10 @@ R
   ⼿ + 5
 U
   U+62C6
+T
+  ==
+  - caak3 (per 《集韻》恥格切)
+  ==
 F
   ==
   - (F2.90 拆) 分開也又拆卸
@@ -323,6 +337,11 @@ U
 A
   ==
   - $栅3
+  - {𣑭=⿰木⿻冊一}
+  ==
+T
+  ==
+  - caak3 (per 《廣韻》楚革切 for {𣑭=⿰木⿻冊一})
   ==
 F
   ==
@@ -373,6 +392,10 @@ R
   ⽵ + 6
 U
   U+7B56
+T
+  ==
+  - caak3 (per 《廣韻》楚革切)
+  ==
 F
   ==
   - (F2.89 策) 簡策謀策籌策
@@ -430,6 +453,10 @@ R
   ⾋ + 6
 U
   U+8326
+T
+  ==
+  - caak3 (per Kangxi 楚革切)
+  ==
 F
   [[Not present]]
 W
@@ -489,6 +516,10 @@ A
   ==
   - $賊6
   ==
+T
+  ==
+  - caak6 (per 《廣韻》昨則切)
+  ==
 F
   ==
   - (F2.33 蠈 _Ts(')ak(9)_ (cak6)) 蟊蠈食禾之虫也
@@ -522,6 +553,10 @@ U
 A
   ==
   - 贼 (Mainland simplified)
+  ==
+T
+  ==
+  - caak6 (per 《廣韻》昨則切)
   ==
 V
   ==
@@ -637,6 +672,10 @@ A
   - $鯽6
   - 鱡
   - 鲗 (Mainland simplified)
+  ==
+T
+  ==
+  - caak6 (per 《廣韻》昨則切)
   ==
 F
   [[Not present]]
