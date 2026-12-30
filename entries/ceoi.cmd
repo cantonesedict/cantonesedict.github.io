@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ceoi
-* %date-modified --> 2026-11-05
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -80,6 +80,10 @@ R
   ⼈ + 11
 U
   U+50AC
+T
+  ==
+  - ceoi1 (per 《廣韻》倉回切)
+  ==
 F
   ==
   - (F2.80 催) 促也趲也
@@ -136,6 +140,10 @@ A
   ==
   - $炊1
   - $龡1
+  ==
+T
+  ==
+  - ceoi1 (per 《廣韻》昌垂切)
   ==
 F
   ==
@@ -235,6 +243,10 @@ R
   ⼭ + 8
 U
   U+5D14
+T
+  ==
+  - ceoi1 (per 《廣韻》倉回切 for surname sense)
+  ==
 V
   ==
   - ceoi4 (per 《廣韻》昨回切 for "lofty" sense)
@@ -299,6 +311,8 @@ R
   ⼿ + 11
 U
   U+6467
+T
+  [[None; ceoi1 is common]]
 V
   ==
   - ceoi4 (per 《廣韻》昨回切)
@@ -346,6 +360,10 @@ R
   ⽕ + 4
 U
   U+708A
+T
+  ==
+  - ceoi1 (per 《廣韻》昌垂切)
+  ==
 F
   ==
   - (F2.55 炊) ::炊[爨]::
@@ -380,6 +398,10 @@ R
   ⽟ + 11
 U
   U+7480
+T
+  ==
+  - ceoi1 (per Fan Wan)
+  ==
 V
   ==
   - ceoi2 (per 《廣韻》七罪切 )
@@ -413,6 +435,10 @@ A
   ==
   - $衰1
   - 缞 (Mainland simplified)
+  ==
+T
+  ==
+  - ceoi1 (per 《廣韻》倉回切)
   ==
 F
   ==
@@ -450,6 +476,10 @@ R
   ⾍ + 5
 U
   U+86C6
+T
+  ==
+  - ceoi1 (per 《廣韻》七余切)
+  ==
 V
   ==
   - zeoi1 (common)
@@ -549,6 +579,10 @@ A
   - 趋
   - $趍1
   ==
+T
+  ==
+  - ceoi1 (per 《廣韻》七逾切)
+  ==
 F
   ==
   - (F1.44 趨) 趨向
@@ -627,6 +661,10 @@ R
   ⼜ + 6
 U
   U+53D6
+T
+  ==
+  - ceoi2 (per 《廣韻》七庾切)
+  ==
 F
   ==
   - (F1.46 取) ::[索]也[獲]也收也愛也攬也資也::
@@ -718,6 +756,10 @@ U
 A
   ==
   - $取2
+  ==
+T
+  ==
+  - ceoi2 (per 《集韻》此主切)
   ==
 V
   ==
@@ -832,6 +874,10 @@ R
   ⽔ + 11
 U
   U+6F3C
+T
+  ==
+  - ceoi2 (per 《廣韻》七罪切)
+  ==
 F
   ==
   - (F2.81 漼 _(4)Ts(')(u/)i_ (ceoi4)) 情回切水深貌
@@ -888,6 +934,10 @@ R
   ⼝ + 8
 U
   U+5550
+T
+  ==
+  - ceoi3 (per ::《廣韻》[七]内切::)
+  ==
 V
   ==
   - seoi6 (per Fan Wan, common)
@@ -954,6 +1004,10 @@ R
   ⽑ + 8
 U
   U+6BF3
+T
+  ==
+  - ceoi3 (per 《廣韻》此芮切 and 楚稅切)
+  ==
 F
   ==
   - (F2.56 毳 _Ch(')ui(3)_) 獸毛褥也
@@ -999,6 +1053,10 @@ R
   ⽻ + 8
 U
   U+7FE0
+T
+  ==
+  - ceoi3 (per 《廣韻》七醉切)
+  ==
 F
   ==
   - (F2.56 翠) ::翡翠鳥羽也赤[曰]翡靑曰翠::
@@ -1063,6 +1121,11 @@ U
 A
   ==
   - $脃3
+  - 膬
+  ==
+T
+  ==
+  - ceoi3 (per 《廣韻》此芮切)
   ==
 V
   ==
@@ -1130,6 +1193,10 @@ R
   ⾍ + 8
 U
   U+8721
+T
+  ==
+  - ceoi3 (per 《廣韻》七慮切)
+  ==
 F
   [[Not present]]
 W
@@ -1193,8 +1260,13 @@ U
   U+89B7
 A
   ==
+  - 䁦
   - $覰3
   - 觑 (Mainland simplified)
+  ==
+T
+  ==
+  - ceoi3 (per 《廣韻》七慮切 for 覰)
   ==
 F
   ==
@@ -1224,6 +1296,10 @@ R
   ⾛ + 8
 U
   U+8DA3
+T
+  ==
+  - ceoi3 (per 《廣韻》七句切)
+  ==
 V
   ==
   - ceoi3-2 (rising second in vernacular 趣趣地)
@@ -1352,6 +1428,8 @@ A
   ==
   - $隨4 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -1402,6 +1480,10 @@ A
   ==
   - $厨4
   - 㕑
+  ==
+T
+  ==
+  - ceoi4 (per 《廣韻》直誅切)
   ==
 V
   ==
@@ -1459,6 +1541,10 @@ R
   ⼻ + 7
 U
   U+5F90
+T
+  ==
+  - ceoi4 (per 《廣韻》似魚切)
+  ==
 F
   ==
   - (F1.45 徐) ::[緩]也又姓::
@@ -1507,6 +1593,10 @@ U
 A
   ==
   - $搥4
+  ==
+T
+  ==
+  - ceoi4 (per 《正韻牋》直追切 for 搥)
   ==
 V
   ==
@@ -1625,6 +1715,10 @@ A
   - $捶4 (for verb senses)
   - $椎4
   ==
+T
+  ==
+  - ceoi4 (per 《廣韻》直追切)
+  ==
 V
   ==
   - ceoi4-2 (vernacular rising-tone noun)
@@ -1684,6 +1778,10 @@ R
   ⽔ + 10
 U
   U+6EC1
+T
+  ==
+  - ceoi4 (per 《廣韻》直魚切)
+  ==
 V
   ==
   - cyu4 (uncommon)
@@ -1714,6 +1812,14 @@ R
   ⽔ + 11
 U
   U+6F3C
+A
+  ==
+  - 凗
+  ==
+T
+  ==
+  - ceoi4 (per 《集韻》昨回切)
+  ==
 F
   ==
   - (F2.81 漼) 情回切水深貌
@@ -1740,6 +1846,10 @@ R
   ⽵ + 10
 U
   U+7BE8
+T
+  ==
+  - ceoi4 (per 《廣韻》直魚切)
+  ==
 V
   ==
   - cyu4 (uncommon)
@@ -1780,6 +1890,10 @@ R
   ⾍ + 7
 U
   U+870D
+T
+  ==
+  - ceoi4 (per 《廣韻》署魚切)
+  ==
 V
   ==
   - cyu4 (alternative)
@@ -1816,6 +1930,10 @@ A
   ==
   - 蹰
   - {𨆼=⿰𧾷㕑}
+  ==
+T
+  ==
+  - ceoi4 (per 《廣韻》直誅切)
   ==
 V
   ==
@@ -1862,6 +1980,10 @@ A
   ==
   - $鎚4 (for "hammer" senses)
   - 锤 (Mainland simplified)
+  ==
+T
+  ==
+  - ceoi4 (per 《廣韻》直垂切 for 錘 and 直追切 for 鎚)
   ==
 V
   ==
@@ -1945,6 +2067,10 @@ R
   ⾩ + 7
 U
   U+9664
+T
+  ==
+  - ceoi4 (per 《廣韻》直魚切)
+  ==
 V
   ==
   - cyu4 (uncommon)
@@ -2034,6 +2160,10 @@ R
   ⾩ + 9
 U
   U+968B
+T
+  ==
+  - ceoi4 (per 《廣韻》旬爲切)
+  ==
 F
   ==
   - (F2.56 隋) 國名
@@ -2058,6 +2188,10 @@ U
 A
   ==
   - 随 (Mainland simplified)
+  ==
+T
+  ==
+  - ceoi4 (per 《廣韻》旬爲切)
   ==
 F
   ==
