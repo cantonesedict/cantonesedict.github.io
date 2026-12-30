@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cap
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -62,6 +62,10 @@ A
   ==
   - $緝1
   ==
+T
+  ==
+  - cap1 (per 《廣韻》七入切)
+  ==
 V
   ==
   - zap1 (alternative per 《廣韻》子入切)
@@ -90,6 +94,10 @@ R
   ⼽ + 9
 U
   U+6222
+T
+  ==
+  - cap1 (per Fan Wan)
+  ==
 V
   ==
   - zap1 (per 《廣韻》阻立切)
@@ -144,6 +152,10 @@ R
   ⽔ + 13
 U
   U+6FC8
+T
+  ==
+  - cap1 (per Fan Wan)
+  ==
 V
   ==
   - zap1 (per 《廣韻》阻立切)
@@ -181,6 +193,10 @@ U
 A
   ==
   - 缉 (Mainland simplified)
+  ==
+T
+  ==
+  - cap1 (per 《廣韻》七入切)
   ==
 F
   ==
@@ -240,6 +256,10 @@ R
   ⾋ + 9
 U
   U+847A
+T
+  ==
+  - cap1 (per 《廣韻》七入切 for "repair" sense)
+  ==
 V
   ==
   - zap1 (per 《廣韻》子入切 for spinous-grass sense and Kangxi 子入切 for "piled" sense)
@@ -279,6 +299,10 @@ U
 A
   ==
   - 辑 (Mainland simplified)
+  ==
+T
+  ==
+  - cap1 (per 《集韻》七入切 for "gather" sense)
   ==
 V
   ==
