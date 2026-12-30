@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caat
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -64,6 +64,8 @@ A
   ==
   - 㕞
   ==
+T
+  [[None; caat3 is common]]
 V
   ==
   - caat3-2 (vernacular rising-tone noun)
@@ -169,6 +171,10 @@ A
   ==
   - 詧
   ==
+T
+  ==
+  - caat3 (per 《廣韻》初八切)
+  ==
 F
   ==
   - (F2.72 察) 審也考也省也又察察潔淨貌
@@ -210,6 +216,10 @@ R
   ⼿ + 14
 U
   U+64E6
+T
+  ==
+  - caat3 (per Kangxi 初戛切)
+  ==
 V
   ==
   - caat3-2 (vernacular rising-tone noun)
@@ -222,7 +232,7 @@ W
   ====
   - [[Page~560 #1: 擦(8)]]
     ==
-    - To rub hard, to brush;
+    - To rub hard [[Kangxi: 摩之急也]], to brush;
     - to feel for;
     - a brush;
     - _(4)ng(a/) ts(')(a/)t(8)_
@@ -279,6 +289,10 @@ A
   ==
   - 㺚
   - 獭 (Mainland simplified)
+  ==
+T
+  ==
+  - caat3 (per 《廣韻》他鎋切 reconstructed with initial 徹)
   ==
 V
   ==
