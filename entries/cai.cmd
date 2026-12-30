@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cai
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -81,6 +81,10 @@ R
   ⼥ + 5
 U
   U+59BB
+T
+  ==
+  - cai1 (per 《廣韻》七稽切)
+  ==
 F
   ==
   - (F1.28 妻) 夫妻
@@ -149,6 +153,10 @@ A
   ==
   - 凄 (Mainland simplified)
   ==
+T
+  ==
+  - cai1 (per 《廣韻》七稽切)
+  ==
 F
   ==
   - (F1.28 悽) 悲也
@@ -212,6 +220,10 @@ A
   - 捿
   - $栖1
   ==
+T
+  ==
+  - cai1 (per Fan Wan)
+  ==
 V
   ==
   - sai1 (per 《廣韻》先稽切)
@@ -270,6 +282,10 @@ A
   ==
   - $凄1
   - $悽1 (for "grieved/afflicted" senses)
+  ==
+T
+  ==
+  - cai1 (per 《廣韻》七稽切)
   ==
 F
   ==
@@ -332,6 +348,10 @@ R
   ⽷ + 8
 U
   U+7DC0
+T
+  ==
+  - cai1 (per 《廣韻》七稽切)
+  ==
 V
   ==
   - cai2 (alternative per 《廣韻》千禮切)
@@ -357,6 +377,10 @@ R
   ⾋ + 8
 U
   U+840B
+T
+  ==
+  - cai1 (per 《廣韻》七稽切)
+  ==
 F
   ==
   - (F1.28 萋) 草盛
@@ -402,6 +426,10 @@ R
   ⼑ + 2
 U
   U+5207
+T
+  ==
+  - cai3 (per 《廣韻》七計切)
+  ==
 F
   ==
   - (F1.32 切) 齊也衆也
@@ -443,6 +471,10 @@ R
   ⼥ + 5
 U
   U+59BB
+T
+  ==
+  - cai3 (per 《廣韻》七計切)
+  ==
 F
   ==
   - (F1.32 妻) 以女嫁人曰妻
@@ -480,6 +512,10 @@ R
   ⽯ + 4
 U
   U+780C
+T
+  ==
+  - cai3 (per 《廣韻》七計切)
+  ==
 F
   ==
   - (F1.32 砌) 堦基也
@@ -544,6 +580,10 @@ A
   ==
   - 哜 (Mainland simplified)
   ==
+T
+  ==
+  - cai4 (per 《集韻》前西切)
+  ==
 F
   [[Not present]]
 W
@@ -573,6 +613,10 @@ R
   ⼼ + 14
 U
   U+61E0
+T
+  ==
+  - cai4 (per 《廣韻》徂奚切)
+  ==
 V
   ==
   - zai6 (alternative per 《廣韻》在詣切)
@@ -615,6 +659,10 @@ U
 A
   ==
   - 蛴 (Mainland simplified)
+  ==
+T
+  ==
+  - cai4 (per 《廣韻》徂奚切)
   ==
 F
   ==
@@ -660,6 +708,10 @@ A
   - 斉
   - 斊
   - 齐 (Mainland simplified)
+  ==
+T
+  ==
+  - cai4 (per 《廣韻》徂奚切)
   ==
 V
   ==
@@ -800,6 +852,10 @@ A
   - 萕
   - 荠 (Mainland simplified)
   ==
+T
+  ==
+  - cai5 (per 《廣韻》徂禮切)
+  ==
 F
   ==
   - (F1.31 薺) 甘菜
@@ -855,6 +911,10 @@ A
   - $鮆5
   - 鲚 (Mainland simplified)
   - {𫚖=⿱此鱼} (Mainland simplified)
+  ==
+T
+  ==
+  - cai5 (per 《廣韻》徂禮切)
   ==
 F
   [[Not present]]
