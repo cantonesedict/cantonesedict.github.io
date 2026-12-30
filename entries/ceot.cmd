@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ceot
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -57,6 +57,10 @@ R
   ⼐ + 3
 U
   U+51FA
+T
+  ==
+  - ceot1 (per 《廣韻》赤律切)
+  ==
 V
   ==
   - ceoi3 (alternative per 《廣韻》尺類切)
@@ -275,6 +279,8 @@ A
   ==
   - $出1
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
