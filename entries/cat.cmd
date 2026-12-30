@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cat
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -64,6 +64,10 @@ U
 A
   ==
   - $柒1 (anti-alteration)
+  ==
+T
+  ==
+  - cat1 (per 《廣韻》親吉切)
   ==
 F
   ==
@@ -136,6 +140,10 @@ R
   ⽊ + 5
 U
   U+67D2
+T
+  ==
+  - cat1 (per Kangxi implicitly same as $漆1)
+  ==
 F
   ==
   - (F1.86 七) 數名
@@ -170,6 +178,10 @@ A
   ==
   - $柒1
   - 桼
+  ==
+T
+  ==
+  - cat1 (per 《廣韻》親吉切)
   ==
 F
   ==
@@ -280,6 +292,8 @@ A
   ==
   - ${𫵱=⿱山十}6 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
