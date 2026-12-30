@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caam
-* %date-modified --> 2026-11-23
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -68,6 +68,10 @@ A
   ==
   - $叅1
   - 参 (Mainland simplified)
+  ==
+T
+  ==
+  - caam1 (per 《廣韻》楚簪切 for "uneven" sense and 倉含切 for "pay visit" sense)
   ==
 F
   ==
@@ -205,6 +209,10 @@ A
   - $摻1 (for "support" and "mix" senses)
   - 搀 (Mainland simplified)
   ==
+T
+  ==
+  - caam1 (per Kangxi 楚銜切)
+  ==
 V
   ==
   - caam4 (per 《廣韻》士咸切 for "stab" sense)
@@ -254,6 +262,10 @@ R
   ⽵ + 11
 U
   U+7BF8
+T
+  ==
+  - caam1 (per 《集韻》初簪切)
+  ==
 F
   [[Not present]]
 W
@@ -288,6 +300,10 @@ U
 A
   ==
   - 骖 (Mainland simplified)
+  ==
+T
+  ==
+  - caam1 (per 《廣韻》倉含切)
   ==
 F
   ==
@@ -347,6 +363,10 @@ A
   - ${𢡖=⿰忄叅}2
   - 惨 (Mainland simplified)
   ==
+T
+  ==
+  - caam2 (per 《廣韻》七感切)
+  ==
 F
   ==
   - (F2.64 {𢡖=⿰忄叅}) 酷毒也愁戚也甚也
@@ -388,6 +408,10 @@ R
   ⼼ + 12
 U
   U+61AF
+T
+  ==
+  - caam2 (per 《廣韻》七感切)
+  ==
 F
   ==
   - (F2.64 憯) 痛也
@@ -443,6 +467,10 @@ A
   - 撡
   - 掺 (Mainland simplified)
   ==
+T
+  ==
+  - caam2 (per Fan Wan)
+  ==
 V
   ==
   - saam2 (per 《廣韻》所斬切)
@@ -480,6 +508,8 @@ R
   ⽵ + 11
 U
   U+7BF8
+T
+  [[Not applicable]]
 F
   ==
   - (F2.64 {？=⿱𥫗彡}) 竹器
@@ -532,6 +562,10 @@ R
   ⼈ + 17
 U
   U+5133
+T
+  ==
+  - caam3 (per 《集韻》义鑑切 for "disorderly" sense)
+  ==
 V
   ==
   - caam4 (per 《廣韻》士咸切 for "ugly" sense and Kangxi 士咸切 for "quick" sense)
@@ -557,10 +591,9 @@ C
   ==
   - Fan Wan entry: Fixed missing strokes in 叅 and 雜.
   - Williams' "Irregular, disorderly, as undrilled troops":
-    Kangxi has this sense under 士咸切 _(4)ch(')(a/)m_ (caam4).
-    Still, the reading _ch(')(a/)m(3)_ (caam3) for "disorderly" is not unattested;
-    《集韻》 has the reading ::[叉]鑑切::, explained 儳仾不齊也.
-    Kangxi paraphrases this as 又《集韻》初鑒切音懺亦不齊也又雜言也.
+    Kangxi has this sense under 士咸切 _(4)ch(')(a/)m_ (caam4),
+    but also has the reading _ch(')(a/)m(3)_ (caam3) for "disorderly",
+    又《集韻》初鑒切音懺亦不齊也又雜言也.
   ==
 P
   ++
@@ -593,6 +626,10 @@ A
   ==
   - 忏 (Mainland simplified)
   ==
+T
+  ==
+  - caam3 (per 《廣韻》楚鑒切)
+  ==
 F
   ==
   - (F2.64 杉) 懺悔自陳其悔也
@@ -620,6 +657,10 @@ U
 A
   ==
   - 檆
+  ==
+T
+  ==
+  - caam3 (per Fan Wan)
   ==
 V
   ==
@@ -680,6 +721,10 @@ R
   ⼑ + 17
 U
   U+5296
+T
+  ==
+  - caam4 (per 《集韻》鋤銜切)
+  ==
 F
   ==
   - (F2.63 劖) 錐也刺也
@@ -719,6 +764,10 @@ A
   - $漸4
   - 磛
   - ${𥕌=⿰石斬}4
+  ==
+T
+  ==
+  - caam4 (per 《廣韻》鋤銜切)
   ==
 V
   ==
@@ -787,6 +836,10 @@ A
   - $慙4
   - 惭 (Mainland simplified)
   ==
+T
+  ==
+  - caam4 (per 《廣韻》昨甘切)
+  ==
 F
   ==
   - (F2.63 慚) 愧也作也
@@ -849,6 +902,10 @@ R
   ⽐ + 13
 U
   U+6BDA
+T
+  ==
+  - caam4 (per 《廣韻》士咸切 and 鋤銜切)
+  ==
 F
   ==
   - (F2.63 毚) ::狡[兔]也::
@@ -961,6 +1018,10 @@ A
   - 䘉
   - 蠺
   ==
+T
+  ==
+  - caam4 (per 《廣韻》昨含切)
+  ==
 F
   ==
   - (F2.63 蠶) 吐絲之虫
@@ -1011,6 +1072,10 @@ U
 A
   ==
   - 谗 (Mainland simplified)
+  ==
+T
+  ==
+  - caam4 (per 《廣韻》士咸切)
   ==
 F
   ==
@@ -1074,6 +1139,10 @@ H
 A
   ==
   - 馋 (Mainland simplified)
+  ==
+T
+  ==
+  - caam4 (per 《廣韻》士咸切)
   ==
 F
   ==
@@ -1141,6 +1210,8 @@ A
   ==
   - 枨 (Mainland simplified)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - caan5 (per Williams)
@@ -1189,6 +1260,10 @@ A
   ==
   - $劖5 (for Cantonese "pierce" sense)
   - 錾 (Mainland simplified)
+  ==
+T
+  ==
+  - caam5 (per 《廣韻》才敢切)
   ==
 V
   ==
