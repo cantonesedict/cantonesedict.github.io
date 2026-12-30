@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> can
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -70,6 +70,10 @@ A
   - 㥲
   - 謓
   ==
+T
+  ==
+  - can1 (per 《集韻》稱人切)
+  ==
 F
   ==
   - (F1.81 嗔) 怒也
@@ -112,6 +116,8 @@ A
   ==
   - $親1 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -177,6 +183,10 @@ A
   - $嗔1
   - 䀼
   ==
+T
+  ==
+  - can1 (per 《廣韻》昌眞切)
+  ==
 F
   ==
   - (F1.81 瞋) 怒而張目也
@@ -210,6 +220,10 @@ U
 A
   ==
   - 亲 (Mainland simplified)
+  ==
+T
+  ==
+  - can1 (per 《廣韻》七人切)
   ==
 F
   ==
@@ -337,6 +351,10 @@ R
   ⼝ + 6
 U
   U+54C2
+T
+  ==
+  - can2 (per 《廣韻》式忍切)
+  ==
 F
   ==
   - (F1.82 哂) 微笑
@@ -371,6 +389,10 @@ R
   ⽥ + 5
 U
   U+755B
+T
+  ==
+  - can2 (per Fan Wan)
+  ==
 V
   ==
   - zan1 (per ::《廣韻》[職]鄰切::)
@@ -414,6 +436,10 @@ U
 A
   ==
   - $疹2
+  ==
+T
+  ==
+  - can2 (per 《集韻》丑忍切 for generic "sickness" sense)
   ==
 V
   ==
@@ -462,6 +488,10 @@ A
   ==
   - 胗
   ==
+T
+  ==
+  - can2 (per Fan Wan)
+  ==
 V
   ==
   - zan2 (per 《廣韻》章忍切)
@@ -502,6 +532,10 @@ A
   ==
   - 矤
   - 訠
+  ==
+T
+  ==
+  - can2 (per 《廣韻》式忍切)
   ==
 F
   ==
@@ -547,6 +581,10 @@ R
   ⽷ + 5
 U
   U+7D3E
+T
+  ==
+  - can2 (per Fan Wan)
+  ==
 V
   ==
   - zan2 (per 《廣韻》章忍切)
@@ -590,6 +628,10 @@ A
   ==
   - 缜 (Mainland simplified)
   ==
+T
+  ==
+  - can2 (per Fan Wan)
+  ==
 V
   ==
   - zan2 (per 《廣韻》章忍切)
@@ -624,6 +666,10 @@ A
   ==
   - 振
   - 裖
+  ==
+T
+  ==
+  - can2 (per Fan Wan)
   ==
 V
   ==
@@ -669,6 +715,10 @@ A
   - 胗
   - 诊 (Mainland simplified)
   ==
+T
+  ==
+  - can2 (per Fan Wan)
+  ==
 V
   ==
   - zan2 (per 《廣韻》章忍切)
@@ -710,6 +760,10 @@ U
 A
   ==
   - 轸 (Mainland simplified)
+  ==
+T
+  ==
+  - can2 (per Fan Wan)
   ==
 V
   ==
@@ -759,6 +813,10 @@ H
 A
   ==
   - 㐱
+  ==
+T
+  ==
+  - can2 (per Fan Wan)
   ==
 V
   ==
@@ -812,6 +870,10 @@ A
   ==
   - 榇 (Mainland simplified)
   ==
+T
+  ==
+  - can3 (per 《廣韻》初覲切)
+  ==
 F
   ==
   - (F1.85 櫬) 棺櫬
@@ -847,6 +909,10 @@ U
 A
   ==
   - 衬 (Mainland simplified)
+  ==
+T
+  ==
+  - can3 (per 《廣韻》初覲切)
   ==
 V
   ==
@@ -923,6 +989,10 @@ A
   ==
   - 亲 (Mainland simplified)
   ==
+T
+  ==
+  - can3 (per 《廣韻》七遴切)
+  ==
 F
   [[Not present]]
 W
@@ -964,6 +1034,10 @@ U
 A
   ==
   - $趂3
+  ==
+T
+  ==
+  - can3 (per 《廣韻》丑刃切)
   ==
 F
   ==
@@ -1035,6 +1109,10 @@ A
   - 齓
   - 龀 (Mainland simplified)
   ==
+T
+  ==
+  - can3 (per 《廣韻》初覲切)
+  ==
 F
   [[Not present]]
 W
@@ -1070,6 +1148,10 @@ U
 A
   ==
   - 尘
+  ==
+T
+  ==
+  - can4 (per 《廣韻》直珍切)
   ==
 F
   ==
@@ -1151,6 +1233,10 @@ R
   ⾋ + 11
 U
   U+852F
+T
+  ==
+  - can4 (per 《正韻牋》池鄰切逸字)
+  ==
 F
   [[Not present]]
 W
@@ -1176,6 +1262,10 @@ A
   ==
   - 敶
   - 陈 (Mainland simplified)
+  ==
+T
+  ==
+  - can4 (per 《廣韻》直珍切)
   ==
 V
   ==
