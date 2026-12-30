@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cau
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -99,6 +99,10 @@ R
   ⼥ + 5
 U
   U+59AF
+T
+  ==
+  - cau1 (per 《廣韻》丑鳩切)
+  ==
 V
   ==
   - cau4 (alternative per 《集韻》陳留切 for "moved" sense)
@@ -164,6 +168,10 @@ A
   - {𢭆=⿰扌秀}
   - 㨨
   - 㩅
+  ==
+T
+  ==
+  - cau1 (per 《廣韻》丑鳩切)
   ==
 F
   ==
@@ -291,6 +299,10 @@ R
   ⼿ + 8
 U
   U+63AB
+T
+  ==
+  - cau1 (per 《集韻》初尤切)
+  ==
 F
   [[Not present]]
 W
@@ -359,6 +371,10 @@ R
   ⽊ + 9
 U
   U+6978
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
+  ==
 F
   ==
   - (F1.50 楸) ::[木]名::
@@ -388,6 +404,10 @@ R
   ⽔ + 9
 U
   U+6E6B
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
+  ==
 F
   ==
   - (F1.50 湫) 水名
@@ -422,6 +442,10 @@ R
   ⽕ + 9
 U
   U+714D
+T
+  ==
+  - cau1 (per Williams)
+  ==
 V
   ==
   - cau5 (per 《玉篇》慈糾切)
@@ -456,6 +480,10 @@ R
   ⽧ + 11
 U
   U+7633
+T
+  ==
+  - cau1 (per 《廣韻》丑鳩切)
+  ==
 F
   ==
   - (F1.50 瘳) 病好曰瘳
@@ -499,6 +527,10 @@ U
 A
   ==
   - $偢1
+  ==
+T
+  ==
+  - cau1 (per Kangxi 偢音秋 under 睬)
   ==
 V
   ==
@@ -546,6 +578,10 @@ A
   ==
   - 秌
   - 龝
+  ==
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
   ==
 F
   ==
@@ -624,6 +660,10 @@ A
   ==
   - 醔
   ==
+T
+  ==
+  - cau1 (per 《廣韻》楚鳩切)
+  ==
 F
   ==
   - (F1.50 篘) 酒篘
@@ -647,6 +687,10 @@ U
 A
   ==
   - 䌷 (Mainland simplified)
+  ==
+T
+  ==
+  - cau1 (per 《集韻》丑鳩切)
   ==
 F
   [[Not present]]
@@ -676,6 +720,10 @@ U
 A
   ==
   - $秋1
+  ==
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
   ==
 F
   ==
@@ -735,6 +783,10 @@ A
   - $鰌1
   - 鳅 (Mainland simplified)
   ==
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
+  ==
 F
   ==
   - (F1.50 鰍) 魚名
@@ -774,6 +826,10 @@ A
   ==
   - {𪀖=⿰尗鳥}
   - 鹙 (Mainland simplified)
+  ==
+T
+  ==
+  - cau1 (per 《廣韻》七由切)
   ==
 F
   ==
@@ -816,6 +872,10 @@ R
   ⼀ + 3
 U
   U+4E11
+T
+  ==
+  - cau2 (per 《廣韻》敕久切)
+  ==
 F
   ==
   - (F1.54 丑) 辰名
@@ -850,6 +910,10 @@ R
   ⾛ + 8
 U
   U+8DA3
+T
+  ==
+  - cau2 (per 《廣韻》倉苟切)
+  ==
 F
   [[Not present]]
 W
@@ -886,6 +950,10 @@ U
 A
   ==
   - 丑 (Mainland simplified)
+  ==
+T
+  ==
+  - cau2 (per 《廣韻》昌九切)
   ==
 F
   ==
@@ -1021,9 +1089,14 @@ A
   - $臭3
   - 齅
   ==
+T
+  ==
+  - cau3 (per Fan Wan)
+  ==
 V
   ==
   - hung3 (per 《集韻》香仲切)
+  - jau3 (per 《廣韻》許救切 for 齅)
   ==
 F
   ==
@@ -1057,6 +1130,10 @@ A
   ==
   - $凑3
   - $輳3 (for "gather" senses)
+  ==
+T
+  ==
+  - cau3 (per 《廣韻》倉奏切)
   ==
 F
   ==
@@ -1160,6 +1237,10 @@ R
   ⽶ + 10
 U
   U+7CD7
+T
+  ==
+  - cau3 (per Fan Wan)
+  ==
 V
   ==
   - hau2 (per 《廣韻》去久切)
@@ -1196,6 +1277,10 @@ R
   ⾃ + 4
 U
   U+81ED
+T
+  ==
+  - cau3 (per 《廣韻》尺救切)
+  ==
 V
   ==
   - cau3-2 (rising second in vernacular 臭臭地)
@@ -1276,6 +1361,10 @@ A
   ==
   - $簇3
   ==
+T
+  ==
+  - cau3 (per 《廣韻》倉奏切)
+  ==
 F
   [[Not present]]
 W
@@ -1316,6 +1405,10 @@ R
   ⾛ + 10
 U
   U+27F52
+T
+  ==
+  - cau3 (per Williams)
+  ==
 V
   ==
   - hung3 (per 《廣韻》香仲切)
@@ -1351,6 +1444,10 @@ U
 A
   ==
   - 辏 (Mainland simplified)
+  ==
+T
+  ==
+  - cau3 (per 《廣韻》倉奏切)
   ==
 F
   ==
@@ -1450,6 +1547,10 @@ A
   ==
   - 俦
   ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   ==
   - (F1.52 儔) 侣也衆也等類也
@@ -1487,6 +1588,10 @@ R
   ⼞ + 2
 U
   U+56DA
+T
+  ==
+  - cau4 (per 《廣韻》似由切)
+  ==
 F
   ==
   - (F1.53 囚) ::囚[犯]拘罪人也::
@@ -1544,6 +1649,10 @@ A
   ==
   - 帱
   ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   [[Not present]]
 W
@@ -1576,6 +1685,14 @@ R
   ⼼ + 8
 U
   U+60C6
+T
+  ==
+  - cau4 (per 《字彙補》陳留切)
+  ==
+V
+  ==
+  - cau1 (per 《廣韻》丑鳩切)
+  ==
 F
   ==
   - (F1.52 惆) 惆悵
@@ -1601,6 +1718,10 @@ R
   ⽊ + 8
 U
   U+6906
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   [[Not present]]
 W
@@ -1624,6 +1745,14 @@ R
   ⽜ + 16
 U
   U+72A8
+T
+  ==
+  - cau4 (per Fan Wan)
+  ==
+V
+  ==
+  - cau1 (per 《廣韻》赤周切)
+  ==
 F
   ==
   - (F1.52 犨) 白色牛又牛息聲又生
@@ -1650,6 +1779,10 @@ A
   ==
   - $儔4 (for "who" sense)
   - 畴
+  ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
   ==
 F
   ==
@@ -1705,6 +1838,10 @@ A
   ==
   - $綢4
   ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   ==
   - (F1.52 稠) 密也
@@ -1755,6 +1892,10 @@ U
 A
   ==
   - 筹
+  ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
   ==
 V
   ==
@@ -1862,6 +2003,10 @@ A
   - $紬4 (for "silk" sense)
   - 绸 (Mainland simplified)
   ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   ==
   - (F1.52 綢) 綢緞又密也纏也
@@ -1949,6 +2094,10 @@ R
   ⾐ + 8
 U
   U+88EF
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   ==
   - (F1.52 裯) 單被也
@@ -1991,9 +2140,13 @@ A
   - $讐4
   - 雠 (Mainland simplified)
   ==
+T
+  ==
+  - cau4 (per 《正韻牋》除畱切)
+  ==
 V
   ==
-  - sau4 (common)
+  - sau4 (alternative)
   ==
 F
   ==
@@ -2090,6 +2243,10 @@ A
   ==
   - 踌
   ==
+T
+  ==
+  - cau4 (per 《廣韻》直由切)
+  ==
 F
   [[Not present]]
 W
@@ -2118,6 +2275,14 @@ U
 A
   ==
   - 逎
+  ==
+T
+  ==
+  - cau4 (per 《廣韻》自秋切)
+  ==
+V
+  ==
+  - zau1 (alternative per 《廣韻》即由切)
   ==
 F
   ==
@@ -2210,6 +2375,10 @@ A
   - $酧4
   - 醻
   ==
+T
+  ==
+  - cau4 (per 《廣韻》市流切)
+  ==
 F
   ==
   - (F1.52 酬) 答也報也
@@ -2283,6 +2452,8 @@ R
   ⾛ + 10
 U
   U+27F52
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
