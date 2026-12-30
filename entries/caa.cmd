@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caa
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -90,6 +90,10 @@ A
   ==
   - $义1
   ==
+T
+  ==
+  - caa1 (per 《集韻》初加切)
+  ==
 F
   [[Not present]]
 W
@@ -147,6 +151,10 @@ R
   ⼭ + 4
 U
   U+5C94
+T
+  ==
+  - caa1 (per 《正韻牋》初加切逸字)
+  ==
 V
   ==
   - caa3 (per 《字彙補》丑亞切)
@@ -166,8 +174,6 @@ W
   ====
 C
   ==
-  - The reading _(1)ch(')(a/)_ (caa1) is not unattested;
-    the character 岔 appears under 《正韻牋》初加切逸字.
   - Williams does not provide separate entries for 岔 and $汊1,
     probably following Kangxi, which has 與汊同 under 岔.
     I have split things up accordingly.
@@ -186,6 +192,10 @@ R
   ⼯ + 7
 U
   U+5DEE
+T
+  ==
+  - caa1 (per 《廣韻》初牙切)
+  ==
 F
   ==
   - (F2.74 差) 差錯舛謬也
@@ -260,6 +270,10 @@ R
   ⼿ + 3
 U
   U+6260
+T
+  ==
+  - caa1 (per 《集韻》初加切 for "hit" sense and 《正韻牋》初加切 for "nip" sense)
+  ==
 F
   [[Not present]]
 W
@@ -289,6 +303,10 @@ R
   ⽔ + 3
 U
   U+6C4A
+T
+  ==
+  - caa1 (per Williams)
+  ==
 V
   ==
   - caa3 (per 《集韻》楚嫁切)
@@ -325,6 +343,14 @@ R
   ⾈ + 10
 U
   U+8256
+A
+  ==
+  - 䑡
+  ==
+T
+  ==
+  - caa1 (per 《廣韻》初牙切)
+  ==
 V
   ==
   - co1 (per Fan Wan)
@@ -374,6 +400,8 @@ A
   ==
   - 镲 (Mainland simplified)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - caa4 (for onomatopoeic senses, and low first in reduplication 鑔鑔)
@@ -470,6 +498,10 @@ U
 A
   ==
   - 姹
+  ==
+T
+  ==
+  - caa3 (per 《正韻牋》丑亞切)
   ==
 V
   ==
@@ -575,6 +607,10 @@ A
   - $咤3
   - 诧 (Mainland simplified)
   ==
+T
+  ==
+  - caa3 (per 《廣韻》丑亞切)
+  ==
 F
   ==
   - (F2.76 詫) 誇也
@@ -627,6 +663,10 @@ R
   ⼝ + 10
 U
   U+55CF
+T
+  ==
+  - caa4 (per Fan Wan)
+  ==
 V
   ==
   - caa1 (per 《字彙》初加切)
@@ -654,6 +694,10 @@ U
 A
   ==
   - 塗
+  ==
+T
+  ==
+  - caa4 (per 《廣韻》宅加切 for 塗)
   ==
 F
   [[Not present]]
@@ -715,13 +759,21 @@ R
   ⽊ + 5
 U
   U+67E5
+A
+  ==
+  - 査
+  ==
+T
+  ==
+  - caa4 (per Kangxi 鋤加切)
+  ==
 F
   [[Not present]]
 W
   ====
   - [[Page~9|n52 #4: (4)查]]
     ==
-    - A raft, a float [[Kangxi: 水中浮木]];
+    - [[...]];
     - to examine, to inquire into [[Kangxi: 考察也]];
     - it appears that, having learned, I have ascertained;
     - _(4)ch(')(a/) ch(')(a/)t(8)_
@@ -743,6 +795,9 @@ W
         [[caa4 caa4 laa2 laa2 查查拉拉]],
         idle prying into matters, tedious questioning.
     ==
+    --
+    [[Otherwise, an alternative form of 槎 (for the "raft" sense). **See $槎caa4 for the canonical entry.**]]
+    --
   ====
 S
   ==
@@ -757,6 +812,19 @@ R
   ⽊ + 10
 U
   U+69CE
+A
+  ==
+  - $查4 (for "raft" sense)
+  - 楂 (for "raft" sense)
+  ==
+T
+  ==
+  - caa4 (per 《廣韻》鉏加切 for "raft" sense and 《集韻》鋤加切 for "hew" sense)
+  ==
+V
+  ==
+  - zaa6 (per 《廣韻》士下切 for "hew" sense)
+  ==
 F
   ==
   - (F2.75 槎) 水中浮木
@@ -772,6 +840,11 @@ W
         [[sing4 caa4 乘槎]],
         to raft timber.
     ==
+  - [[Page~9|n52 #4: (4)查; here normalised to 槎]]
+    ==
+    - A raft, a float [[Kangxi 查: 水中浮木]];
+    - [[...]].
+    ==
   ====
 $$
 
@@ -782,6 +855,10 @@ R
   ⽧ + 5
 U
   U+75C4
+T
+  ==
+  - caa4 (per 《集韻》鋤加切)
+  ==
 F
   [[Not present]]
 W
@@ -807,6 +884,10 @@ R
   ⾋ + 5
 U
   U+82F4
+T
+  ==
+  - caa4 (per 《廣韻》鉏加切)
+  ==
 F
   [[Not present]]
 W
@@ -838,6 +919,10 @@ U
 A
   ==
   - 荼
+  ==
+T
+  ==
+  - caa4 (per 《廣韻》宅加切)
   ==
 F
   ==
@@ -969,6 +1054,8 @@ A
   ==
   - $扠5 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
