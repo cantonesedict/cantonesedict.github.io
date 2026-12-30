@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caan
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -84,6 +84,10 @@ U
 A
   ==
   - $飡1
+  ==
+T
+  ==
+  - caan1 (per 《廣韻》七安切)
   ==
 F
   ==
@@ -208,6 +212,10 @@ A
   - $鏟2
   - 铲 (Mainland simplified)
   ==
+T
+  ==
+  - caan2 (per 《廣韻》初限切 for 剗)
+  ==
 F
   ==
   - (F2.69 剷) 削平也
@@ -264,6 +272,14 @@ U
 H
   May appear as either ⿰山產 (assumed here) or ⿰山産,
   depending on the font.
+T
+  ==
+  - caan2 (per 《正韻牋》楚簡切)
+  ==
+V
+  ==
+  - saan2 (per ::《廣韻》所[簡]切::)
+  ==
 F
   ==
   - (F2.69 嵼) {𡾰=⿰山蹇}嵼山屈曲貌
@@ -291,6 +307,10 @@ A
   ==
   - 産
   - 产 (Mainland simplified)
+  ==
+T
+  ==
+  - caan2 (per 《正韻牋》楚簡切)
   ==
 V
   ==
@@ -368,6 +388,10 @@ A
   - $剷2
   - 铲 (Mainland simplified)
   ==
+T
+  ==
+  - caan2 (per 《廣韻》初限切)
+  ==
 F
   ==
   - (F2.69 鏟) 平木之器
@@ -434,6 +458,10 @@ A
   ==
   - 灿 (Mainland simplified)
   ==
+T
+  ==
+  - caan3 (per 《廣韻》蒼案切)
+  ==
 F
   ==
   - (F2.70 燦) 光明也
@@ -479,6 +507,10 @@ R
   ⽟ + 13
 U
   U+74A8
+T
+  ==
+  - caan3 (per 《廣韻》蒼案切)
+  ==
 F
   ==
   - (F2.70 璨) 玉名
@@ -506,6 +538,10 @@ R
   ⽶ + 7
 U
   U+7CB2
+T
+  ==
+  - caan3 (per 《廣韻》蒼案切)
+  ==
 F
   ==
   - (F2.70 粲) 美也
@@ -608,6 +644,10 @@ A
   ==
   - $戔4
   - 残 (Mainland simplified)
+  ==
+T
+  ==
+  - caan4 (per 《廣韻》昨干切)
   ==
 V
   ==
