@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caai
-* %date-modified --> 2026-12-01
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -60,6 +60,10 @@ R
   ⼯ + 7
 U
   U+5DEE
+T
+  ==
+  - caai1 (per 《廣韻》楚皆切 for "select" sense and Kangxi 楚佳切 for "send/messenger" sense)
+  ==
 F
   ==
   - (F2.25 差) 使也
@@ -140,6 +144,10 @@ A
   ==
   - $搓1
   ==
+T
+  ==
+  - caai1 (per 《廣韻》丑皆切)
+  ==
 F
   [[Not present]]
 W
@@ -189,6 +197,10 @@ U
 H
   May appear as either ⿰犭靑 or ⿰犭青 (assumed here),
   depending on the font.
+T
+  ==
+  - caai1 (per 《廣韻》倉才切)
+  ==
 F
   ==
   - (F2.25 猜) 疑也度也
@@ -251,6 +263,10 @@ A
   ==
   - 钗 (Mainland simplified)
   ==
+T
+  ==
+  - caai1 (per 《廣韻》楚佳切)
+  ==
 F
   ==
   - (F2.25 釵) 婦人之簪
@@ -300,6 +316,10 @@ U
 A
   ==
   - 踩 (in modern Cantonese)
+  ==
+T
+  ==
+  - caai2 (per Fan Wan)
   ==
 F
   ==
@@ -387,6 +407,10 @@ R
   ⼝ + 12
 U
   U+562C
+T
+  ==
+  - caai3 (per 《廣韻》楚夬切)
+  ==
 V
   ==
   - saai3 (alternative per Williams)
@@ -433,6 +457,14 @@ R
   ⽧ + 10
 U
   U+7625
+A
+  ==
+  - 差
+  ==
+T
+  ==
+  - caai3 (per 《廣韻》楚懈切)
+  ==
 F
   [[Not present]]
 W
@@ -490,6 +522,10 @@ A
   - 䘍
   - 虿 (Mainland simplified)
   ==
+T
+  ==
+  - caai3 (per 《廣韻》丑犗切)
+  ==
 F
   ==
   - (F2.28 蠆) 蜂毒也
@@ -536,6 +572,10 @@ A
   - 㑪
   - 侪 (Mainland simplified)
   ==
+T
+  ==
+  - caai4 (per 《廣韻》士皆切)
+  ==
 F
   ==
   - (F2.26 儕) 等也輩也
@@ -572,6 +612,10 @@ U
 H
   May appear with 止 having 3~strokes (+5) or 4~strokes (+6 assumed here),
   depending on the font.
+T
+  ==
+  - caai4 (per 《廣韻》士佳切)
+  ==
 F
   ==
   - (F2.26 柴) 薪也
@@ -638,6 +682,10 @@ U
 A
   ==
   - 犲
+  ==
+T
+  ==
+  - caai4 (per 《廣韻》士皆切)
   ==
 F
   ==
