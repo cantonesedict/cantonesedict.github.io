@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cak
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -62,6 +62,10 @@ A
   ==
   - 恻 (Mainland simplified)
   ==
+T
+  ==
+  - cak1 (per 《廣韻》初力切)
+  ==
 V
   ==
   - caak1 (longer syllable)
@@ -109,6 +113,10 @@ U
 A
   ==
   - 测 (Mainland simplified)
+  ==
+T
+  ==
+  - cak1 (per 《廣韻》初力切)
   ==
 V
   ==
