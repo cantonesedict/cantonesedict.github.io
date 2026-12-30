@@ -1278,6 +1278,7 @@ LINTING_CJK_VARIANT_SELECTOR_CONTEXT_CHARACTER_GROUP = 'character'
 LINTING_INSERTION_DELETION_MARKERS = ['[[', '``', '<ins', '~~', '<del']
 LINTING_INSERTION_DELETION_EXEMPT_PATTERN = re.compile(
     pattern='|'.join([
+        # Syntax
         r'< (?P<backticks> `+ ) (?s: .+? ) (?P=backticks) > ',  # literals
         r'< (?P<hashes> \#+ ) (?s: .+? ) (?P=hashes) > ',  # comments
         r'^ \# \{\.williams\} \s+ .*? \[\[ [a-z]+ \]\] $',  # page headings
@@ -1290,8 +1291,10 @@ LINTING_INSERTION_DELETION_EXEMPT_PATTERN = re.compile(
             (?P=block_delimiter) $
         ''',
         r'<span [ ] class="williams"> .*? </span>',
-        re.escape('[[Not applicable]]'),  # contextual non-insertions
-        re.escape('[[Not present]]'),  # contextual non-insertions
+        # Contextual non-insertions
+        re.escape('[[Not applicable]]'),
+        re.escape('[[Not present]]'),
+        r'\[\[None;.*?\]\]',
     ]),
     flags=re.MULTILINE | re.VERBOSE,
 )
