@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caang
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -68,6 +68,10 @@ A
   ==
   - 挣
   ==
+T
+  ==
+  - caang1 (per 《集韻》初耕切)
+  ==
 F
   [[Not present]]
 W
@@ -128,6 +132,10 @@ A
   - $撑1
   - 樘
   - 牚
+  ==
+T
+  ==
+  - caang1 (etymologically same as $橕1)
   ==
 F
   ==
@@ -211,6 +219,10 @@ A
   - $搶1
   - 枪 (Mainland simplified)
   ==
+T
+  ==
+  - caang1 (per 《廣韻》楚庚切)
+  ==
 F
   [[Not present]]
 W
@@ -240,6 +252,10 @@ A
   - $撐1
   - 樘
   - 牚
+  ==
+T
+  ==
+  - caang1 (per 《廣韻》丑庚切)
   ==
 F
   [[Not present]]
@@ -285,6 +301,10 @@ R
   ⾦ + 10
 U
   U+9397
+T
+  ==
+  - caang1 (per 《集韻》楚耕切)
+  ==
 F
   [[Not present]]
 W
@@ -319,9 +339,9 @@ A
   - $鎗1
   - 铛 (Mainland simplified)
   ==
-V
+T
   ==
-  - cang1 (shorter syllable)
+  - caang1 (per 《廣韻》楚庚切)
   ==
 F
   [[Not present]]
@@ -346,7 +366,7 @@ E
     ++
   ====
   --
-  Olden attestation for 鐺 _(1)ch(')ang_ (cang1) or _(1)ch(')(a/)ng_ (caang1) meaning "pot":
+  Olden attestation for 鐺 _(1)ch(')(a/)ng_ (caang1) meaning "pot":
   --
   """"
   ::B2.w228a0405 (:楚庚切:) 鎗 (:鼎類:)::
@@ -366,8 +386,7 @@ E
   The full story is that:
   --
   ==
-  - The original character is 鎗, read _(1)ch(')ang_ (cang1),
-    meaning a pot with legs.
+  - The original character is 鎗, meaning a pot with legs.
   - Later, 鐺 is used vulgarly for 鎗.
   - Later, the characters 罉 and {𦉘=⿰缶牚} are created
     for the Cantonese vernacular sense of flat-bottomed pot.
@@ -436,6 +455,8 @@ A
   - $橕3 (Cantonese)
   - $撑3 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -471,6 +492,13 @@ C
     to be a different word to the generic 撐.
     I have split things up accordingly.
   ==
+P
+  ++
+  1. To endure, to hold out.
+      ==
+      - 撐到底 (caang3 dou3 dai2): "Hold out to the end!" (typically chanted in both call and response in strikes).
+      ==
+  ++
 S
   ==
   - $撐caang1
@@ -533,6 +561,8 @@ A
   - $橕3 (Cantonese)
   - 䟫 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - jaang3 (alternative)
@@ -611,6 +641,10 @@ A
   ==
   - 伥 (Mainland simplified)
   ==
+T
+  ==
+  - caang4 (per 《集韻》除庚切)
+  ==
 F
   [[Not present]]
 W
@@ -645,6 +679,10 @@ U
 A
   ==
   - 枨 (Mainland simplified)
+  ==
+T
+  ==
+  - caang4 (per 《廣韻》直庚切)
   ==
 F
   ==
@@ -681,6 +719,10 @@ U
 A
   ==
   - $棖4
+  ==
+T
+  ==
+  - caang4 (per 《廣韻》宅耕切)
   ==
 V
   ==
@@ -741,6 +783,8 @@ R
   ⽬ + 12
 U
   U+252C7
+T
+  [[Not applicable]]
 V
   ==
   - caang4-2 (rising second in vernacular {𥋇=⿰目掌}{𥋇=⿰目掌}地)
