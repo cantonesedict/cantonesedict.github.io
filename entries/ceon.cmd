@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ceon
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -64,6 +64,10 @@ A
   - 旾
   - 萅
   ==
+T
+  ==
+  - ceon1 (per ::《廣韻》昌[脣]切::)
+  ==
 F
   ==
   - (F2.52 春) 四季之首
@@ -120,6 +124,10 @@ R
   ⽊ + 9
 U
   U+693F
+T
+  ==
+  - ceon1 (per 《廣韻》丑倫切)
+  ==
 F
   ==
   - (F2.52 椿) 木名父曰椿母曰萱
@@ -166,6 +174,8 @@ A
   - $春1 (Cantonese)
   - {𱼚=⿰未⿱成肉} (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   ==
   - (F2.52 ::[膥]::) ::鳥之[卵]::
@@ -243,6 +253,10 @@ A
   ==
   - $蠢2
   ==
+T
+  ==
+  - ceon2 (per 《廣韻》尺尹切)
+  ==
 F
   ==
   - (F2.53 惷) ::[亂]也::
@@ -272,6 +286,10 @@ U
 A
   ==
   - $惷2
+  ==
+T
+  ==
+  - ceon2 (per 《廣韻》尺尹切)
   ==
 F
   ==
@@ -333,6 +351,10 @@ R
   ⾜ + 9
 U
   U+8E33
+T
+  ==
+  - ceon2 (per 《廣韻》尺尹切)
+  ==
 V
   ==
   - cyun2 (per 《集韻》尺兖切)
@@ -396,6 +418,10 @@ A
   ==
   - $廵4
   - $循4
+  ==
+T
+  ==
+  - ceon4 (per 《廣韻》詳遵切)
   ==
 F
   ==
@@ -490,6 +516,10 @@ A
   ==
   - $揗4 (for "comply", "rub", and "console" senses)
   ==
+T
+  ==
+  - ceon4 (per 《廣韻》詳遵切)
+  ==
 F
   ==
   - (F2.52 循) 順也又遵循撫循又循良
@@ -557,9 +587,13 @@ R
   ⼿ + 9
 U
   U+63D7
+T
+  ==
+  - ceon4 (per 《廣韻》詳遵切 for "console" sense)
+  ==
 V
   ==
-  - seon6 (per 《廣韻》食尹切 and 食閏切)
+  - seon6 (per 《廣韻》食尹切 and 食閏切 for "rub" sense)
   ==
 F
   ==
@@ -594,6 +628,10 @@ R
   ⽇ + 2
 U
   U+65EC
+T
+  ==
+  - ceon4 (per 《廣韻》詳遵切)
+  ==
 F
   ==
   - (F2.52 旬) 十日曰一旬
@@ -637,6 +675,10 @@ R
   ⽲ + 5
 U
   U+79E6
+T
+  ==
+  - ceon4 (per 《廣韻》匠鄰切)
+  ==
 F
   ==
   - (F2.52 秦) 國名又姓
@@ -677,6 +719,10 @@ A
   ==
   - {𬘓=⿰纟川} (Mainland simplified)
   ==
+T
+  ==
+  - ceon4 (per 《廣韻》詳遵切)
+  ==
 V
   ==
   - seon4 (alternative per 《廣韻》食倫切)
@@ -713,6 +759,10 @@ R
   ⾍ + 10
 U
   U+8793
+T
+  ==
+  - ceon4 (per 《廣韻》匠鄰切)
+  ==
 F
   ==
   - (F2.52 螓) 似蟬而小
