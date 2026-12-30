@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cam
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -65,6 +65,10 @@ U
 A
   ==
   - 㑴
+  ==
+T
+  ==
+  - cam1 (per 《廣韻》七林切)
   ==
 F
   ==
@@ -143,6 +147,10 @@ A
   - 寖
   - 㴆
   - 濅
+  ==
+T
+  ==
+  - cam1 (per 《廣韻》七林切)
   ==
 V
   ==
@@ -262,6 +270,10 @@ A
   ==
   - 骎 (Mainland simplified)
   ==
+T
+  ==
+  - cam1 (per 《廣韻》七林切)
+  ==
 F
   ==
   - (F2.36 駸) 馬疾行也
@@ -305,6 +317,10 @@ R
   ⼈ + 7
 U
   U+4FB5
+T
+  ==
+  - cam2 (per 《正韻牋》七稔切)
+  ==
 F
   ==
   - (F2.37 侵) 漸進也
@@ -344,6 +360,10 @@ A
   ==
   - 寑
   - 寝 (Mainland simplified)
+  ==
+T
+  ==
+  - cam2 (per 《廣韻》七稔切)
   ==
 F
   ==
@@ -455,6 +475,10 @@ A
   - $譖3 (for Cantonese "long-winded" sense)
   - 谶 (Mainland simplified)
   ==
+T
+  ==
+  - cam3 (per 《廣韻》楚譖切)
+  ==
 V
   ==
   - caam3 (common for "prognostic" sense)
@@ -536,6 +560,10 @@ A
   ==
   - {𢒫=⿰彡尋}
   - 寻 (Mainland simplified)
+  ==
+T
+  ==
+  - cam4 (per 《廣韻》徐林切)
   ==
 F
   ==
@@ -659,6 +687,10 @@ A
   - $沈4
   - $湛4
   - 㴴
+  ==
+T
+  ==
+  - cam4 (per 《廣韻》直深切)
   ==
 V
   ==
@@ -815,6 +847,10 @@ A
   - $燅4
   - {𬊈=⿰火寻} (Mainland simplified)
   ==
+T
+  ==
+  - cam4 (per 《集韻》徐心切)
+  ==
 F
   ==
   - (F2.37 燖) 火熟物也
@@ -863,6 +899,10 @@ A
   - $燅4
   - $燖4
   ==
+T
+  ==
+  - cam4 (per Kangxi 徐心切)
+  ==
 V
   ==
   - cim4 (per 《廣韻》徐鹽切 for verb(?) sense)
@@ -909,6 +949,10 @@ A
   ==
   - 镡 (Mainland simplified)
   ==
+T
+  ==
+  - cam4 (per 《廣韻》徐林切)
+  ==
 V
   ==
   - jam4 (alternative per 《廣韻》餘針切)
@@ -939,6 +983,10 @@ R
   ⾬ + 7
 U
   U+9703
+T
+  ==
+  - cam4 (per 《廣韻》直深切)
+  ==
 F
   ==
   - (F2.37 霃) 天久陰
@@ -962,6 +1010,10 @@ R
   ⿀ + 8
 U
   U+9B35
+T
+  ==
+  - cam4 (per 《廣韻》徐林切 and 昨淫切)
+  ==
 V
   ==
   - cim4 (alternative per 《廣韻》昨鹽切)
@@ -998,6 +1050,10 @@ R
   ⿂ + 4
 U
   U+9B6B
+T
+  ==
+  - cam4 (per 《集韻》持林切)
+  ==
 V
   ==
   - sam2 (per ::《廣韻》式[荏]切::)
@@ -1017,8 +1073,6 @@ W
   ====
 C
   ====
-  - The reading _(4)ch(')am_ (cam4) is not unattested;
-    《集韻》 has the reading 持林切, explained 魚子也.
   - Williams' placement under _(2)Ch(')am_ (cam2) is erroneous
     because it does not follow any of the following:
     ==
@@ -1038,6 +1092,10 @@ R
   ⿂ + 12
 U
   U+9C4F
+T
+  ==
+  - cam4 (per 《廣韻》徐林切)
+  ==
 F
   ==
   - (F2.37 鱏) 魚名
@@ -1063,6 +1121,10 @@ U
 A
   ==
   - 鲟 (Mainland simplified)
+  ==
+T
+  ==
+  - cam4 (per Fan Wan)
   ==
 F
   ==
