@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cang
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -58,6 +58,10 @@ A
   ==
   - $曾4
   - 层 (Mainland simplified)
+  ==
+T
+  ==
+  - cang4 (per 《廣韻》昨棱切)
   ==
 F
   ==
@@ -125,6 +129,10 @@ H
 A
   ==
   - 曽
+  ==
+T
+  ==
+  - cang4 (per 《廣韻》昨棱切)
   ==
 F
   ==
