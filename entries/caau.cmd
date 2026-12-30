@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caau
-* %date-modified --> 2026-11-01
+* %date-modified --> 2026-12-30
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -64,6 +64,10 @@ A
   - {𠞰=⿰巢刀}
   - $勦1
   ==
+T
+  ==
+  - caau1 (per 《集韻》初交切)
+  ==
 F
   [[Not present]]
 W
@@ -114,6 +118,10 @@ A
   - {𠞰=⿰巢刀}
   - $勦1
   - $鈔1
+  ==
+T
+  ==
+  - caau1 (per 《廣韻》楚交切)
   ==
 F
   ==
@@ -174,9 +182,13 @@ A
   ==
   - 钞 (Mainland simplified)
   ==
+T
+  ==
+  - caau1 (per 《廣韻》楚交切)
+  ==
 V
   ==
-  - caau3 (per 《廣韻》初敎切)
+  - caau3 (alternative per 《廣韻》初敎切)
   ==
 F
   ==
@@ -214,6 +226,7 @@ C
   - Both the level reading 楚交切 _(1)ch(')(a/)u_ (caau1)
     and the departing reading 初敎切 _ch(')(a/)u(3)_ (caau3)
     are attested in 《廣韻》, explained 略也 "seize".
+    However, Kangxi has "paper-money" under the departing reading only.
   ==
 S
   ==
@@ -240,6 +253,10 @@ R
   ⼝ + 4
 U
   U+5435
+T
+  ==
+  - caau2 (per 《廣韻》初爪切)
+  ==
 F
   [[Not present]]
 W
@@ -280,6 +297,10 @@ A
   - 㷅
   - 煼
   - {𩱦=⿱⿲弓芻弓鬲}
+  ==
+T
+  ==
+  - caau2 (per 《廣韻》初爪切)
   ==
 F
   ==
@@ -375,6 +396,8 @@ R
   ⼿ + 11
 U
   U+6477
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -440,6 +463,10 @@ R
   ⼒ + 11
 U
   U+52E6
+T
+  ==
+  - caau4 (per 《廣韻》鉏交切)
+  ==
 F
   [[Not present]]
 W
@@ -462,6 +489,10 @@ R
   ⼮ + 8
 U
   U+5DE2
+T
+  ==
+  - caau4 (per 《廣韻》鉏交切)
+  ==
 V
   ==
   - caau4-2 (rising second in vernacular 巢巢地)
@@ -559,6 +590,10 @@ A
   ==
   - $巢4
   ==
+T
+  ==
+  - caau4 (per 《集韻》鋤交切)
+  ==
 V
   ==
   - ziu2 (per 《廣韻》子小切)
@@ -581,8 +616,6 @@ W
   ====
 C
   ==
-  - The reading _(4)ch(')(a/)u_ (caau4) is not unattested;
-    《集韻》 has the reading 鋤交切, explained 湖名.
   - Williams' "Also read [...]": Corrected _(1)tsi(u/)_ (ziu1) to _(2)tsi(u/)_ (ziu2).
   ==
 $$
@@ -594,6 +627,10 @@ R
   ⾞ + 11
 U
   U+8F48
+T
+  ==
+  - caau4 (per 《廣韻》鉏交切)
+  ==
 F
   ==
   - (F2.41 轈) 兵車加轈以望敵也
