@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> coeng
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -85,6 +85,10 @@ A
   ==
   - 伥 (Mainland simplified)
   ==
+T
+  ==
+  - coeng1 (per ::《廣韻》[褚]羊切::)
+  ==
 F
   [[Not present]]
 W
@@ -153,6 +157,10 @@ A
   ==
   - $倡1
   ==
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切 for 倡)
+  ==
 F
   ==
   - (F1.90 娼) 娼妓又娼優女樂
@@ -207,6 +215,10 @@ U
 A
   ==
   - 将 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (per 《正韻牋》千羊切)
   ==
 F
   [[Not present]]
@@ -270,6 +282,10 @@ A
   - $槍1
   - 抢 (Mainland simplified)
   ==
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
+  ==
 F
   ==
   - (F1.89 搶) 拒也
@@ -314,6 +330,10 @@ R
   ⽄ + 4
 U
   U+65A8
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
+  ==
 F
   ==
   - (F1.89 斨) ::[方銎斧]也::
@@ -350,6 +370,10 @@ R
   ⽇ + 4
 U
   U+660C
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
+  ==
 F
   ==
   - (F1.90 昌) 盛也顯也善也
@@ -407,6 +431,10 @@ A
   ==
   - $鎗1
   - 枪 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
   ==
 F
   ==
@@ -480,6 +508,10 @@ A
   ==
   - $倡1
   ==
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
+  ==
 F
   ==
   - (F1.90 猖) 猖狂縱橫也
@@ -516,6 +548,10 @@ U
 A
   ==
   - 玱 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
   ==
 F
   [[Not present]]
@@ -584,6 +620,10 @@ A
   - $窓1
   - 䆫
   - $窻1
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》楚江切 for 䆫, 牎, and 窓)
   ==
 F
   ==
@@ -672,6 +712,10 @@ R
   ⾋ + 8
 U
   U+83D6
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
+  ==
 F
   ==
   - (F1.90 菖) 菖蒲草名
@@ -698,6 +742,10 @@ U
 A
   ==
   - ${𢃑=⿰巾昌}1
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
   ==
 F
   ==
@@ -729,6 +777,10 @@ A
   ==
   - $蹡1
   - 跄 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
   ==
 F
   ==
@@ -798,6 +850,10 @@ A
   - $槍1
   - 枪 (Mainland simplified)
   ==
+T
+  ==
+  - coeng1 (etymologically same as $槍1)
+  ==
 F
   ==
   - (F1.89 鎗) 刀鎗
@@ -851,6 +907,10 @@ A
   - $鎗1
   - 锵 (Mainland simplified)
   ==
+T
+  ==
+  - coeng1 (per 《廣韻》七羊切)
+  ==
 F
   ==
   - (F1.89 鏘) 鏗鏘鐘鼓之聲
@@ -892,6 +952,10 @@ A
   ==
   - 阊 (Mainland simplified)
   ==
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
+  ==
 F
   ==
   - (F1.90 閶) 閶闔天門也
@@ -920,6 +984,10 @@ A
   ==
   - 䱽
   - 鲳 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (per 《廣韻》尺良切)
   ==
 F
   [[Not present]]
@@ -950,6 +1018,10 @@ U
 A
   ==
   - 鸧 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng1 (etymologically same as $鏘1)
   ==
 F
   ==
@@ -1001,6 +1073,10 @@ A
   ==
   - 摤
   - 抢 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng2 (per 《正韻牋》七兩切)
   ==
 F
   ==
@@ -1077,6 +1153,10 @@ R
   ⼈ + 8
 U
   U+5021
+T
+  ==
+  - coeng3 (per 《廣韻》尺亮切)
+  ==
 V
   ==
   - coeng1 (per Fan Wan, common)
@@ -1130,6 +1210,10 @@ R
   ⼝ + 8
 U
   U+5531
+T
+  ==
+  - coeng3 (per 《廣韻》尺亮切)
+  ==
 F
   ==
   - (F1.93 唱) 歌唱
@@ -1237,6 +1321,10 @@ A
   - $鬯3
   - 畅 (Mainland simplified)
   ==
+T
+  ==
+  - coeng3 (per 《廣韻》丑亮切)
+  ==
 F
   ==
   - (F1.93 暢) ::遂也通也[達]也::
@@ -1338,6 +1426,10 @@ A
   ==
   - $蹌3
   ==
+T
+  ==
+  - coeng3 (per 《廣韻》七亮切)
+  ==
 F
   [[Not present]]
 W
@@ -1364,6 +1456,10 @@ U
 A
   ==
   - $鬯3
+  ==
+T
+  ==
+  - coeng3 (per 《廣韻》丑亮切)
   ==
 F
   ==
@@ -1393,6 +1489,10 @@ R
   ⾿ + 0
 U
   U+9B2F
+T
+  ==
+  - coeng3 (per 《廣韻》丑亮切)
+  ==
 F
   ==
   - (F1.93 鬯) 用秬黍爲酒以香草和之爲鬯
@@ -1469,6 +1569,10 @@ A
   ==
   - $塲4
   - 场 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》直良切)
   ==
 F
   ==
@@ -1603,6 +1707,10 @@ A
   ==
   - 嫱 (Mainland simplified)
   ==
+T
+  ==
+  - coeng4 (per 《廣韻》在良切)
+  ==
 F
   ==
   - (F1.91 嬙) 嬪嬙女官名
@@ -1626,6 +1734,10 @@ R
   ⼴ + 6
 U
   U+5EA0
+T
+  ==
+  - coeng4 (per 《廣韻》似羊切)
+  ==
 F
   ==
   - (F1.91 庠) 學宮名以養老爲義
@@ -1664,6 +1776,10 @@ R
   ⼽ + 4
 U
   U+6215
+T
+  ==
+  - coeng4 (per 《廣韻》在良切)
+  ==
 F
   ==
   - (F1.91 戕) 傷也害也
@@ -1716,6 +1832,10 @@ A
   - 艢
   - 樯 (Mainland simplified)
   ==
+T
+  ==
+  - coeng4 (per 《廣韻》在良切)
+  ==
 F
   ==
   - (F1.91 檣) 船桅也
@@ -1744,6 +1864,10 @@ A
   - $墻4
   - 廧
   - 墙 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》在良切)
   ==
 F
   ==
@@ -1805,6 +1929,10 @@ H
 A
   ==
   - $羊4
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》似羊切)
   ==
 F
   ==
@@ -1880,6 +2008,10 @@ R
   ⽻ + 6
 U
   U+7FD4
+T
+  ==
+  - coeng4 (per 《廣韻》似羊切)
+  ==
 F
   ==
   - (F1.91 翔) 翺翔飛也
@@ -1916,6 +2048,10 @@ A
   ==
   - 膓
   - 肠 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》直良切)
   ==
 V
   ==
@@ -2009,6 +2145,10 @@ A
   ==
   - 苌 (Mainland simplified)
   ==
+T
+  ==
+  - coeng4 (per 《廣韻》直良切)
+  ==
 F
   ==
   - (F1.91 萇) 萇楚今羊桃也
@@ -2046,6 +2186,10 @@ A
   ==
   - 蔷 (Mainland simplified)
   ==
+T
+  ==
+  - coeng4 (per 《廣韻》在良切)
+  ==
 F
   ==
   - (F1.91 薔) 薔薇花名
@@ -2080,6 +2224,10 @@ A
   ==
   - $祥4
   - 详 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》似羊切)
   ==
 F
   ==
@@ -2143,6 +2291,10 @@ A
   - 兏
   - 镸
   - 长 (Mainland simplified)
+  ==
+T
+  ==
+  - coeng4 (per 《廣韻》直良切)
   ==
 V
   ==
