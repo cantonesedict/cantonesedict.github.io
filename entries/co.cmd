@@ -70,6 +70,10 @@ R
   ⼈ + 10
 U
   U+509E
+T
+  ==
+  - co1 (per 《廣韻》七何切)
+  ==
 V
   ==
   - so1 (alternative per 《廣韻》素何切)
@@ -113,6 +117,10 @@ R
   ⾐ + 2
 U
   U+521D
+T
+  ==
+  - co1 (per 《廣韻》楚居切)
+  ==
 F
   ==
   - (F2.58 初) 始也先也
@@ -191,6 +199,8 @@ R
   ⼝ + 8
 U
   U+5528
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -226,6 +236,10 @@ A
   ==
   - 嵳
   ==
+T
+  ==
+  - co1 (per Kangxi 倉何切)
+  ==
 V
   ==
   - co4 (per 《廣韻》昨何切)
@@ -246,15 +260,13 @@ W
   ====
 C
   ==
-  - The reading _(1)ts(')o_ (co1) is not unattested;
-    Kangxi has 《集韻》《韻會》《正韻》{𠀤=⿱夶一}倉何切音磋《說文》嵯峨山石貌.
   - Williams' "Uneven hills" etc.: These explanations only apply to the reading
     楚宜切 _(1)ch(')(i/)_ (ci1) for use in the phrase 㠁嵯,
     which is the mountain version of 參差.
   ==
 P
   ++
-  1. Used in 嵯峨 (lofty, mountainous).
+  1. Used in 嵯峨 (lofty, mountainous) (Kangxi: 嵯峨山石貌).
   ++
 $$
 
@@ -265,6 +277,10 @@ R
   ⼿ + 10
 U
   U+6413
+T
+  ==
+  - co1 (per 《廣韻》七何切)
+  ==
 F
   ==
   - (F2.58 搓) ::[挪]然也::
@@ -311,6 +327,10 @@ R
   ⽟ + 10
 U
   U+7473
+T
+  ==
+  - co1 (per 《廣韻》七何切)
+  ==
 V
   ==
   - co2 (alternative per 《廣韻》千可切)
@@ -385,6 +405,10 @@ A
   ==
   - $瑳1
   ==
+T
+  ==
+  - co1 (per 《廣韻》七何切)
+  ==
 F
   ==
   - (F2.58 磋) 切磋所以治骨角
@@ -453,6 +477,10 @@ A
   - 刍
   - 蒭
   ==
+T
+  ==
+  - co1 (per 《廣韻》測隅切)
+  ==
 F
   ==
   - (F2.58 芻) 草也
@@ -489,6 +517,10 @@ R
   ⾜ + 10
 U
   U+8E49
+T
+  ==
+  - co1 (per 《廣韻》七何切)
+  ==
 F
   ==
   - (F2.58 蹉) 蹉跎不及也
@@ -518,6 +550,8 @@ A
   - 雏
   - 鶵
   ==
+T
+  [[None; co1 is common]]
 V
   ==
   - co4 (per 《廣韻》仕于切)
@@ -597,6 +631,10 @@ A
   - $憷2 (for "pain/suffering" senses)
   - 椘
   - 䠂
+  ==
+T
+  ==
+  - co2 (per 《廣韻》創舉切)
   ==
 F
   ==
@@ -682,6 +720,10 @@ A
   ==
   - 础 (Mainland simplified)
   ==
+T
+  ==
+  - co2 (per 《廣韻》創舉切)
+  ==
 F
   [[Not present]]
 W
@@ -702,6 +744,10 @@ R
   ⾁ + 7
 U
   U+811E
+T
+  ==
+  - co2 (per 《廣韻》倉果切)
+  ==
 V
   ==
   - co3 (per Fan Wan)
@@ -755,6 +801,14 @@ R
   ⼑ + 7
 U
   U+5249
+A
+  ==
+  - $挫3
+  ==
+T
+  ==
+  - co3 (per 《廣韻》麤臥切)
+  ==
 F
   ==
   - (F2.61 剉) 折也
@@ -768,7 +822,7 @@ W
     - to cut up, to cut to pieces.
     ==
     --
-    [[Otherwise, an alternative form of 銼. **See $銼co3 for the canonical entry.**]]
+    [[Alternative form of 銼 (for the "file" sense). See $銼co3.]]
     --
   ====
 $$
@@ -780,6 +834,10 @@ R
   ⼿ + 7
 U
   U+632B
+T
+  ==
+  - co3 (per Fan Wan)
+  ==
 V
   ==
   - zo3 (per 《廣韻》則臥切)
@@ -804,6 +862,9 @@ W
         to improve, to polish rude ways;
         tried by afflictions.
     ==
+    --
+    [[Otherwise, an alternative form of 剉. **See $剉co3 for the canonical entry.**]]
+    --
   ====
 L
   ====
@@ -848,13 +909,17 @@ U
   U+92BC
 A
   ==
-  - $剉3
+  - $剉3 (for "file" sense)
   - 锉 (Mainland simplified)
+  ==
+T
+  ==
+  - co3 (per 《廣韻》麤臥切 for "boiler" sense and etymologically same as $剉3 for "file" sense)
   ==
 V
   ==
-  - co4 (per 《廣韻》昨禾切 for "boiler" sense)
-  - zuk6 (per 《廣韻》昨木切 for "boiler" sense)
+  - co4 (alternative per 《廣韻》昨禾切 for "boiler" sense)
+  - zuk6 (alternative per 《廣韻》昨木切 for "boiler" sense)
   ==
 F
   ==
@@ -910,6 +975,10 @@ U
 A
   ==
   - 错 (Mainland simplified)
+  ==
+T
+  ==
+  - co3 (per Williams)
   ==
 F
   [[Not present]]
@@ -992,6 +1061,10 @@ R
   ⽧ + 10
 U
   U+7625
+T
+  ==
+  - co4 (per 《廣韻》昨何切)
+  ==
 V
   ==
   - co1 (per Williams)
@@ -1059,6 +1132,10 @@ A
   ==
   - $鉏4
   - 锄 (Mainland simplified)
+  ==
+T
+  ==
+  - co4 (per 《廣韻》士魚切)
   ==
 F
   ==
@@ -1148,6 +1225,10 @@ R
   ⼟ + 4
 U
   U+5750
+T
+  ==
+  - co5 (per 《廣韻》徂果切)
+  ==
 F
   [[Not present]]
 W

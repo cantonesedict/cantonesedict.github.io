@@ -1280,9 +1280,7 @@ R
 U
   U+57D5
 T
-  ==
-  - cing4 (per Fan Wan)
-  ==
+  [[Not applicable]]
 F
   ==
   - (F1.69 埕) 瓦器
