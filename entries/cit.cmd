@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cit
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -61,6 +61,10 @@ R
   ⼑ + 2
 U
   U+5207
+T
+  ==
+  - cit3 (per 《廣韻》千結切)
+  ==
 F
   ==
   - (F1.26 切) 近也要也
@@ -177,6 +181,14 @@ A
   ==
   - 彻 (Mainland simplified)
   ==
+T
+  ==
+  - cit3 (per 《廣韻》丑列切)
+  ==
+V
+  ==
+  - zit6 (alternative per 《廣韻》直列切)
+  ==
 F
   ==
   - (F1.26 徹) 通明也透也
@@ -229,6 +241,10 @@ R
   ⼿ + 8
 U
   U+63A3
+T
+  ==
+  - cit3 (per 《廣韻》昌列切)
+  ==
 F
   [[Not present]]
 W
@@ -272,6 +288,14 @@ H
 A
   ==
   - 勶
+  ==
+T
+  ==
+  - cit3 (per 《廣韻》丑列切)
+  ==
+V
+  ==
+  - zit6 (alternative per 《廣韻》直列切)
   ==
 F
   ==
@@ -325,6 +349,10 @@ U
 H
   May appear with 𠫓 having 3~strokes (+11) or 4~strokes (+12 assumed here),
   depending on the font.
+T
+  ==
+  - cit3 (per Williams)
+  ==
 V
   ==
   - zit6 (per 《廣韻》直列切)
@@ -353,6 +381,10 @@ U
 A
   ==
   - 设 (Mainland simplified)
+  ==
+T
+  ==
+  - cit3 (per 《廣韻》識列切)
   ==
 F
   ==
@@ -431,6 +463,10 @@ H
 A
   ==
   - 辙 (Mainland simplified)
+  ==
+T
+  ==
+  - cit3 (per Fan Wan)
   ==
 V
   ==
