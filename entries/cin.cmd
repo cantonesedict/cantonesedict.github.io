@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cin
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -65,6 +65,10 @@ R
   ⼈ + 3
 U
   U+4EDF
+T
+  ==
+  - cin1 (per 《廣韻》蒼先切)
+  ==
 F
   [[Not present]]
 W
@@ -88,6 +92,10 @@ U
 A
   ==
   - $仟1 (anti-alteration)
+  ==
+T
+  ==
+  - cin1 (per 《廣韻》蒼先切)
   ==
 F
   ==
@@ -177,6 +185,10 @@ A
   - $仟1
   - $阡1
   ==
+T
+  ==
+  - cin1 (per 《廣韻》蒼先切)
+  ==
 F
   ==
   - (F1.19 芊) 草盛貌
@@ -264,6 +276,10 @@ A
   - 拪
   - $迁1
   ==
+T
+  ==
+  - cin1 (per 《廣韻》七然切)
+  ==
 F
   ==
   - (F1.19 遷) ::移[徙]::
@@ -317,6 +333,10 @@ A
   ==
   - $仟1
   ==
+T
+  ==
+  - cin1 (per 《廣韻》蒼先切)
+  ==
 F
   ==
   - (F1.19 阡) 田基也南北曰阡東西曰陌
@@ -348,6 +368,10 @@ H
 A
   ==
   - $千1
+  ==
+T
+  ==
+  - cin1 (per 《廣韻》七然切)
   ==
 F
   ==
@@ -438,6 +462,10 @@ U
 A
   ==
   - 浅 (Mainland simplified)
+  ==
+T
+  ==
+  - cin2 (per ::《廣韻》[七]演切::)
   ==
 F
   ==
@@ -568,6 +596,10 @@ A
   ==
   - 歬
   ==
+T
+  ==
+  - cin4 (per 《廣韻》昨先切)
+  ==
 F
   ==
   - (F1.21 前) 前後
@@ -668,6 +700,10 @@ R
   ⼴ + 12
 U
   U+5EDB
+T
+  ==
+  - cin4 (per 《廣韻》直連切)
+  ==
 F
   ==
   - (F1.21 ::[廛]::) 市宅
@@ -710,6 +746,10 @@ U
 A
   ==
   - 缠 (Mainland simplified)
+  ==
+T
+  ==
+  - cin4 (per 《廣韻》直連切)
   ==
 V
   ==
@@ -777,6 +817,10 @@ R
   ⾜ + 15
 U
   U+8E94
+T
+  ==
+  - cin4 (per 《廣韻》直連切)
+  ==
 F
   ==
   - (F1.21 ::[躔]::) ::踐踏也又星辰[躔]度::
@@ -819,6 +863,10 @@ A
   - 㦮
   - 銭
   - 钱 (Mainland simplified)
+  ==
+T
+  ==
+  - cin4 (per 《廣韻》昨仙切)
   ==
 V
   ==
@@ -943,6 +991,10 @@ R
   ⼈ + 8
 U
   U+4FF4
+T
+  ==
+  - cin5 (per 《廣韻》慈演切)
+  ==
 V
   ==
   - cin2 (per Fan Wan)
@@ -987,6 +1039,10 @@ U
 A
   ==
   - 践 (Mainland simplified)
+  ==
+T
+  ==
+  - cin5 (per 《廣韻》慈演切)
   ==
 V
   ==
