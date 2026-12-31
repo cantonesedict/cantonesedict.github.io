@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cim
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -75,6 +75,10 @@ A
   ==
   - 佥 (Mainland simplified)
   ==
+T
+  ==
+  - cim1 (per 《廣韻》七廉切)
+  ==
 F
   ==
   - (F2.47 僉) 咸也皆也共也
@@ -140,6 +144,10 @@ A
   ==
   - ${𠠃=⿰⿳从一韭刂}1
   ==
+T
+  ==
+  - cim1 (per 《廣韻》七廉切 for {𠠃=⿰⿳从一韭刂})
+  ==
 F
   ==
   - (F2.47 {？=⿰⿳艹非一刂}) ::[切]也割也::
@@ -199,6 +207,10 @@ R
   ⼥ + 17
 U
   U+5B45
+T
+  ==
+  - cim1 (per 《集韻》千廉切)
+  ==
 F
   [[Not present]]
 W
@@ -243,6 +255,10 @@ R
   ⼼ + 13
 U
   U+61B8
+T
+  ==
+  - cim1 (per 《廣韻》息廉切 and 七廉切)
+  ==
 F
   ==
   - (F2.47 憸) 利也
@@ -279,6 +295,10 @@ A
   - 撡
   - 掺 (Mainland simplified)
   ==
+T
+  ==
+  - cim1 (per 《集韻》思廉切)
+  ==
 V
   ==
   - saam1 (per 《廣韻》所咸切)
@@ -299,11 +319,6 @@ W
     [[Alternative form of 纖 (for the "delicate" senses). See $纖cim1.]]
     --
   ====
-C
-  ==
-  - The reading _(1)ts(')(i/)m_ (cim1) is not unattested;
-    《集韻》 has the reading 思廉切, explained 摻摻女好手貌.
-  ==
 S
   ==
   - ($摻caam1)
@@ -322,6 +337,10 @@ A
   ==
   - $瀸1
   - 歼 (Mainland simplified)
+  ==
+T
+  ==
+  - cim1 (per Kangxi 思廉切)
   ==
 V
   ==
@@ -367,6 +386,10 @@ R
   ⽔ + 17
 U
   U+7038
+T
+  ==
+  - cim1 (per Kangxi 思廉切)
+  ==
 V
   ==
   - zim1 (per 《廣韻》子廉切)
@@ -400,6 +423,10 @@ U
 A
   ==
   - 签 (Mainland simplified)
+  ==
+T
+  ==
+  - cim1 (per Kangxi 千廉切)
   ==
 F
   ==
@@ -443,6 +470,10 @@ A
   ==
   - $簽1
   - 签 (Mainland simplified)
+  ==
+T
+  ==
+  - cim1 (per 《廣韻》七廉切)
   ==
 F
   ==
@@ -497,6 +528,10 @@ A
   - $摻1 (for "delicate" senses)
   - $孅1 (for "delicate" senses)
   - 纤 (Mainland simplified)
+  ==
+T
+  ==
+  - cim1 (per 《廣韻》息廉切)
   ==
 F
   ==
@@ -573,6 +608,10 @@ A
   ==
   - 锓 (Mainland simplified)
   ==
+T
+  ==
+  - cim1 (per 《集韻》千廉切)
+  ==
 V
   ==
   - cam1 (alternative per 《集韻》千尋切)
@@ -593,11 +632,6 @@ W
     - an awl, a graver.
     ==
   ====
-C
-  ==
-  - The reading _(1)ts(')(i/)m_ (cim1) is not unattested;
-    《集韻》 has the reading 千廉切, explained 刻也.
-  ==
 S
   ==
   - ($鋟cam1)
@@ -627,6 +661,10 @@ A
   ==
   - $讇2
   - 谄 (Mainland simplified)
+  ==
+T
+  ==
+  - cim2 (per 《廣韻》丑琰切)
   ==
 F
   ==
@@ -719,6 +757,10 @@ R
   ⼈ + 12
 U
   U+50ED
+T
+  ==
+  - cim3 (per Fan Wan)
+  ==
 V
   ==
   - cim5 (common)
@@ -781,6 +823,10 @@ A
   - $壍3
   - 堑 (Mainland simplified)
   ==
+T
+  ==
+  - cim3 (per 《廣韻》七豔切)
+  ==
 F
   ==
   - (F2.49 塹) 坑塹
@@ -842,6 +888,10 @@ R
   ⽇ + 12
 U
   U+66B9
+T
+  ==
+  - cim3 (per Fan Wan)
+  ==
 V
   ==
   - cim1 (per 《廣韻》息廉切)
@@ -882,6 +932,10 @@ U
 A
   ==
   - 椠 (Mainland simplified)
+  ==
+T
+  ==
+  - cim3 (per 《廣韻》七豔切)
   ==
 V
   ==
@@ -953,6 +1007,10 @@ R
   ⼿ + 12
 U
   U+648D
+T
+  ==
+  - cim4 (per 《集韻》慈鹽切 for "select" sense)
+  ==
 V
   ==
   - zaam2 (per 《廣韻》子感切 for "hand-movement" sense)
@@ -980,11 +1038,6 @@ W
         to draw a slip.
     ==
   ====
-C
-  ==
-  - The reading _(4)ts(')(i/)m_ (cim4) is not unattested for the "select" sense;
-    《集韻》 has the reading 慈鹽切, explained 摘也.
-  ==
 E
   ====
   - 【撍】 (cim4)
@@ -1013,6 +1066,10 @@ U
 A
   ==
   - $潜4
+  ==
+T
+  ==
+  - cim4 (per 《廣韻》昨鹽切)
   ==
 V
   ==
@@ -1096,6 +1153,10 @@ A
   ==
   - $燅4
   - $燖4
+  ==
+T
+  ==
+  - cim4 (per 《廣韻》昨鹽切)
   ==
 V
   ==

@@ -1157,7 +1157,7 @@ A
 V
   ==
   - faan3 (per 《集韻》孚梵切 for "neutral/even-sounding" sense)
-  - faan4 (per 《集韻》符咸切 for "neutral/even-sounding" sense and Kangxi for "floating" sense)
+  - faan4 (per 《集韻》符咸切 for "neutral/even-sounding" sense and Kangxi 符咸切 for "floating" sense)
   - fung1 (per Fan Wan, common)
   ==
 F
