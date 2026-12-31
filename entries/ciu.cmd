@@ -64,6 +64,10 @@ R
   ⼸ + 5
 U
   U+5F28
+T
+  ==
+  - ciu1 (per 《廣韻》尺招切)
+  ==
 F
   ==
   - (F2.2 弨) 弛也
@@ -96,6 +100,10 @@ U
 A
   ==
   - $炤1
+  ==
+T
+  ==
+  - ciu1 (per Fan Wan)
   ==
 V
   ==
@@ -169,6 +177,10 @@ R
   ⾛ + 5
 U
   U+8D85
+T
+  ==
+  - ciu1 (per 《廣韻》敕宵切)
+  ==
 F
   ==
   - (F2.2 超) 越也躍而過也
@@ -250,6 +262,10 @@ A
   ==
   - 钊 (Mainland simplified)
   ==
+T
+  ==
+  - ciu1 (per Fan Wan)
+  ==
 V
   ==
   - ziu1 (per 《廣韻》止遥切)
@@ -308,6 +324,10 @@ A
   - 鐰
   - 锹 (Mainland simplified)
   ==
+T
+  ==
+  - ciu1 (per 《廣韻》七遥切 for 鍫 and 鐰)
+  ==
 F
   [[Not present]]
 W
@@ -346,6 +366,10 @@ R
   ⼼ + 7
 U
   U+6084
+T
+  ==
+  - ciu2 (per 《廣韻》親小切)
+  ==
 V
   ==
   - ciu3 (common)
@@ -389,6 +413,10 @@ R
   ⼼ + 9
 U
   U+6100
+T
+  ==
+  - ciu2 (per 《廣韻》親小切)
+  ==
 V
   ==
   - cau1 (alternative per 《集韻》雌由切)
@@ -446,6 +474,10 @@ R
   ⼈ + 7
 U
   U+4FCF
+T
+  ==
+  - ciu3 (per 《廣韻》七肖切)
+  ==
 F
   ==
   - (F2.5 俏 _(2)Ts(')i(u/)_ (ciu2)) 密行也又似也像也
@@ -496,6 +528,10 @@ R
   ⼈ + 9
 U
   U+5062
+T
+  ==
+  - ciu3 (per 《集韻》七肖切)
+  ==
 F
   [[Not present]]
 W
@@ -523,6 +559,10 @@ U
 A
   ==
   - 陗
+  ==
+T
+  ==
+  - ciu3 (per 《廣韻》七肖切)
   ==
 F
   ==
@@ -557,6 +597,10 @@ H
   May appear with top component as 尙 or 尚 (assumed here),
   depending on the font.
   This extends to all characters containing 肖 as a component.
+T
+  ==
+  - ciu3 (per 《廣韻》私妙切)
+  ==
 F
   ==
   - (F2.7 肖) 似也像也
@@ -619,6 +663,10 @@ A
   ==
   - $譙3
   - 诮 (Mainland simplified)
+  ==
+T
+  ==
+  - ciu3 (per Fan Wan)
   ==
 V
   ==
@@ -694,6 +742,10 @@ A
   - 削
   - 韒
   ==
+T
+  ==
+  - ciu3 (per 《廣韻》私妙切)
+  ==
 F
   ==
   - (F2.5 鞘 _(2)Ts(')i(u/)_ (ciu2)) 刀劍殿
@@ -742,10 +794,15 @@ U
   U+6194
 A
   ==
+  - {𭵼=⿱惟灬}
   - $蕉4
   - 醮
   - 䩌
   - 顦
+  ==
+T
+  ==
+  - ciu4 (per 《廣韻》昨焦切 for {𭵼=⿱惟灬})
   ==
 F
   ==
@@ -790,6 +847,10 @@ A
   ==
   - 鼂
   ==
+T
+  ==
+  - ciu4 (per 《廣韻》直遥切)
+  ==
 F
   ==
   - (F2.5 ::[鼂]::) 姓
@@ -822,6 +883,10 @@ U
 A
   ==
   - $晁4
+  ==
+T
+  ==
+  - ciu4 (per 《廣韻》直遥切)
   ==
 F
   ==
@@ -880,6 +945,9 @@ W
         [[ciu4 haau2 朝考]],
         examination for H(a/)nlin [[翰林]].
     ==
+    --
+    [[Otherwise, a reading variation (in 朝鮮). **See $朝ziu1 for the canonical entry.**]]
+    --
   ====
 C
   ==
@@ -909,7 +977,12 @@ U
   U+6A35
 A
   ==
+  - {𬋈=⿱椎灬}
   - $蕉4
+  ==
+T
+  ==
+  - ciu4 (per 《廣韻》昨焦切 for {𬋈=⿱椎灬})
   ==
 F
   ==
@@ -965,6 +1038,10 @@ R
   ⽔ + 12
 U
   U+6F6E
+T
+  ==
+  - ciu4 (per 《廣韻》直遥切)
+  ==
 F
   ==
   - (F2.5 潮) ::海水旋流[每]日消長朝曰潮夕曰[汐]::
@@ -1019,6 +1096,10 @@ R
   ⽬ + 12
 U
   U+77A7
+T
+  ==
+  - ciu4 (per 《字彙》慈消切)
+  ==
 F
   [[Not present]]
 W
@@ -1070,6 +1151,10 @@ A
   ==
   - $樵4
   - 谯 (Mainland simplified)
+  ==
+T
+  ==
+  - ciu4 (per 《集韻》慈焦切)
   ==
 F
   ==
