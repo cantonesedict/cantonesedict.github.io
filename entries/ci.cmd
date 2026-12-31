@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ci
-* %date-modified --> 2026-12-06
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -128,6 +128,10 @@ R
   ⼝ + 10
 U
   U+55E4
+T
+  ==
+  - ci1 (per 《廣韻》赤之切)
+  ==
 F
   ==
   - (F1.36 ::[嗤]::) 笑也
@@ -159,6 +163,10 @@ R
   ⼥ + 10
 U
   U+5AB8
+T
+  ==
+  - ci1 (per 《廣韻》赤之切)
+  ==
 F
   ==
   - (F1.36 ::[媸]::) ::妍[媸]::
@@ -193,6 +201,10 @@ R
   ⼯ + 7
 U
   U+5DEE
+T
+  ==
+  - ci1 (per 《廣韻》楚宜切)
+  ==
 F
   ==
   - (F2.34 差) 參差不齊
@@ -241,9 +253,13 @@ A
   ==
   - $攡1
   ==
+T
+  ==
+  - ci1 (per 《廣韻》丑知切)
+  ==
 V
   ==
-  - lei4 (per 《廣韻》吕支切 for 摛)
+  - lei4 (per 《廣韻》吕支切 for 攡)
   ==
 F
   ==
@@ -311,6 +327,8 @@ A
   - $呰1
   - $訾1
   ==
+T
+  [[None; ci1 is common]]
 V
   ==
   - ci4 (per 《廣韻》疾移切)
@@ -401,6 +419,10 @@ A
   ==
   - $痴1
   ==
+T
+  ==
+  - ci1 (per 《廣韻》丑之切)
+  ==
 F
   ==
   - (F1.36 痴) 痴呆
@@ -453,6 +475,10 @@ R
   ⽵ + 5
 U
   U+7B1E
+T
+  ==
+  - ci1 (per 《廣韻》丑之切)
+  ==
 F
   ==
   - (F1.36 笞) 捶擊也
@@ -542,6 +568,10 @@ R
   ⾍ + 4
 U
   U+86A9
+T
+  ==
+  - ci1 (per 《廣韻》赤之切)
+  ==
 F
   ==
   - (F1.36 ::[蚩]::) 無知貌
@@ -580,6 +610,10 @@ U
 H
   May appear with 禸 having 4~strokes (+10) or 5~strokes (+11 assumed here),
   depending on the font.
+T
+  ==
+  - ci1 (per 《廣韻》丑知切)
+  ==
 V
   ==
   - lei4 (per Williams)
@@ -668,6 +702,10 @@ A
   ==
   - 䳄
   ==
+T
+  ==
+  - ci1 (per 《廣韻》此移切)
+  ==
 F
   ==
   - (F2.34 雌) ::鳥之[母]者曰雌::
@@ -739,6 +777,10 @@ A
   - $螭1
   - 䬜
   ==
+T
+  ==
+  - ci1 (per 《廣韻》丑知切)
+  ==
 V
   ==
   - lei4 (per Fan Wan)
@@ -784,6 +826,10 @@ A
   ==
   - 鵄
   - 鸱 (Mainland simplified)
+  ==
+T
+  ==
+  - ci1 (per 《廣韻》處脂切)
   ==
 F
   ==
@@ -839,6 +885,10 @@ H
 A
   ==
   - ${𥼝=⿰米禽}1
+  ==
+T
+  ==
+  - ci1 (per 《廣韻》丑知切)
   ==
 F
   [[Not present]]
@@ -940,6 +990,14 @@ A
   - $呞1
   - ${𪗪=⿰齒司}1
   ==
+T
+  ==
+  - ci1 (per 《廣韻》丑之切)
+  ==
+V
+  ==
+  - si1 (alternative per 《廣韻》書之切)
+  ==
 F
   ==
   - (F1.36 呞) 口張開也
@@ -1013,6 +1071,10 @@ U
 H
   May appear with 止 having 3~strokes (+5) or 4~strokes (+6 assumed here),
   depending on the font.
+T
+  ==
+  - ci2 (per 《廣韻》雌氏切)
+  ==
 F
   ==
   - (F2.35 佌) ::小也詩[佌佌彼]有屋::
@@ -1047,6 +1109,10 @@ R
   ⼈ + 6
 U
   U+4F88
+T
+  ==
+  - ci2 (per 《廣韻》尺氏切)
+  ==
 F
   ==
   - (F1.39 侈) 大也又奢也
@@ -1085,6 +1151,10 @@ R
   ⼝ + 6
 U
   U+54C6
+T
+  ==
+  - ci2 (per 《廣韻》尺氏切)
+  ==
 V
   ==
   - de2 (per 《集韻》丁寫切 for "fish-gape" sense)
@@ -1127,6 +1197,10 @@ U
 A
   ==
   - 乨
+  ==
+T
+  ==
+  - ci2 (per 《廣韻》詩止切)
   ==
 F
   ==
@@ -1197,6 +1271,10 @@ A
   ==
   - $耻2
   ==
+T
+  ==
+  - ci2 (per 《廣韻》敕里切)
+  ==
 F
   ==
   - (F1.39 ::[恥]::) 慚愧
@@ -1251,6 +1329,10 @@ A
   ==
   - $柂2
   ==
+T
+  ==
+  - ci2 (per 《正韻牋》尺里切)
+  ==
 V
   ==
   - ci5 (per 《廣韻》池爾切)
@@ -1278,8 +1360,6 @@ W
   ====
 C
   ====
-  - The reading _(2)ch(')(i/)_ (ci2) is not unattested;
-    《正韻牋》 has the reading 尺里切, explained 析木觀其理.
   - Williams' "read [...] with the same meanings": This is not quite correct.
     ==
     - 杝 read _(4)(i/)_ (ji4) is the name of a tree.
@@ -1360,6 +1440,10 @@ U
 H
   May appear with 止 having 3~strokes or 4~strokes (assumed here),
   depending on the font.
+T
+  ==
+  - ci2 (per 《廣韻》雌氏切)
+  ==
 F
   ==
   - (F2.35 此) 彼此斯也
@@ -1415,6 +1499,10 @@ U
 H
   May appear with 止 having 3~strokes (+5) or 4~strokes (+6 assumed here),
   depending on the font.
+T
+  ==
+  - ci2 (per 《廣韻》雌氏切)
+  ==
 V
   ==
   - cai2 (alternative per 《廣韻》千禮切)
@@ -1456,6 +1544,10 @@ R
   ⽮ + 0
 U
   U+77E2
+T
+  ==
+  - ci2 (per 《廣韻》式視切)
+  ==
 F
   ==
   - (F1.39 矢) 箭也
@@ -1541,6 +1633,10 @@ R
   ⾐ + 10
 U
   U+892B
+T
+  ==
+  - ci2 (per 《廣韻》敕豸切 for "fringe" sense and 敕里切 for "strip" sense)
+  ==
 V
   ==
   - ci1 (per Fan Wan, common)
@@ -1584,6 +1680,10 @@ R
   ⾗ + 0
 U
   U+8C55
+T
+  ==
+  - ci2 (per 《廣韻》施是切)
+  ==
 F
   ==
   - (F1.39 豕) 猪也
@@ -1619,6 +1719,10 @@ A
   ==
   - 歯
   - 齿 (Mainland simplified)
+  ==
+T
+  ==
+  - ci2 (per 《廣韻》昌里切)
   ==
 F
   ==
@@ -1717,6 +1821,10 @@ R
   ⼈ + 6
 U
   U+4F7D
+T
+  ==
+  - ci3 (per 《廣韻》七四切)
+  ==
 F
   ==
   - (F2.35 ::[佽]::) 便利也又比也助也
@@ -1762,6 +1870,10 @@ U
 A
   ==
   - $朿3 (for "thorn" sense)
+  ==
+T
+  ==
+  - ci3 (per 《廣韻》七賜切)
   ==
 V
   ==
@@ -1869,6 +1981,10 @@ A
   ==
   - $翅3
   ==
+T
+  ==
+  - ci3 (per 《廣韻》施智切)
+  ==
 F
   ==
   - (F1.42 啻) ::[但]也止也::
@@ -1928,6 +2044,10 @@ A
   - $織3
   - 帜 (Mainland simplified)
   ==
+T
+  ==
+  - ci3 (per 《廣韻》昌志切)
+  ==
 V
   ==
   - si3 (alternative per 《廣韻》式吏切)
@@ -1966,6 +2086,10 @@ A
   ==
   - $厠3
   - 厕 (Mainland simplified)
+  ==
+T
+  ==
+  - ci3 (per 《廣韻》初吏切)
   ==
 V
   ==
@@ -2056,6 +2180,10 @@ R
   ⽊ + 2
 U
   U+673F
+T
+  ==
+  - ci3 (per 《廣韻》七賜切)
+  ==
 F
   [[Not present]]
 W
@@ -2084,6 +2212,10 @@ H
   May appear as either ⿰二欠 (assumed here) or ⿰冫欠,
   depending on the font.
   This extends to all characters containing 次 as a component.
+T
+  ==
+  - ci3 (per 《廣韻》七四切)
+  ==
 F
   ==
   - (F2.35 次) 次第
@@ -2162,6 +2294,10 @@ U
 A
   ==
   - 炽 (Mainland simplified)
+  ==
+T
+  ==
+  - ci3 (per 《廣韻》昌志切)
   ==
 F
   ==
@@ -2261,6 +2397,10 @@ A
   ==
   - $翄3
   ==
+T
+  ==
+  - ci3 (per 《廣韻》施智切)
+  ==
 F
   ==
   - (F1.42 翅) 鳥翼
@@ -2309,6 +2449,10 @@ A
   ==
   - 蚝
   - $螆3
+  ==
+T
+  ==
+  - ci3 (per 《廣韻》七賜切)
   ==
 F
   [[Not present]]
@@ -2359,6 +2503,10 @@ U
 A
   ==
   - 赐 (Mainland simplified)
+  ==
+T
+  ==
+  - ci3 (per Fan Wan)
   ==
 V
   ==
@@ -2427,6 +2575,10 @@ A
   ==
   - $糦3
   ==
+T
+  ==
+  - ci3 (per 《廣韻》昌志切)
+  ==
 F
   ==
   - (F1.42 饎) 酒食
@@ -2470,6 +2622,10 @@ H
 A
   ==
   - 胔
+  ==
+T
+  ==
+  - ci3 (per Fan Wan)
   ==
 V
   ==
@@ -2591,6 +2747,10 @@ R
   ⼟ + 5
 U
   U+577B
+T
+  ==
+  - ci4 (per 《廣韻》直尼切)
+  ==
 F
   ==
   - (F1.38 坻) 水中高地
@@ -2627,6 +2787,10 @@ R
   ⼟ + 12
 U
   U+5880
+T
+  ==
+  - ci4 (per 《廣韻》直尼切)
+  ==
 F
   ==
   - (F1.38 墀) 丹墀
@@ -2652,6 +2816,8 @@ R
   ⼸ + 3
 U
   U+5F1B
+T
+  [[None; ci4 is common]]
 V
   ==
   - ci2 (per 《廣韻》施是切)
@@ -2706,6 +2872,10 @@ U
 H
   May appear as either ⿱兹心 (+9 assumed here) or ⿱茲心 (+10),
   depending on the font.
+T
+  ==
+  - ci4 (per 《廣韻》疾之切)
+  ==
 F
   ==
   - (F2.34 慈) 慈相心之柔也愛也
@@ -2767,6 +2937,10 @@ R
   ⼿ + 6
 U
   U+6301
+T
+  ==
+  - ci4 (per 《廣韻》直之切)
+  ==
 F
   ==
   - (F1.38 持) 執持又扶持
@@ -2840,6 +3014,10 @@ R
   ⽔ + 3
 U
   U+6C60
+T
+  ==
+  - ci4 (per 《廣韻》直離切)
+  ==
 F
   ==
   - (F1.38 池) 池沼
@@ -2898,6 +3076,10 @@ R
   ⽔ + 5
 U
   U+6CBB
+T
+  ==
+  - ci4 (per 《廣韻》直之切)
+  ==
 F
   [[Not present]]
 W
@@ -2934,6 +3116,10 @@ A
   ==
   - 甆
   - $磁4
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》疾資切)
   ==
 F
   ==
@@ -3004,6 +3190,10 @@ A
   - {𥔵=⿰石茲}
   - 礠
   ==
+T
+  ==
+  - ci4 (per 《廣韻》疾之切 for 礠)
+  ==
 F
   ==
   - (F2.34 磁) 磁器
@@ -3043,6 +3233,10 @@ U
 H
   May appear with radical component 示 or 礻 (assumed here),
   depending on the font.
+T
+  ==
+  - ci4 (per 《廣韻》似兹切)
+  ==
 F
   ==
   - (F2.34 祠) 祖祠
@@ -3092,6 +3286,10 @@ A
   - 竾
   - 筂
   - 䶵
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》直離切)
   ==
 F
   ==
@@ -3150,6 +3348,10 @@ U
 H
   May appear as either ⿰米兹 (+9 assumed here) or ⿰米茲 (+10),
   depending on the font.
+T
+  ==
+  - ci4 (etymologically same as $餈4)
+  ==
 F
   [[Not present]]
 W
@@ -3175,6 +3377,14 @@ A
   ==
   - 齊
   - 脐 (Mainland simplified)
+  ==
+T
+  ==
+  - ci4 (per Fan Wan)
+  ==
+V
+  ==
+  - cai4 (per 《廣韻》徂奚切)
   ==
 F
   ==
@@ -3223,6 +3433,10 @@ R
   ⾋ + 6
 U
   U+8328
+T
+  ==
+  - ci4 (per 《廣韻》疾資切)
+  ==
 F
   ==
   - (F2.34 茨) 茨菰
@@ -3261,6 +3475,10 @@ A
   ==
   - $兹4
   ==
+T
+  ==
+  - ci4 (per 《廣韻》疾之切 for 兹)
+  ==
 F
   [[Not present]]
 W
@@ -3282,6 +3500,10 @@ R
   ⾍ + 5
 U
   U+86B3
+T
+  ==
+  - ci4 (per 《廣韻》直尼切)
+  ==
 F
   ==
   - (F1.38 蚳) 姓
@@ -3314,6 +3536,10 @@ A
   - 䛐
   - $辭4
   - 词 (Mainland simplified)
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》似兹切)
   ==
 F
   ==
@@ -3391,6 +3617,10 @@ R
   ⾛ + 6
 U
   U+8D8D
+T
+  ==
+  - ci4 (per 《廣韻》直離切)
+  ==
 F
   [[Not present]]
 W
@@ -3420,6 +3650,10 @@ R
   ⾜ + 8
 U
   U+8E1F
+T
+  ==
+  - ci4 (per 《廣韻》直離切)
+  ==
 F
   ==
   - (F1.38 踟) 踟{𨆼=⿰𧾷㕑}
@@ -3483,6 +3717,10 @@ A
   ==
   - $辞4
   - 辤
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》似兹切)
   ==
 F
   ==
@@ -3565,6 +3803,10 @@ A
   - 遟
   - 迟 (Mainland simplified)
   ==
+T
+  ==
+  - ci4 (per 《廣韻》直尼切)
+  ==
 V
   ==
   - ci4-2 (rising second in vernacular 遲遲地)
@@ -3645,6 +3887,10 @@ A
   - $糍4
   - 䭣
   ==
+T
+  ==
+  - ci4 (per 《廣韻》疾資切)
+  ==
 F
   ==
   - (F2.34 餈) 飯餅
@@ -3692,6 +3938,10 @@ A
   ==
   - 䮈
   - 驰 (Mainland simplified)
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》直離切)
   ==
 F
   ==
@@ -3747,6 +3997,10 @@ A
   ==
   - $鷀4
   - 鹚 (Mainland simplified)
+  ==
+T
+  ==
+  - ci4 (per 《廣韻》疾之切)
   ==
 F
   ==
@@ -3814,6 +4068,10 @@ U
 A
   ==
   - 佀
+  ==
+T
+  ==
+  - ci5 (per 《廣韻》詳里切)
   ==
 V
   ==
@@ -3904,6 +4162,10 @@ A
   ==
   - 㚶
   ==
+T
+  ==
+  - ci5 (per 《廣韻》詳里切)
+  ==
 F
   ==
   - (F2.35 姒) 兄弟之妻相謂曰姒又文王之妃曰太姒
@@ -3938,6 +4200,11 @@ U
 A
   ==
   - 柹
+  - {𣐈=⿰木⿹巿丿}
+  ==
+T
+  ==
+  - ci5 (per 《廣韻》鉏里切)
   ==
 V
   ==
@@ -3997,6 +4264,10 @@ U
 A
   ==
   - 洍
+  ==
+T
+  ==
+  - ci5 (per 《廣韻》詳里切)
   ==
 F
   [[Not present]]
