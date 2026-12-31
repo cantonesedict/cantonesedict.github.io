@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> coek
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -66,9 +66,13 @@ R
   ⼈ + 8
 U
   U+502C
+T
+  ==
+  - coek3 (per 《集韻》勑角切)
+  ==
 V
   ==
-  - zoek3 (per initial of 《廣韻》竹角切)
+  - zoek3 (per 《廣韻》竹角切)
   ==
 F
   ==
@@ -130,9 +134,13 @@ A
   - 㔬
   - $桌3
   ==
+T
+  ==
+  - coek3 (per 《集韻》勑角切)
+  ==
 V
   ==
-  - zoek3 (per initial of 《廣韻》竹角切)
+  - zoek3 (per 《廣韻》竹角切)
   ==
 F
   ==
@@ -188,6 +196,10 @@ R
   ⼽ + 14
 U
   U+6233
+T
+  ==
+  - coek3 (per Kangxi 敕角切)
+  ==
 V
   ==
   - cok3 (alternative for "stamp" sense)
@@ -205,6 +217,10 @@ W
         to stamp a document.
     ==
   ====
+S
+  ==
+  - ($戳cok3)
+  ==
 $$
 
 ###+ 桌3 | _Ch(')(e/)uk(8)_ [[coek3]]
@@ -220,9 +236,13 @@ A
   - $棹3
   - 槕
   ==
+T
+  ==
+  - coek3 (per Williams for 棹)
+  ==
 V
   ==
-  - zoek3 (per initial of 《廣韻》竹角切)
+  - zoek3 (per 《廣韻》竹角切)
   ==
 F
   [[Not present]]
@@ -257,9 +277,13 @@ R
   ⽊ + 8
 U
   U+68F9
+T
+  ==
+  - coek3 (per Williams)
+  ==
 V
   ==
-  - zoek6 (per initial of Kangxi 直角切)
+  - zoek6 (per Kangxi 直角切)
   ==
 F
   [[Not present]]
@@ -293,6 +317,8 @@ A
   ==
   - $焯3 (for "manifest/clear" sense and Cantonese "blanch" sense)
   ==
+T
+  [[None; coek3 is common]]
 V
   ==
   - zoek3 (per 《廣韻》之若切)
@@ -356,9 +382,11 @@ R
   ⽕ + 8
 U
   U+712F
+T
+  [[None; coek3 is common]]
 V
   ==
-  - zoek3 (per 《廣韻》之若切)
+  - zoek3 (per 《正韻牋》職略切)
   ==
 F
   [[Not present]]
@@ -382,6 +410,10 @@ A
   ==
   - 繛
   - 绰 (Mainland simplified)
+  ==
+T
+  ==
+  - coek3 (per 《廣韻》昌約切)
   ==
 F
   ==
@@ -429,10 +461,12 @@ A
   ==
   - $勺3
   ==
+T
+  [[None; coek3 is common]]
 V
   ==
-  - soek6 (per 《廣韻》市若切)
   - zoek3 (per 《廣韻》張略切)
+  - zoek6 (per 《廣韻》市若切)
   ==
 F
   ==
@@ -474,6 +508,10 @@ R
   ⾜ + 8
 U
   U+8E14
+T
+  ==
+  - coek3 (per Kangxi 敕角切)
+  ==
 F
   [[Not present]]
 W

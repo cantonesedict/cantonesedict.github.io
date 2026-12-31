@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cok
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -45,6 +45,7 @@ $$
 =={.modern}
 - $剒3
 - ($厝3)
+- ($戳3)
 - $簇3
 - $錯3
 ==
@@ -134,6 +135,27 @@ P
 S
   ==
   - $厝cou3
+  ==
+$$
+
+###+ 戳3 | _Ch(')ok(8)_ [[cok3]]
+
+$$.
+R
+  ⼽ + 14
+U
+  U+6233
+F
+  [[Not present]]
+W
+  [[Not present]]
+P
+  ++
+  1. Reading variation (for the "stamp" sense). **See $戳coek3 for the canonical entry.**
+  ++
+S
+  ==
+  - $戳coek3
   ==
 $$
 
