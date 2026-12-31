@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cing
-* %date-modified --> 2026-12-26
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -87,6 +87,10 @@ A
   ==
   - 柽 (Mainland simplified)
   ==
+T
+  ==
+  - cing1 (per ::《廣韻》丑[貞]切::)
+  ==
 F
   ==
   - (F1.71 檉 _(2)Ch(')ing_ (cing2)) 河邊柳
@@ -142,6 +146,10 @@ U
 A
   ==
   - $淸1
+  ==
+T
+  ==
+  - cing1 (per 《廣韻》七情切)
   ==
 F
   ==
@@ -275,6 +283,10 @@ A
   - 穪
   - 称 (Mainland simplified)
   ==
+T
+  ==
+  - cing1 (per 《廣韻》處陵切)
+  ==
 F
   ==
   - (F1.68 稱) 稱揚稱舉稱道
@@ -398,6 +410,10 @@ U
 H
   May appear as either ⿰虫靑 or ⿰虫青 (assumed here),
   depending on the font.
+T
+  ==
+  - cing1 (per 《廣韻》倉經切)
+  ==
 F
   ==
   - (F1.67 蜻 _(1)Tsing_ (zing1)) 蜻蜓
@@ -437,6 +453,10 @@ A
   ==
   - 蛏 (Mainland simplified)
   ==
+T
+  ==
+  - cing1 (per ::《廣韻》丑[貞]切::)
+  ==
 V
   ==
   - sing3 (common)
@@ -473,6 +493,10 @@ A
   - 頳
   - 䞓
   - 赪 (Mainland simplified)
+  ==
+T
+  ==
+  - cing1 (per ::《廣韻》丑[貞]切::)
   ==
 V
   ==
@@ -534,6 +558,10 @@ U
 A
   ==
   - $靑1
+  ==
+T
+  ==
+  - cing1 (per 《廣韻》倉經切 for 靑)
   ==
 V
   ==
@@ -696,6 +724,10 @@ A
   - 丞
   - 抍
   ==
+T
+  ==
+  - cing2 (per Fan Wan)
+  ==
 V
   ==
   - zing2 (per 《廣韻》蒸上聲)
@@ -736,6 +768,10 @@ R
   ⾐ + 7
 U
   U+88CE
+T
+  ==
+  - cing2 (per 《廣韻》丑郢切)
+  ==
 F
   [[Not present]]
 W
@@ -773,6 +809,10 @@ H
 A
   ==
   - 请 (Mainland simplified)
+  ==
+T
+  ==
+  - cing2 (per 《廣韻》七靜切)
   ==
 V
   ==
@@ -884,6 +924,10 @@ R
   ⾡ + 7
 U
   U+901E
+T
+  ==
+  - cing2 (per 《廣韻》丑郢切)
+  ==
 F
   ==
   - (F1.71 逞) 矜也誇也成也
@@ -982,6 +1026,10 @@ A
   ==
   - $稱3
   ==
+T
+  ==
+  - cing3 (per 《廣韻》昌孕切)
+  ==
 F
   ==
   - (F1.73 秤) 所以稱物之輕重也
@@ -1068,6 +1116,10 @@ A
   - 穪
   - 称 (Mainland simplified)
   ==
+T
+  ==
+  - cing3 (per 《廣韻》昌孕切)
+  ==
 F
   ==
   - (F1.73 稱) 度量也快意曰稱意又均等也
@@ -1145,6 +1197,10 @@ H
   The two forms are actually separate characters in Kangxi
   (p.179#2 and p.181#17 respectively).
   The definitions here pertain to the first (⿱口𡈼).
+T
+  ==
+  - cing4 (per 《廣韻》直貞切)
+  ==
 F
   ==
   - (F1.69 呈) 申也示也露也
@@ -1223,6 +1279,10 @@ R
   ⼟ + 7
 U
   U+57D5
+T
+  ==
+  - cing4 (per Fan Wan)
+  ==
 F
   ==
   - (F1.69 埕) 瓦器
@@ -1260,6 +1320,10 @@ U
 H
   May appear as either ⿰忄靑 or ⿰忄青 (assumed here),
   depending on the font.
+T
+  ==
+  - cing4 (per ::《廣韻》疾[盈]切::)
+  ==
 V
   ==
   - cing4-2 (in 實情)
@@ -1353,6 +1417,10 @@ A
   - 徵
   - 惩
   ==
+T
+  ==
+  - cing4 (per 《廣韻》直陵切)
+  ==
 F
   ==
   - (F1.69 懲) 懲治懲戒懲創
@@ -1403,6 +1471,10 @@ A
   - 甠
   - 暒
   ==
+T
+  ==
+  - cing4 (per ::《廣韻》疾[盈]切::)
+  ==
 F
   ==
   - (F1.71 晴) 雲收雨止而日出也
@@ -1433,6 +1505,10 @@ U
 A
   ==
   - 澂
+  ==
+T
+  ==
+  - cing4 (per 《廣韻》直陵切)
   ==
 F
   ==
@@ -1476,6 +1552,10 @@ R
   ⽬ + 12
 U
   U+77AA
+T
+  ==
+  - cing4 (per 《廣韻》直陵切)
+  ==
 F
   ==
   - (F1.69 瞪) 直視也
@@ -1502,6 +1582,10 @@ R
   ⽲ + 7
 U
   U+7A0B
+T
+  ==
+  - cing4 (per 《廣韻》直貞切)
+  ==
 F
   ==
   - (F1.69 程) 限期也又程式課程路程
@@ -1588,6 +1672,10 @@ R
   ⾐ + 7
 U
   U+88CE
+T
+  ==
+  - cing4 (per 《廣韻》直貞切)
+  ==
 F
   ==
   - (F1.69 裎) 裸裎露身也
@@ -1629,6 +1717,10 @@ R
   ⾣ + 7
 U
   U+9172
+T
+  ==
+  - cing4 (per 《廣韻》直貞切)
+  ==
 F
   ==
   - (F1.69 酲) 酒病也
