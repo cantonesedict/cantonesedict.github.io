@@ -565,7 +565,7 @@ T
   ==
 V
   ==
-  - ceng1 (vernacular for "green" senses)
+  - ceng1 (vernacular for "green/pale" senses)
   ==
 F
   ==

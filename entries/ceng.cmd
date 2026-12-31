@@ -65,7 +65,7 @@ W
   ====
   - [[Page~577 #5: (1)靑(1)青 _(1)Ts(')ing_ (cing1); _(1)Ts(')eng_ (ceng1) implied by variational note]]
     --
-    [[Alternative form of 青, and reading variation (vernacular for "green" senses). **See $青cing1 for the canonical entry.**]]
+    [[Alternative form of 青, and reading variation (vernacular for "green/pale" senses). **See $青cing1 for the canonical entry.**]]
     --
   ====
 S
@@ -87,7 +87,7 @@ W
   ====
   - [[Page~577 #5: (1)靑(1)青 _(1)Ts(')ing_ (cing1); _(1)Ts(')eng_ (ceng1) implied by variational note]]
     --
-    [[Reading variation (vernacular for "green" senses). **See $青cing1 for the canonical entry.**]]
+    [[Reading variation (vernacular for "green/pale" senses). **See $青cing1 for the canonical entry.**]]
     --
   ====
 S
