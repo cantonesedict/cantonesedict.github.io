@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cip
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -53,6 +53,10 @@ R
   ⼥ + 5
 U
   U+59BE
+T
+  ==
+  - cip3 (per 《廣韻》七接切)
+  ==
 F
   ==
   - (F2.51 妾) 次妻曰妾
