@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cik
-* %date-modified --> 2026-10-25
+* %date-modified --> 2026-12-31
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -98,6 +98,10 @@ A
   ==
   - {𠮟=⿰口七}
   ==
+T
+  ==
+  - cik1 (per Fan Wan)
+  ==
 V
   ==
   - cat1 (per 《廣韻》昌栗切)
@@ -144,6 +148,10 @@ H
   May appear as either ⿱戚心 or ⿵戚心 (assumed here),
   depending on the font.
   This extends to all characters containing 慼 as a component.
+T
+  ==
+  - cik1 (per 《廣韻》倉歷切)
+  ==
 F
   ==
   - (F1.75 慼) 憂也
@@ -173,6 +181,10 @@ A
   ==
   - $慼1 (for "grief" sense)
   - $鏚1 (for "battle-axe" sense)
+  ==
+T
+  ==
+  - cik1 (per 《廣韻》倉歷切)
   ==
 F
   ==
@@ -239,6 +251,8 @@ A
   ==
   - $戚1 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -280,6 +294,10 @@ A
   - $勅1
   - 勑
   - $飭1
+  ==
+T
+  ==
+  - cik1 (per 《廣韻》恥力切)
   ==
 V
   ==
@@ -371,6 +389,10 @@ A
   ==
   - 㡿
   ==
+T
+  ==
+  - cik1 (per 《廣韻》昌石切)
+  ==
 F
   ==
   - (F1.74 斥) 開拒也又斥逐擯斥又斥候又斥鹵鹹地曰斥鹵
@@ -441,6 +463,10 @@ A
   - $戚1 (Cantonese)
   - $摵1 (Cantonese)
   ==
+T
+  ==
+  - cik1 (per 《廣韻》七役切)
+  ==
 F
   [[Not present]]
 W
@@ -502,6 +528,10 @@ R
   ⾦ + 11
 U
   U+93DA
+T
+  ==
+  - cik1 (per 《廣韻》倉歷切)
+  ==
 F
   ==
   - (F1.75 鏚) ::[斧]也::
@@ -539,6 +569,10 @@ A
   ==
   - $敕1
   - 饬 (Mainland simplified)
+  ==
+T
+  ==
+  - cik1 (per 《廣韻》恥力切)
   ==
 V
   ==
@@ -599,6 +633,10 @@ U
 A
   ==
   - $鷘1
+  ==
+T
+  ==
+  - cik1 (per 《廣韻》恥力切)
   ==
 F
   ==
@@ -663,6 +701,10 @@ R
   ⼑ + 6
 U
   U+523A
+T
+  ==
+  - cik3 (per 《廣韻》七迹切)
+  ==
 F
   [[Not present]]
 W
@@ -732,6 +774,10 @@ A
   ==
   - 灻
   - 烾
+  ==
+T
+  ==
+  - cik3 (per 《廣韻》昌石切)
   ==
 V
   ==
