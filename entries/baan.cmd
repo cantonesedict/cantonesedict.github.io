@@ -21,6 +21,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 <## tones ##>
 <nav class="sideways">
 =={.modern}
+- [baan6](#6)
 ==
 </nav>
 <## /tones ##>
@@ -37,5 +38,61 @@ WP
 MP
   ==
   - baan = [paːn]
+  ==
+$$
+
+
+##{#6 .williams} P(a/)n(6) [[baan6 陽去]]
+
+<## tone-6-characters ##>
+<nav class="sideways characters">
+=={.modern}
+- $反6
+==
+</nav>
+<## /tone-6-characters ##>
+
+###+ 反6 | _P(a/)n(6)_ [[baan6]]
+
+$$
+R
+  ⼜ + 2
+U
+  U+53CD
+T
+  ==
+  - baan6 (per 《集韻》部版切)
+  ==
+V
+  ==
+  - faan2 (common)
+  - faan3 (alternative per 《集韻》方願切)
+  ==
+F
+  [[Not present]]
+W
+  [[Not present]]
+C
+  ==
+  - The relevant example for the sense supplemented below
+    is 威儀反反 from the Classic of Poetry.
+    The explanation 難也 given against both of the 《集韻》 readings
+    is extremely unsatisfactory.
+  ==
+P
+  ++
+  1. Used in 反反 (solemn, prudent).
+  ++
+L
+  ====
+  * 【反-voiced】 (baenX)
+    ==
+    - (_adjective-like_) solemn, prudent
+    ==
+  ====
+S
+  ==
+  - $反faan1
+  - $反faan2
   ==
 $$

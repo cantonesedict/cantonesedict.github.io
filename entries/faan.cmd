@@ -127,8 +127,8 @@ E
   ====
 S
   ==
+  - $反baan6
   - $反faan2
-  - $反faan6
   ==
 $$
 
@@ -761,6 +761,9 @@ W
     --
     [[Otherwise, a reading variation (for the phonetics sense). **See $反faan1 for the canonical entry.**]]
     --
+    --
+    [[Otherwise, a reading variation. **See $反baan6 for the canonical entry.**]]
+    --
   ====
 C
   ==
@@ -789,8 +792,8 @@ L
   ====
 S
   ==
+  - $反baan6
   - $反faan1
-  - $反faan6
   ==
 $$
 
@@ -2129,7 +2132,6 @@ $$
 <## tone-6-characters ##>
 <nav class="sideways characters">
 =={.modern}
-- $反6
 - ($梵6)
 - ($氾6)
 - ($泛6)
@@ -2141,39 +2143,6 @@ $$
 ==
 </nav>
 <## /tone-6-characters ##>
-
-###+ 反6 | _F(a/)n(6)_ [[faan6]]
-
-$$
-R
-  ⼜ + 2
-U
-  U+53CD
-V
-  ==
-  - faan3 (alternative per 《集韻》方願切)
-  ==
-F
-  [[Not present]]
-W
-  [[Not present]]
-P
-  ++
-  1. Used in 反反 (solemn, prudent).
-  ++
-L
-  ====
-  * 【反-voiced】 (baenX)
-    ==
-    - (_adjective-like_) solemn, prudent
-    ==
-  ====
-S
-  ==
-  - $反faan1
-  - $反faan2
-  ==
-$$
 
 ### 梵6 | _F(a/)n(6)_ [[faan6]]
 
