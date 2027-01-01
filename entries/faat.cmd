@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faat
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -57,6 +57,10 @@ R
   ⽔ + 5
 U
   U+6CB7
+T
+  ==
+  - faat3 (per Kangxi 府伐切)
+  ==
 V
   ==
   - fat1 (alternative per Kangxi 敷勿切)
@@ -86,6 +90,10 @@ A
   - 佱
   - 㳒
   - $灋3
+  ==
+T
+  ==
+  - faat3 (per 《廣韻》方乏切)
   ==
 F
   ==
@@ -182,6 +190,10 @@ A
   ==
   - 彂
   - 发 (Mainland simplified)
+  ==
+T
+  ==
+  - faat3 (per 《廣韻》方伐切)
   ==
 F
   ==
@@ -303,6 +315,10 @@ U
 A
   ==
   - 发 (Mainland simplified)
+  ==
+T
+  ==
+  - faat3 (per 《廣韻》方伐切)
   ==
 F
   ==
