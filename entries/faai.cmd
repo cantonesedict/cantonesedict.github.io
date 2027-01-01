@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faai
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -57,6 +57,10 @@ R
   ⼈ + 10
 U
   U+5080
+T
+  ==
+  - faai3 (per Fan Wan)
+  ==
 V
   ==
   - kui2 (per 《廣韻》口猥切)
@@ -98,6 +102,10 @@ U
 A
   ==
   - 哙 (Mainland simplified)
+  ==
+T
+  ==
+  - faai3 (per 《廣韻》苦夬切)
   ==
 F
   ==
@@ -142,6 +150,14 @@ A
   - 凷
   - 墤
   - 块 (Mainland simplified)
+  ==
+T
+  ==
+  - faai3 (per 《集韻》苦怪切)
+  ==
+V
+  ==
+  - fui3 (per 《廣韻》苦對切)
   ==
 F
   ==
@@ -204,6 +220,10 @@ U
 A
   ==
   - $噲3
+  ==
+T
+  ==
+  - faai3 (per 《廣韻》苦夬切)
   ==
 F
   ==
@@ -299,6 +319,8 @@ A
   ==
   - $快3
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
