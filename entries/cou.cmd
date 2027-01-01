@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cou
-* %date-modified --> 2026-12-14
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -62,6 +62,10 @@ U
 A
   ==
   - 撡
+  ==
+T
+  ==
+  - cou1 (per 《廣韻》七刀切)
   ==
 F
   ==
@@ -129,6 +133,10 @@ A
   - 麁
   - 麄
   - $麤1
+  ==
+T
+  ==
+  - cou1 (per 《廣韻》倉胡切 for 麁)
   ==
 F
   ==
@@ -214,6 +222,10 @@ A
   - 麁
   - 麄
   ==
+T
+  ==
+  - cou1 (per 《廣韻》倉胡切)
+  ==
 F
   ==
   - (F2.9 粗 _(1)Ts(')(u/)_) 不精也臭惡也
@@ -281,6 +293,10 @@ A
   ==
   - 艹 (character component on top)
   ==
+T
+  ==
+  - cou2 (per 《廣韻》采老切)
+  ==
 F
   ==
   - (F2.14 草 _(2)Ts(')(u/)_) 草木
@@ -310,6 +326,10 @@ U
 A
   ==
   - $艸2
+  ==
+T
+  ==
+  - cou2 (per 《廣韻》采老切)
   ==
 F
   ==
@@ -422,6 +442,10 @@ R
   ⼚ + 8
 U
   U+539D
+T
+  ==
+  - cou3 (per 《廣韻》倉故切)
+  ==
 F
   ==
   - (F2.16 措 _Ts(')(u/)(3)_) 處置也安着也施布也又委置也
@@ -472,6 +496,10 @@ A
   ==
   - 喿
   ==
+T
+  ==
+  - cou3 (per 《廣韻》蘇到切)
+  ==
 F
   ==
   - (F2.16 噪 _Ts(')(u/)(3)_) 群鳥鳴聲
@@ -497,6 +525,10 @@ R
   ⼼ + 13
 U
   U+61C6
+T
+  ==
+  - cou3 (per 《集韻》七到切)
+  ==
 V
   ==
   - cou2 (per 《廣韻》采老切 for "distressed" sense)
@@ -517,12 +549,6 @@ W
         discontented and anxious.
     ==
   ====
-C
-  ==
-  - The reading _ts(')(o\)(3)_ (cou3) is not unattested for the "distressed" sense;
-    《集韻》 has the reading 七到切, explained 貪也不安也
-    (covering both the "greed" and "distressed" senses).
-  ==
 L
   ====
   * 【懆】 (tshawX)
@@ -547,6 +573,10 @@ A
   ==
   - $厝3 (for "place", "bury", "conceal" senses)
   - $錯3 (for "place", "bury", "conceal" senses)
+  ==
+T
+  ==
+  - cou3 (per 《廣韻》倉故切)
   ==
 F
   ==
@@ -602,6 +632,10 @@ A
   ==
   - 撡
   ==
+T
+  ==
+  - cou3 (per 《廣韻》七到切)
+  ==
 V
   ==
   - cou1 (common)
@@ -642,6 +676,8 @@ R
   ⽔ + 13
 U
   U+6FA1
+T
+  [[None; cou3 is common]]
 V
   ==
   - zou2 (per 《廣韻》子晧切)
@@ -685,8 +721,13 @@ R
   ⽕ + 13
 U
   U+71E5
+T
+  ==
+  - cou3 (per 《集韻》先到切)
+  ==
 V
   ==
+  - cou2 (per 《廣韻》蘇老切)
   - cou3-2 (rising second in vernacular 燥燥地)
   ==
 F
@@ -736,6 +777,14 @@ U
 H
   May appear as either ⿰米⿺辶吿 or ⿰米⿺辶告 (assumed here),
   depending on the font.
+A
+  ==
+  - 㿷
+  ==
+T
+  ==
+  - cou3 (per 《廣韻》七到切)
+  ==
 F
   ==
   - (F2.16 糙 _Ts(')(u/)(3)_) 米糙
@@ -762,6 +811,10 @@ U
 A
   ==
   - $噪3
+  ==
+T
+  ==
+  - cou3 (per 《廣韻》蘇到切)
   ==
 F
   [[Not present]]
@@ -802,6 +855,10 @@ A
   ==
   - $燥3
   - 趮
+  ==
+T
+  ==
+  - cou3 (per Fan Wan)
   ==
 V
   ==
@@ -862,6 +919,10 @@ H
 A
   ==
   - 艁
+  ==
+T
+  ==
+  - cou3 (per 《廣韻》七到切)
   ==
 F
   ==
@@ -935,6 +996,10 @@ A
   ==
   - $酢3
   ==
+T
+  ==
+  - cou3 (per 《廣韻》倉故切)
+  ==
 F
   ==
   - (F2.16 醋 _Ts(')(u/)(3)_) 酒醋
@@ -988,6 +1053,10 @@ U
 A
   ==
   - 错 (Mainland simplified)
+  ==
+T
+  ==
+  - cou3 (per Kangxi 倉故切)
   ==
 F
   ==
@@ -1063,6 +1132,10 @@ R
   ⼝ + 11
 U
   U+5608
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
+  ==
 V
   ==
   - cou4-2 (rising second in vernacular 嘈嘈地)
@@ -1122,6 +1195,10 @@ A
   ==
   - $且4
   ==
+T
+  ==
+  - cou4 (per 《廣韻》昨胡切)
+  ==
 F
   ==
   - (F2.12 徂 _(4)Ts(')(u/)_) 往也落也
@@ -1160,6 +1237,10 @@ U
 A
   ==
   - {𣍘=⿱㯥曰}
+  ==
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
   ==
 F
   ==
@@ -1226,6 +1307,10 @@ R
   ⽊ + 11
 U
   U+69FD
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
+  ==
 F
   ==
   - (F2.12 槽 _(4)Ts(')(u/)_) ::馬槽[滿]槽::
@@ -1268,6 +1353,10 @@ A
   ==
   - $徂4
   ==
+T
+  ==
+  - cou4 (per 《廣韻》昨胡切)
+  ==
 F
   ==
   - (F2.12 殂 _(4)Ts(')(u/)_) 死也㓕也
@@ -1300,6 +1389,10 @@ R
   ⽔ + 11
 U
   U+6F15
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
+  ==
 V
   ==
   - zou6 (alternative per 《廣韻》在到切 for "water-transport" sense)
@@ -1338,6 +1431,10 @@ R
   ⾈ + 11
 U
   U+825A
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
+  ==
 F
   ==
   - (F2.12 艚 _(4)Ts(')(u/)_) 艚船
@@ -1364,6 +1461,10 @@ R
   ⾍ + 11
 U
   U+87AC
+T
+  ==
+  - cou4 (per 《廣韻》昨勞切)
+  ==
 F
   ==
   - (F2.12 螬 _(4)Ts(')(u/)_) 虫名
@@ -1440,6 +1541,10 @@ H
 A
   ==
   - $儲5 (Cantonese)
+  ==
+T
+  ==
+  - cou5 (per 《廣韻》昨早切)
   ==
 F
   [[Not present]]
