@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cok
-* %date-modified --> 2026-12-31
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -62,6 +62,10 @@ U
 A
   ==
   - $錯3 (for Cantonese "choppiness" and "jolt" senses)
+  ==
+T
+  ==
+  - cok3 (per 《廣韻》倉各切)
   ==
 V
   ==
@@ -166,6 +170,10 @@ R
   ⽵ + 11
 U
   U+7C07
+T
+  ==
+  - cok3 (per Kangxi 楚角切 and 測角切)
+  ==
 F
   [[Not present]]
 W
@@ -206,6 +214,10 @@ A
   - 逪 (for "cross/diagonal" senses)
   - 䥄 (for "inlay/plate" sense)
   - 错 (Mainland simplified)
+  ==
+T
+  ==
+  - cok3 (per 《廣韻》倉各切)
   ==
 F
   ==
