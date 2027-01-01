@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> e
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -58,6 +58,8 @@ R
   ⼝ + 10
 U
   U+2BAC3
+T
+  [[Not applicable]]
 V
   ==
   - nge1 (alternative for onomatopoeic whine sense)
@@ -112,6 +114,8 @@ R
   ⼝ + 8
 U
   U+35A1
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
