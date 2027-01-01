@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faan
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -73,6 +73,10 @@ A
   - 仮 (for an octave lower in the musical sense)
   - {𢓉=⿰彳反} (for an octave higher in the musical sense)
   ==
+T
+  ==
+  - faan1 (per ::《集韻》孚[袁]切::)
+  ==
 V
   ==
   - faan2 (alternative for phonetics sense)
@@ -135,6 +139,10 @@ R
   ⼱ + 12
 U
   U+5E61
+T
+  ==
+  - faan1 (per ::《廣韻》孚[袁]切::)
+  ==
 F
   ==
   - (F2.66 幡) 慢也又幡然攺
@@ -199,6 +207,10 @@ R
   ⽅ + 14
 U
   U+65DB
+T
+  ==
+  - faan1 (per ::《廣韻》孚[袁]切::)
+  ==
 V
   ==
   - faan4 (alternative per ::《廣韻》附[袁]切::)
@@ -249,6 +261,10 @@ U
 A
   ==
   - $蕃1 (for "foreign" sense)
+  ==
+T
+  ==
+  - faan1 (per ::《廣韻》孚[袁]切::)
   ==
 F
   ==
@@ -319,6 +335,10 @@ R
   ⽵ + 15
 U
   U+7C53
+T
+  ==
+  - faan1 (per 《廣韻》甫煩切)
+  ==
 V
   ==
   - faan4 (per Fan Wan)
@@ -348,6 +368,10 @@ R
   ⽷ + 12
 U
   U+7E59
+T
+  ==
+  - faan1 (per ::《廣韻》孚[袁]切::)
+  ==
 F
   [[Not present]]
 W
@@ -389,6 +413,10 @@ A
   - $幡1 (for "reverse/flip" senses)
   - $繙1
   - $飜1
+  ==
+T
+  ==
+  - faan1 (per ::《廣韻》孚[袁]切::)
   ==
 F
   ==
@@ -489,6 +517,10 @@ A
   ==
   - $藩1
   ==
+T
+  ==
+  - faan1 (per Kangxi 孚袁切 and 甫煩切)
+  ==
 F
   [[Not present]]
 W
@@ -525,6 +557,10 @@ A
   ==
   - $番1 (Cantonese)
   - $翻1 (Cantonese)
+  ==
+T
+  ==
+  - faan1 (per ::《集韻》孚[袁]切::)
   ==
 F
   [[Not present]]
@@ -620,10 +656,6 @@ E
        ==
     ++
   ====
-  --
-  Note that the reading _(1)f(a/)n_ (faan1) for 返 is not unattested;
-  《集韻》 has the reading ::孚[袁]切::, explained 回行也.
-  --
 S
   ==
   - $返faan2
@@ -672,6 +704,10 @@ U
 A
   ==
   - $阪2
+  ==
+T
+  ==
+  - faan2 (per ::《廣韻》府[遠]切::)
   ==
 F
   ==
@@ -787,6 +823,10 @@ R
   ⼼ + 4
 U
   U+3906
+T
+  ==
+  - faan2 (per Fan Wan)
+  ==
 V
   ==
   - faan3 (per 《廣韻》芳万切 and 《集韻》孚萬切)
@@ -828,6 +868,10 @@ U
 A
   ==
   - $反2
+  ==
+T
+  ==
+  - faan2 (per ::《廣韻》府[遠]切::)
   ==
 F
   ==
@@ -916,6 +960,10 @@ R
   ⽔ + 2
 U
   U+6C3E
+T
+  ==
+  - faan3 (per 《廣韻》孚梵切)
+  ==
 V
   ==
   - faan6 (common)
@@ -969,6 +1017,10 @@ R
   ⽔ + 3
 U
   U+6C4E
+T
+  ==
+  - faan3 (per 《廣韻》孚梵切)
+  ==
 V
   ==
   - fung4 (alternative per 《廣韻》房戎切)
@@ -1015,6 +1067,10 @@ A
   ==
   - $氾3
   - $汎3
+  ==
+T
+  ==
+  - faan3 (per 《廣韻》孚梵切)
   ==
 V
   ==
@@ -1076,6 +1132,10 @@ U
 A
   ==
   - $畚3 (for Cantonese "evil supernatural influences" sense)
+  ==
+T
+  ==
+  - faan3 (per 《廣韻》方願切)
   ==
 F
   [[Not present]]
@@ -1149,6 +1209,10 @@ U
 A
   ==
   - 贩 (Mainland simplified)
+  ==
+T
+  ==
+  - faan3 (per 《廣韻》方願切)
   ==
 V
   ==
@@ -1242,6 +1306,10 @@ A
   ==
   - $凢4
   ==
+T
+  ==
+  - faan4 (per 《廣韻》符咸切)
+  ==
 F
   ==
   - (F2.67 凢) ::皆也大[槩]也又庸常也今人[鄙]人爲凢夫輕賤之稱也::
@@ -1331,6 +1399,10 @@ R
   ⼟ + 12
 U
   U+58A6
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.67 墦) 墦[間塚]也
@@ -1370,6 +1442,10 @@ A
   - 㠶
   - 䑺
   - 颿
+  ==
+T
+  ==
+  - faan4 (per 《廣韻》符咸切 for noun sense)
   ==
 V
   ==
@@ -1412,6 +1488,8 @@ R
   ⽊ + 7
 U
   U+68B5
+T
+  [[None; faan4 is common]]
 V
   ==
   - faan6 (per 《廣韻》扶泛切)
@@ -1459,6 +1537,10 @@ R
   ⽔ + 2
 U
   U+6C3E
+T
+  ==
+  - faan4 (per 《廣韻》符咸切)
+  ==
 F
   [[Not present]]
 W
@@ -1486,6 +1568,10 @@ U
 A
   ==
   - 烦 (Mainland simplified)
+  ==
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
   ==
 V
   ==
@@ -1554,6 +1640,10 @@ R
   ⽕ + 12
 U
   U+71D4
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.67 燔) ::[熱]炙也::
@@ -1625,6 +1715,10 @@ A
   ==
   - 矾 (Mainland simplified)
   ==
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.68 礬) 白礬
@@ -1695,6 +1789,10 @@ A
   - 䋣
   - $蕃4
   ==
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.68 繁) 多也
@@ -1763,6 +1861,10 @@ A
   - $燔4
   - 㸋
   ==
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.67 膰) 祭餘肉也
@@ -1796,6 +1898,10 @@ R
   ⾋ + 12
 U
   U+8543
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.67 蕃) 茂也滋也息也
@@ -1843,6 +1949,10 @@ A
   ==
   - $蕃4
   ==
+T
+  ==
+  - faan4 (per Fan Wan)
+  ==
 V
   ==
   - faan1 (per 《廣韻》甫煩切)
@@ -1877,6 +1987,13 @@ W
         a statesman.
     ==
   ====
+C
+  ==
+  - Note that in both 《廣韻》 and 《集韻》,
+    the voiced reading ::附[袁]切:: _(4)f(a/)n_ (faan4)
+    is explained as a type of plant.
+    This is an etymologically different word to "fence/screen".
+  ==
 P
   ++
   1. A screen (Kangxi 藩: 與蕃通屛也).
@@ -1902,6 +2019,10 @@ R
   ⾋ + 17
 U
   U+8629
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.68 蘩) 草名白蒿也
@@ -1937,6 +2058,10 @@ R
   ⾍ + 15
 U
   U+881C
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
+  ==
 F
   ==
   - (F2.67 蠜) 虫名
@@ -1967,6 +2092,10 @@ U
 A
   ==
   - $番4
+  ==
+T
+  ==
+  - faan4 (per ::《廣韻》附[袁]切::)
   ==
 F
   [[Not present]]
@@ -2122,6 +2251,10 @@ R
   ⽝ + 2
 U
   U+72AF
+T
+  ==
+  - faan6 (per 《廣韻》防錽切)
+  ==
 V
   ==
   - faan6-2 (vernacular rising-tone noun)
@@ -2192,6 +2325,10 @@ A
   ==
   - $范6
   ==
+T
+  ==
+  - faan6 (per 《廣韻》防錽切)
+  ==
 F
   ==
   - (F2.71 範) ::法也[式]也模也則也隄防也::
@@ -2248,6 +2385,10 @@ R
   ⾋ + 5
 U
   U+8303
+T
+  ==
+  - faan6 (per 《廣韻》防錽切)
+  ==
 F
   ==
   - (F2.71 范) 草名又姓
@@ -2313,6 +2454,10 @@ A
   ==
   - 飰
   - 饭 (Mainland simplified)
+  ==
+T
+  ==
+  - faan6 (per 《廣韻》扶晚切)
   ==
 V
   ==
