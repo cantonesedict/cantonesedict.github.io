@@ -2903,7 +2903,7 @@ class CharacterEntry:
         CharacterEntry.lint_additionality(is_canonical, is_added, character_run, williams_run, character,
                                           williams_locators, w_content, heading_content)
         CharacterEntry.lint_fan_wan_same_romanisation(williams_run, f_content, heading_content)
-        CharacterEntry.lint_reading_attestation_consistency(jyutping, reading_attestations, heading_content)
+        CharacterEntry.lint_reading_attestation_consistency(jyutping, t_content, reading_attestations, heading_content)
 
         CharacterEntry.lint_reading_variation_order(reading_variations)
         CharacterEntry.lint_literary_rendering_order(literary_renderings)
@@ -3313,9 +3313,25 @@ class CharacterEntry:
             )
 
     @staticmethod
-    def lint_reading_attestation_consistency(jyutping: str, reading_attestations: Optional[list['ReadingVariation']],
+    def lint_reading_attestation_consistency(jyutping: str, t_content: Optional[str],
+                                             reading_attestations: Optional[list['ReadingVariation']],
                                              heading_content: str):
         if not reading_attestations:
+            if t_content is None:
+                return
+
+            if not (stripped_content := t_content.strip()):
+                return
+
+            if stripped_content == '[[Not applicable]]':
+                return
+
+            if stripped_content != (negative_null_attestation := f'[[None; {jyutping} is common]]'):
+                raise LintException(
+                    f'negative reading attestation under `{heading_content}` '
+                    f'does not match `{negative_null_attestation}`'
+                )
+
             return
 
         if len(reading_attestations) > 1:
