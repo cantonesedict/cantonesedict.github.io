@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cyut
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -62,6 +62,10 @@ A
   ==
   - 䘚
   ==
+T
+  ==
+  - cyut3 (per 《廣韻》倉沒切)
+  ==
 F
   ==
   - (F2.24 卒) ::急也[速]也::
@@ -113,10 +117,14 @@ R
   ⼿ + 8
 U
   U+637D
+T
+  ==
+  - cyut3 (per Williams)
+  ==
 V
   ==
-  - zeot1 (per 《正韻牋》卽律切 for "grasp" sense, common for all senses)
-  - zyut6 (per 《廣韻》昨没切)
+  - zeot1 (per 《正韻牋》卽律切 for "grasp" sense and common for all senses)
+  - zyut6 (per 《廣韻》昨沒切)
   ==
 F
   [[Not present]]
@@ -161,6 +169,10 @@ R
   ⼿ + 12
 U
   U+64AE
+T
+  ==
+  - cyut3 (per 《廣韻》倉括切 for "pinch" sense)
+  ==
 V
   ==
   - zyut3 (per 《廣韻》子括切 for "pull" sense)
@@ -231,6 +243,10 @@ U
 A
   ==
   - $卒3 (for "abruptly/hastily" senses)
+  ==
+T
+  ==
+  - cyut3 (per 《廣韻》倉沒切)
   ==
 F
   ==
