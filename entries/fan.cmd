@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fan
-* %date-modified --> 2026-11-30
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -93,6 +93,10 @@ U
 A
   ==
   - $匪1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》府文切)
   ==
 F
   ==
@@ -228,8 +232,13 @@ U
 A
   ==
   - $勛1
+  - 勲
   - $薰1
   - 勋 (Mainland simplified)
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for 勲)
   ==
 F
   ==
@@ -270,6 +279,10 @@ R
   ⼕ + 8
 U
   U+532A
+T
+  ==
+  - fan1 (per 《集韻》方文切)
+  ==
 F
   [[Not present]]
 W
@@ -307,6 +320,8 @@ A
   ==
   - $分1 (in 吩咐 spelt 分付)
   ==
+T
+  [[Not applicable]]
 F
   ==
   - (F1.80 吩) 吩咐
@@ -340,6 +355,10 @@ A
   ==
   - 㛰
   - $昏1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》呼昆切)
   ==
 F
   ==
@@ -390,6 +409,10 @@ A
   ==
   - $紛1
   ==
+T
+  ==
+  - fan1 (per Kangxi 撫文切)
+  ==
 F
   [[Not present]]
 W
@@ -418,10 +441,15 @@ A
   ==
   - 惽
   ==
+T
+  ==
+  - fan1 (per 《廣韻》呼昆切)
+  ==
 V
   ==
-  - fan3 (per 《廣韻》呼悶切 for "forgetful" sense)
-  - man5 (per 《集韻》弭盡切 for "confused" sense)
+  - fan2 (alternative per 《廣韻》虚本切)
+  - fan3 (alternative per 《廣韻》呼悶切)
+  - man5 (alternative per 《集韻》弭盡切)
   ==
 F
   ==
@@ -454,6 +482,10 @@ U
 A
   ==
   - $昬1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》呼昆切)
   ==
 F
   ==
@@ -537,6 +569,10 @@ A
   - $熏1
   - $纁1 (for "dusklight" sense)
   ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for ⿰日⿱重灬)
+  ==
 F
   ==
   - (F1.80 曛) 日没曰曛
@@ -604,6 +640,10 @@ A
   ==
   - 梤
   ==
+T
+  ==
+  - fan1 (per 《廣韻》撫文切)
+  ==
 V
   ==
   - fan4 (alternative per 《廣韻》符分切)
@@ -632,6 +672,10 @@ R
   ⽊ + 8
 U
   U+68FC
+T
+  ==
+  - fan1 (per 《正韻牋》敷文切)
+  ==
 V
   ==
   - fan4 (per Kangxi 符分切)
@@ -676,6 +720,10 @@ U
 A
   ==
   - $雰1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》撫文切)
   ==
 V
   ==
@@ -759,6 +807,10 @@ A
   ==
   - $湣1
   ==
+T
+  ==
+  - fan1 (per 《集韻》呼昆切)
+  ==
 F
   ==
   - (F1.80 涽) 齊涽王
@@ -812,6 +864,10 @@ R
   ⽕ + 7
 U
   U+7104
+T
+  ==
+  - fan1 (per 《廣韻》許云切)
+  ==
 F
   ==
   - (F1.80 焄) ::香氣也禮云焄蒿悽[愴]::
@@ -863,8 +919,13 @@ U
 A
   ==
   - $焄1
+  - {𤋱=⿱重灬}
   - $燻1 (for smoke-related senses)
   - $薰1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for {𤋱=⿱重灬})
   ==
 F
   ==
@@ -945,6 +1006,10 @@ R
   ⽕ + 14
 U
   U+71FB
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for ⿰火⿱重灬)
+  ==
 F
   [[Not present]]
 W
@@ -966,6 +1031,10 @@ A
   ==
   - $葷1
   - $薰1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for ⿰犭⿱重灬)
   ==
 F
   ==
@@ -995,6 +1064,10 @@ A
   - $汾1 (for "confused" and "many" senses)
   - $芬1 (for "confused" and "many" senses)
   - 纷 (Mainland simplified)
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》撫文切)
   ==
 F
   ==
@@ -1067,6 +1140,10 @@ A
   ==
   - {𫄸=⿰纟熏} (Mainland simplified)
   ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for ⿰糹⿱重灬)
+  ==
 F
   ==
   - (F1.80 纁) 淡紅色也
@@ -1098,6 +1175,10 @@ R
   ⾋ + 4
 U
   U+82AC
+T
+  ==
+  - fan1 (per 《廣韻》撫文切)
+  ==
 F
   ==
   - (F1.80 芬) 芬芳
@@ -1155,6 +1236,10 @@ A
   - $蔒1
   - $薰1
   - 荤 (Mainland simplified)
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切)
   ==
 F
   ==
@@ -1225,7 +1310,12 @@ U
   U+85B0
 A
   ==
+  - 薫
   - 蘍
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for 薫)
   ==
 F
   ==
@@ -1281,6 +1371,10 @@ A
   ==
   - $熏1
   ==
+T
+  ==
+  - fan1 (per 《廣韻》許云切 for ⿰酉⿱重灬)
+  ==
 F
   ==
   - (F1.80 醺) 微醉也
@@ -1316,6 +1410,10 @@ A
   ==
   - {𨵽=⿵門昬}
   - 阍 (Mainland simplified)
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》呼昆切)
   ==
 F
   ==
@@ -1355,6 +1453,10 @@ R
   ⾬ + 4
 U
   U+96F0
+T
+  ==
+  - fan1 (per 《廣韻》撫文切)
+  ==
 F
   ==
   - (F1.80 雰) 下雲貌
@@ -1426,6 +1528,10 @@ H
 A
   ==
   - $餴1
+  ==
+T
+  ==
+  - fan1 (per 《廣韻》府文切)
   ==
 F
   ==
@@ -1504,6 +1610,10 @@ R
   ⽶ + 4
 U
   U+7C89
+T
+  ==
+  - fan2 (per 《廣韻》方吻切)
+  ==
 V
   ==
   - fan3 (per 《集韻》方問切 for "apply" sense)
@@ -1617,6 +1727,8 @@ R
   ⽬ + 10
 U
   U+7793
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -1705,6 +1817,10 @@ A
   ==
   - 粪 (Mainland simplified)
   ==
+T
+  ==
+  - fan3 (per 《廣韻》方問切)
+  ==
 F
   ==
   - (F1.85 糞) ::糞[穢]又壅也::
@@ -1760,6 +1876,10 @@ U
 A
   ==
   - 训 (Mainland simplified)
+  ==
+T
+  ==
+  - fan3 (per 《廣韻》許運切)
   ==
 F
   ==
@@ -1841,6 +1961,10 @@ A
   - 隫
   - 坟 (Mainland simplified)
   ==
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
+  ==
 F
   ==
   - (F1.81 墳) 墳墓又墳典言書籍也
@@ -1904,6 +2028,10 @@ U
 H
   May appear with 艹 in 賁 having 3~strokes (+12 assumed here) or 4~strokes (+13),
   depending on the font.
+T
+  ==
+  - fan4 (per 《集韻》符分切)
+  ==
 F
   ==
   - (F1.82 幩) 鑣之飾也
@@ -1931,6 +2059,10 @@ R
   ⽊ + 4
 U
   U+678C
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
+  ==
 V
   ==
   - fan1 (per Fan Wan)
@@ -1977,6 +2109,10 @@ A
   ==
   - $枌4 (for "roof-beam" sense)
   ==
+T
+  ==
+  - fan4 (per 《廣韻》符分切 for "roof-beam" sense and Kangxi 符分切 for "hemp-cloth" sense)
+  ==
 F
   [[Not present]]
 W
@@ -2018,6 +2154,10 @@ R
   ⽔ + 4
 U
   U+6C7E
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
+  ==
 V
   ==
   - fan1 (per Fan Wan)
@@ -2070,6 +2210,10 @@ A
   ==
   - {𣸣=⿰氵贲} (Mainland simplified)
   ==
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
+  ==
 F
   ==
   - (F1.81 濆) 水涯
@@ -2078,7 +2222,7 @@ W
   ====
   - [[Page~46 #13: (4)濆]]
     ==
-    - A river overflowing and making streamlets;
+    - ~~A river overflowing and making streamlets;~~
     - a river bank [[Kangxi: 水厓也]];
     - a river in Hon(a/)n [[Kangxi: 汝水逕奇雒城西北濆水出焉]].
     ==
@@ -2088,7 +2232,7 @@ C
   - Williams' "A river overflowing and making streamlets":
     Kangxi 大水溢出別爲小水之名 is commentary for 《爾雅釋水》汝爲濆,
     in which a great river (named 汝) makes (爲) a streamlet (named 濆).
-    It perhaps should not be read as a definition.
+    It should not be read as a definition.
   ==
 L
   ====
@@ -2116,6 +2260,10 @@ A
   - 㷊
   - 燌
   - 燓
+  ==
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
   ==
 F
   ==
@@ -2170,6 +2318,10 @@ U
 H
   May appear with 艹 in 賁 having 3~strokes (+12 assumed here) or 4~strokes (+13),
   depending on the font.
+T
+  ==
+  - fan4 (per 《廣韻》符分切)
+  ==
 F
   ==
   - (F1.81 蕡) 草木多實曰蕡
@@ -2232,6 +2384,10 @@ H
 A
   ==
   - 贲 (Mainland simplified)
+  ==
+T
+  ==
+  - fan4 (per 《集韻》符分切)
   ==
 F
   [[Not present]]
@@ -2315,6 +2471,10 @@ A
   - $賁5
   - 偾 (Mainland simplified)
   ==
+T
+  ==
+  - fan5 (per Fan Wan)
+  ==
 V
   ==
   - fan3 (per 《廣韻》方問切)
@@ -2370,6 +2530,10 @@ A
   ==
   - 坟 (Mainland simplified)
   ==
+T
+  ==
+  - fan5 (per 《廣韻》房吻切 for "rich" sense)
+  ==
 V
   ==
   - bun6 (per 《集韻》部本切 for "raised" sense)
@@ -2415,6 +2579,10 @@ U
 A
   ==
   - 奋 (Mainland simplified)
+  ==
+T
+  ==
+  - fan5 (per Fan Wan)
   ==
 V
   ==
@@ -2472,9 +2640,14 @@ R
   ⼼ + 4
 U
   U+5FFF
+T
+  ==
+  - fan5 (per Fan Wan)
+  ==
 V
   ==
   - fan2 (per 《廣韻》敷粉切)
+  - fan3 (per 《廣韻》匹問切)
   ==
 F
   ==
@@ -2535,6 +2708,10 @@ A
   - $忿5 (for "anger" sense)
   - $賁5
   - 愤 (Mainland simplified)
+  ==
+T
+  ==
+  - fan5 (per 《廣韻》房吻切)
   ==
 F
   ==
@@ -2634,6 +2811,10 @@ A
   ==
   - 贲 (Mainland simplified)
   ==
+T
+  ==
+  - fan5 (per Kangxi 父吻切)
+  ==
 F
   [[Not present]]
 W
@@ -2683,6 +2864,10 @@ A
   - 蚠
   - $蚡5
   ==
+T
+  ==
+  - fan5 (per 《廣韻》房吻切)
+  ==
 V
   ==
   - fan4 (alternative per 《廣韻》符分切)
@@ -2728,6 +2913,10 @@ U
 A
   ==
   - $分6
+  ==
+T
+  ==
+  - fan6 (etymologically same as $分6)
   ==
 V
   ==
@@ -2816,6 +3005,10 @@ R
   ⼑ + 2
 U
   U+5206
+T
+  ==
+  - fan6 (per 《廣韻》扶問切)
+  ==
 F
   [[Not present]]
 W
@@ -2887,6 +3080,8 @@ A
   ==
   - $分6
   ==
+T
+  [[None; fan6 is common]]
 V
   ==
   - fan3 (per Kangxi 芳問切)
