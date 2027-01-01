@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caai
-* %date-modified --> 2026-12-30
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -318,9 +318,7 @@ A
   - 踩 (in modern Cantonese)
   ==
 T
-  ==
-  - caai2 (per Fan Wan)
-  ==
+  [[Not applicable]]
 F
   ==
   - (F2.27 踹) 足踐踏也

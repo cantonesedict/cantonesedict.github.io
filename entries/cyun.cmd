@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cyun
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -63,6 +63,10 @@ R
   ⼮ + 0
 U
   U+5DDB
+T
+  ==
+  - cyun1 (etymologically same as $川1)
+  ==
 F
   [[Not present]]
 W
@@ -84,6 +88,10 @@ U
 A
   ==
   - $巛1
+  ==
+T
+  ==
+  - cyun1 (per 《廣韻》昌縁切)
   ==
 F
   ==
@@ -130,6 +138,10 @@ A
   ==
   - $邨1
   ==
+T
+  ==
+  - cyun1 (per 《廣韻》此尊切)
+  ==
 F
   ==
   - (F2.20 村) 鄕落曰村
@@ -165,9 +177,13 @@ A
   - 䆤
   - 䆥
   ==
+T
+  ==
+  - cyun1 (per 《廣韻》昌縁切)
+  ==
 V
   ==
-  - cyun3 (per 《廣韻》尺絹切 for "thorough" sense)
+  - cyun3 (per ::《廣韻》尺[絹]切:: for "thorough" sense)
   ==
 F
   ==
@@ -242,6 +258,10 @@ R
   ⾢ + 4
 U
   U+90A8
+T
+  ==
+  - cyun1 (per ::《正韻牋》倉尊切[...]亦作邨:: for 村)
+  ==
 F
   ==
   - (F2.20 村) 鄕落曰村
@@ -292,6 +312,10 @@ A
   ==
   - $端2
   ==
+T
+  ==
+  - cyun2 (per 《廣韻》昌兖切)
+  ==
 F
   ==
   - (F2.21 喘) ::氣[緊]::
@@ -334,6 +358,10 @@ R
   ⼼ + 3
 U
   U+5FD6
+T
+  ==
+  - cyun2 (per 《廣韻》倉本切)
+  ==
 F
   ==
   - (F2.22 忖) 村上聲思也度也
@@ -387,6 +415,14 @@ R
   ⼿ + 9
 U
   U+63E3
+A
+  ==
+  - 㪜
+  ==
+T
+  ==
+  - cyun2 (per 《集韻》尺兖切)
+  ==
 V
   ==
   - ceoi2 (per 《廣韻》初委切)
@@ -525,6 +561,10 @@ A
   - 僢
   - $踳2
   ==
+T
+  ==
+  - cyun2 (per 《廣韻》昌兖切)
+  ==
 F
   ==
   - (F2.21 舛) ::差謬也[錯亂]也::
@@ -593,6 +633,8 @@ R
   ⾜ + 9
 U
   U+8E39
+T
+  [[None; cyun2 is common]]
 V
   ==
   - cyun5 (per 《廣韻》市兖切)
@@ -673,6 +715,10 @@ R
   ⼁ + 6
 U
   U+4E32
+T
+  ==
+  - cyun3 (per 《正韻牋》樞絹切)
+  ==
 F
   ==
   - (F2.23 串) 穿也貫也
@@ -735,6 +781,10 @@ R
   ⼨ + 0
 U
   U+5BF8
+T
+  ==
+  - cyun3 (per 《廣韻》倉困切)
+  ==
 F
   ==
   - (F2.23 寸) 分寸
@@ -803,6 +853,10 @@ A
   - $竄3 (for "tempt" sense)
   - 撺 (Mainland simplified)
   ==
+T
+  ==
+  - cyun3 (per 《集韻》取亂切)
+  ==
 V
   ==
   - cyun1 (per Kangxi 七丸切 for "tempt" sense)
@@ -856,6 +910,10 @@ A
   ==
   - 熶
   - 㸑
+  ==
+T
+  ==
+  - cyun3 (per 《廣韻》七亂切)
   ==
 V
   ==
@@ -916,6 +974,10 @@ U
 A
   ==
   - 窜 (Mainland simplified)
+  ==
+T
+  ==
+  - cyun3 (per 《廣韻》七亂切)
   ==
 V
   ==
@@ -985,6 +1047,10 @@ A
   ==
   - 钏 (Mainland simplified)
   ==
+T
+  ==
+  - cyun3 (per ::《廣韻》尺[絹]切::)
+  ==
 V
   ==
   - cyun1 (common)
@@ -1043,6 +1109,10 @@ U
 A
   ==
   - 传 (Mainland simplified)
+  ==
+T
+  ==
+  - cyun4 (per 《廣韻》直攣切)
   ==
 F
   ==
@@ -1115,6 +1185,10 @@ A
   ==
   - 㒰
   ==
+T
+  ==
+  - cyun4 (per 《廣韻》疾縁切)
+  ==
 F
   ==
   - (F2.21 全) ::完[備]也::
@@ -1175,6 +1249,10 @@ R
   ⼦ + 3
 U
   U+5B58
+T
+  ==
+  - cyun4 (per 《廣韻》徂尊切)
+  ==
 F
   ==
   - (F2.21 存) 留也在也
@@ -1235,6 +1313,10 @@ R
   ⼿ + 6
 U
   U+62F4
+T
+  ==
+  - cyun4 (per Williams)
+  ==
 V
   ==
   - cyun1 (per 《廣韻》此縁切)
@@ -1270,6 +1352,10 @@ A
   - $欑4
   - 攒 (Mainland simplified)
   ==
+T
+  ==
+  - cyun4 (per 《正韻牋》徂官切)
+  ==
 V
   ==
   - zaan2 (possibly from Mandarin-matching in 積攢)
@@ -1294,8 +1380,6 @@ W
   ====
 C
   ==
-  - The reading _(4)ts(')(u:)n_ (cyun4) is not unattested;
-    《正韻牋》 has the reading 徂官切, explained 族聚也 etc.
   - The reading _(2)ts(a/)n_ (zaan2) is used in 積攢 "accumulate/save".
     Whilst this reading appears in 《集韻》 as 子䍐切,
     the explanation 折也 is unrelated in meaning.
@@ -1320,6 +1404,10 @@ U
 A
   ==
   - 櫕
+  ==
+T
+  ==
+  - cyun4 (per 《廣韻》在丸切 for 櫕)
   ==
 F
   [[Not present]]
@@ -1355,6 +1443,10 @@ U
 A
   ==
   - 湶
+  ==
+T
+  ==
+  - cyun4 (per 《廣韻》疾縁切)
   ==
 F
   ==
@@ -1418,6 +1510,10 @@ A
   ==
   - $全4 (in 痊癒 spelt 全愈)
   ==
+T
+  ==
+  - cyun4 (per Williams)
+  ==
 V
   ==
   - cyun1 (per 《廣韻》此縁切)
@@ -1452,6 +1548,10 @@ R
   ⽵ + 6
 U
   U+7B4C
+T
+  ==
+  - cyun4 (per Williams)
+  ==
 V
   ==
   - cyun1 (per 《廣韻》此縁切)
@@ -1495,6 +1595,10 @@ A
   ==
   - 诠 (Mainland simplified)
   ==
+T
+  ==
+  - cyun4 (per Williams)
+  ==
 V
   ==
   - cyun1 (per 《廣韻》此縁切)
@@ -1532,11 +1636,15 @@ R
   ⾜ + 6
 U
   U+8DE7
+T
+  ==
+  - cyun4 (per 《集韻》從緣切 for "walk crookedly" sense and Williams for all senses)
+  ==
 V
   ==
   - zaan1 (per 《廣韻》阻頑切 for "prostrate" sense)
   - zeon1 (per ::《廣韻》[將]倫切:: for "stooped/curled" sense)
-  - zyun1 (per 《廣韻》莊緣切 for "kick", "stooped/curled", and "crawl" senses)
+  - zyun1 (per 《廣韻》莊縁切 for "kick", "stooped/curled", and "crawl" senses)
   ==
 F
   ==
@@ -1567,6 +1675,10 @@ R
   ⾜ + 12
 U
   U+8E72
+T
+  ==
+  - cyun4 (per 《廣韻》徂尊切)
+  ==
 V
   ==
   - ceon1 (per 《集韻》七倫切 for "dancing" sense)
@@ -1613,6 +1725,10 @@ R
   ⾡ + 9
 U
   U+9044
+T
+  ==
+  - cyun4 (per 《廣韻》市縁切)
+  ==
 V
   ==
   - cyun2 (per Williams)
@@ -1663,6 +1779,10 @@ U
 A
   ==
   - 铨 (Mainland simplified)
+  ==
+T
+  ==
+  - cyun4 (per Williams)
   ==
 V
   ==
@@ -1715,6 +1835,10 @@ U
 A
   ==
   - 鳟 (Mainland simplified)
+  ==
+T
+  ==
+  - cyun5 (per 《廣韻》才本切)
   ==
 V
   ==
