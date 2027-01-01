@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fai
-* %date-modified --> 2026-11-12
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -94,6 +94,10 @@ A
   - 幑 (for "banner" sense)
   - 㫎 (for "banner" sense)
   ==
+T
+  ==
+  - fai1 (per 《廣韻》許歸切)
+  ==
 F
   ==
   - (F1.27 ::[徽]::) 美也
@@ -161,6 +165,10 @@ A
   ==
   - 㩣
   - 挥 (Mainland simplified)
+  ==
+T
+  ==
+  - fai1 (per 《廣韻》許歸切)
   ==
 F
   ==
@@ -251,6 +259,10 @@ A
   ==
   - 㧑 (Mainland simplified)
   ==
+T
+  ==
+  - fai1 (per 《廣韻》許爲切)
+  ==
 F
   ==
   - (F1.27 撝) 指也又發撝
@@ -294,6 +306,10 @@ U
 A
   ==
   - 晖 (Mainland simplified)
+  ==
+T
+  ==
+  - fai1 (per 《廣韻》許歸切)
   ==
 F
   ==
@@ -354,6 +370,10 @@ R
   ⽬ + 8
 U
   U+7762
+T
+  ==
+  - fai1 (per 《廣韻》許規切 and 許維切)
+  ==
 V
   ==
   - zeoi1 (per Williams)
@@ -395,6 +415,10 @@ A
   ==
   - 翚 (Mainland simplified)
   ==
+T
+  ==
+  - fai1 (per 《廣韻》許歸切)
+  ==
 F
   ==
   - (F1.27 翬) 雉也
@@ -434,6 +458,10 @@ A
   - 灳
   - $煇1
   - 辉 (Mainland simplified)
+  ==
+T
+  ==
+  - fai1 (per 《廣韻》許歸切)
   ==
 F
   ==
@@ -504,6 +532,10 @@ A
   - 墯
   - $隓1
   ==
+T
+  ==
+  - fai1 (per 《廣韻》許規切)
+  ==
 F
   ==
   - (F1.27 隳) 敗也
@@ -563,6 +595,10 @@ H
 A
   ==
   - 戲
+  ==
+T
+  ==
+  - fai1 (per 《廣韻》許爲切)
   ==
 F
   ==
@@ -684,6 +720,10 @@ A
   ==
   - 废 (Mainland simplified)
   ==
+T
+  ==
+  - fai3 (per ::《廣韻》方[肺]切::)
+  ==
 V
   ==
   - fai3-2 (rising second in vernacular 廢廢地)
@@ -740,6 +780,10 @@ R
   ⽔ + 5
 U
   U+6CB8
+T
+  ==
+  - fai3 (per 《廣韻》方味切)
+  ==
 V
   ==
   - fat1 (per 《集韻》分物切 for "spring-bubbling" sense)
@@ -819,6 +863,10 @@ U
 A
   ==
   - $痱3
+  ==
+T
+  ==
+  - fai3 (per 《廣韻》方味切)
   ==
 V
   ==
@@ -909,6 +957,10 @@ R
   ⾁ + 4
 U
   U+80BA
+T
+  ==
+  - fai3 (per ::《廣韻》[芳]廢切::)
+  ==
 F
   ==
   - (F1.32 肺) 肺肝
@@ -947,6 +999,10 @@ U
 A
   ==
   - $茀3
+  ==
+T
+  ==
+  - fai3 (per 《廣韻》方味切 for "small" sense)
   ==
 V
   ==
@@ -1010,6 +1066,10 @@ U
 A
   ==
   - 费 (Mainland simplified)
+  ==
+T
+  ==
+  - fai3 (per 《廣韻》芳未切)
   ==
 F
   ==
@@ -1106,6 +1166,10 @@ R
   ⼝ + 4
 U
   U+5420
+T
+  ==
+  - fai6 (per 《廣韻》符廢切)
+  ==
 F
   ==
   - (F1.34 吠) 犬聲
@@ -1230,6 +1294,10 @@ U
 A
   ==
   - 费 (Mainland simplified)
+  ==
+T
+  ==
+  - fai6 (per ::《廣韻》扶[沸]切:: for surname sense and Kangxi 符味反 for "general-use" sense)
   ==
 V
   ==
