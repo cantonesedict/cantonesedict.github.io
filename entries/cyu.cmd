@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cyu
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -118,6 +118,10 @@ A
   - $処2
   - 䖏
   - 处 (Mainland simplified)
+  ==
+T
+  ==
+  - cyu2 (per 《廣韻》昌與切)
   ==
 V
   ==
@@ -257,6 +261,10 @@ A
   - $処3
   - 䖏
   - 处 (Mainland simplified)
+  ==
+T
+  ==
+  - cyu3 (per 《廣韻》昌據切)
   ==
 V
   ==
@@ -536,6 +544,10 @@ A
   ==
   - 䠧
   ==
+T
+  ==
+  - cyu4 (per 《廣韻》直魚切)
+  ==
 V
   ==
   - ceoi4 (uncommon)
@@ -644,6 +656,10 @@ A
   - $竚5
   - 伫 (Mainland simplified)
   ==
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
+  ==
 F
   ==
   - (F1.47 佇) 立也
@@ -687,6 +703,8 @@ A
   ==
   - 储 (Mainland simplified)
   ==
+T
+  [[None; cyu5 is common]]
 V
   ==
   - cyu4 (per 《廣韻》直魚切)
@@ -743,6 +761,10 @@ A
   ==
   - $著5
   ==
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
+  ==
 V
   ==
   - cyu4 (alternative per 《廣韻》直魚切)
@@ -787,6 +809,10 @@ R
   ⽊ + 4
 U
   U+6775
+T
+  ==
+  - cyu5 (per Fan Wan)
+  ==
 V
   ==
   - cyu2 (per 《廣韻》昌與切)
@@ -832,6 +858,10 @@ A
   ==
   - 䇡
   ==
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
+  ==
 F
   ==
   - (F1.47 杼) ::杼[柚機]之緯也::
@@ -869,6 +899,10 @@ R
   ⽊ + 5
 U
   U+67F1
+T
+  ==
+  - cyu5 (per 《廣韻》直主切)
+  ==
 F
   ==
   - (F1.47 柱) 屋之棟也
@@ -925,6 +959,10 @@ H
 A
   ==
   - 柠
+  ==
+T
+  ==
+  - cyu5 (per Williams)
   ==
 V
   ==
@@ -988,6 +1026,10 @@ A
   - $苧5
   - 纻 (Mainland simplified)
   ==
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
+  ==
 F
   ==
   - (F1.47 紵) ::[絲]屬::
@@ -1028,6 +1070,10 @@ R
   ⽺ + 5
 U
   U+7F9C
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
+  ==
 F
   ==
   - (F1.47 羜) 未成羊也
@@ -1060,7 +1106,12 @@ U
   U+82E7
 A
   ==
+  - 芧
   - 苎 (Mainland simplified)
+  ==
+T
+  ==
+  - cyu5 (per 《廣韻》直吕切)
   ==
 F
   ==
@@ -1145,9 +1196,13 @@ A
   - $宁5
   - 贮 (Mainland simplified)
   ==
+T
+  ==
+  - cyu5 (per Fan Wan)
+  ==
 V
   ==
-  - zyu2 (per 《廣韻》丁吕切)
+  - zyu2 (per 《廣韻》丁吕切 reconstructed with initial 知)
   ==
 F
   ==
