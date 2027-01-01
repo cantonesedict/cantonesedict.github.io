@@ -5,8 +5,8 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fang
-* %date-modified --> 2026-04-04
-* %copyright-prior-years -->
+* %date-modified --> 2027-01-02
+* %copyright-prior-years --> 2026--
 
 %%%
 
@@ -59,6 +59,10 @@ R
   ⼿ + 9
 U
   U+63C8
+T
+  ==
+  - fang4 (per 《集韻》乎萌切)
+  ==
 V
   ==
   - fang6 (vernacular alternative)
@@ -99,6 +103,8 @@ R
   ⾔ + 2
 U
   U+8A07
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
