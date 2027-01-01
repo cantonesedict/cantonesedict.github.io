@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cong
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -73,6 +73,10 @@ A
   - 仺
   - $蒼1 (in 倉皇 spelt 蒼黃)
   - 仓 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per 《廣韻》七岡切)
   ==
 V
   ==
@@ -167,9 +171,13 @@ A
   - 戧
   - 创 (Mainland simplified)
   ==
+T
+  ==
+  - cong1 (per 《廣韻》初良切)
+  ==
 V
   ==
-  - cong3 (common)
+  - cong3 (alternative per Kangxi 初亮切, common)
   ==
 F
   [[Not present]]
@@ -192,8 +200,8 @@ W
 C
   ==
   - Whilst the classical reading for the "wound" sense is level-tone _(1)ch(')ong_ (cong1),
-    the common reading departing-tone _ch(')ong(3)_ (cong3) is not unattested;
-    Kangxi has ::又《唐韻》初亮切瘡去聲始也造也[...]又傷也《前漢匈奴傳》人民創艾戰鬭::.
+    Kangxi allows the common departing-tone reading _ch(')ong(3)_ (cong3) as an alternative,
+    giving ::又《唐韻》初亮切瘡去聲始也造也[...]又傷也《前漢匈奴傳》人民創艾戰鬭::.
   ==
 L
   ====
@@ -218,6 +226,10 @@ U
 A
   ==
   - 沧 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per 《廣韻》七岡切)
   ==
 F
   ==
@@ -252,6 +264,10 @@ A
   ==
   - 玱 (Mainland simplified)
   ==
+T
+  ==
+  - cong1 (per 《集韻》千剛切)
+  ==
 F
   ==
   - (F1.95 瑲) 玉名
@@ -281,6 +297,10 @@ A
   ==
   - $創1
   - 疮 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per 《廣韻》初良切)
   ==
 F
   ==
@@ -341,6 +361,10 @@ A
   ==
   - 舱 (Mainland simplified)
   ==
+T
+  ==
+  - cong1 (per Williams)
+  ==
 F
   [[Not present]]
 W
@@ -392,6 +416,10 @@ A
   ==
   - $倉1
   - 苍 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per 《廣韻》七岡切)
   ==
 F
   ==
@@ -449,6 +477,10 @@ R
   ⾒ + 11
 U
   U+468E
+T
+  ==
+  - cong1 (per 《廣韻》丑江切)
+  ==
 F
   [[Not present]]
 W
@@ -480,6 +512,10 @@ A
   ==
   - 鯧
   - 䲝 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per Fan Wan)
   ==
 F
   ==
@@ -533,6 +569,10 @@ A
   ==
   - $倉1
   - 鸧 (Mainland simplified)
+  ==
+T
+  ==
+  - cong1 (per 《廣韻》七岡切)
   ==
 F
   ==
@@ -629,6 +669,10 @@ A
   - $厰2
   - 厂 (Mainland simplified)
   ==
+T
+  ==
+  - cong2 (per 《廣韻》昌兩切)
+  ==
 F
   ==
   - (F1.98 ::[厰]::) 屋無壁
@@ -681,6 +725,10 @@ A
   - ${𢠵=⿰忄敞}2
   - 戃
   ==
+T
+  ==
+  - cong2 (per 《廣韻》昌兩切 for {𢠵=⿰忄敞})
+  ==
 V
   ==
   - tong2 (alternative per 《集韻》坦㓪切)
@@ -716,6 +764,10 @@ U
 A
   ==
   - 怆 (Mainland simplified)
+  ==
+T
+  ==
+  - cong2 (per 《廣韻》初兩切)
   ==
 F
   ==
@@ -773,6 +825,10 @@ A
   ==
   - 㫤
   ==
+T
+  ==
+  - cong2 (per Kangxi 丑兩切)
+  ==
 F
   ==
   - (F1.98 昶) 日長也明也通也舒也
@@ -805,6 +861,10 @@ U
 A
   ==
   - 闯 (Mainland simplified)
+  ==
+T
+  ==
+  - cong2 (per Fan Wan)
   ==
 V
   ==
@@ -892,6 +952,10 @@ A
   - 剙
   - 创 (Mainland simplified)
   ==
+T
+  ==
+  - cong3 (per 《廣韻》初亮切)
+  ==
 F
   ==
   - (F1.100 創) 創造創始又懲創儆也
@@ -958,6 +1022,10 @@ A
   ==
   - 怆 (Mainland simplified)
   ==
+T
+  ==
+  - cong3 (per 《廣韻》初亮切)
+  ==
 V
   ==
   - cong2 (per Fan Wan)
@@ -1015,6 +1083,10 @@ R
   ⼱ + 12
 U
   U+5E62
+T
+  ==
+  - cong4 (per 《廣韻》宅江切)
+  ==
 F
   [[Not present]]
 W
@@ -1070,6 +1142,10 @@ A
   ==
   - $床4
   - 爿
+  ==
+T
+  ==
+  - cong4 (per 《廣韻》士莊切)
   ==
 F
   ==
@@ -1158,6 +1234,10 @@ A
   ==
   - 匨
   - $臧4
+  ==
+T
+  ==
+  - cong4 (per 《廣韻》昨郎切)
   ==
 F
   ==
