@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caa
-* %date-modified --> 2026-12-30
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -157,7 +157,7 @@ T
   ==
 V
   ==
-  - caa3 (per 《字彙補》丑亞切)
+  - caa3 (per Kangxi 丑亞切)
   ==
 F
   [[Not present]]
@@ -669,7 +669,7 @@ T
   ==
 V
   ==
-  - caa1 (per 《字彙》初加切)
+  - caa1 (per Kangxi 初加切)
   ==
 F
   ==

@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zi
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -2086,7 +2086,7 @@ A
   ==
 V
   ==
-  - zat1 (per 《五音集韻》之日切)
+  - zat1 (alternative per Kangxi 之日切)
   ==
 F
   ==
@@ -2156,7 +2156,7 @@ C
     for 只 is classical speech-assist.
   - Williams' 只好噉啫: Corrected _(2)ch(e/)_ (ze2) to _ch(e/)(3)_ (ze3).
   - In classical terms, the reading _chat(7)_ (zat1) for 只 is vulgar.
-    《五音集韻》 has the reading 之日切, with the note 本之爾切本無質音今讀若質俗所音増.
+    Kangxi gives 《五音集韻》之日切音質本之爾切本無質音今讀若質俗所音増.
   - In modern terms, the reading _chat(7)_ (zat1) is obsolete.
   ==
 L

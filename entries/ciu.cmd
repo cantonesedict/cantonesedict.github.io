@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ciu
-* %date-modified --> 2026-12-14
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -1098,7 +1098,7 @@ U
   U+77A7
 T
   ==
-  - ciu4 (per 《字彙》慈消切)
+  - ciu4 (per Kangxi 慈消切)
   ==
 F
   [[Not present]]

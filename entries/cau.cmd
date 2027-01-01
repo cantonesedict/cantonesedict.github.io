@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cau
-* %date-modified --> 2026-12-31
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -448,8 +448,8 @@ T
   ==
 V
   ==
-  - cau5 (per 《玉篇》慈糾切)
-  - ziu2 (per 《玉篇》子了切)
+  - cau5 (per Kangxi 慈糾切)
+  - ziu2 (per Kangxi 子了切)
   ==
 F
   [[Not present]]
@@ -1687,7 +1687,7 @@ U
   U+60C6
 T
   ==
-  - cau4 (per 《字彙補》陳留切)
+  - cau4 (per Kangxi 陳留切)
   ==
 V
   ==

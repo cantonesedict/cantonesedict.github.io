@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> ci
-* %date-modified --> 2026-12-31
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -2625,7 +2625,7 @@ T
   ==
 V
   ==
-  - ci1 (per common parsing of 音疵)
+  - ci1 (per common reading of Kangxi 音疵)
   - ci4 (per 《廣韻》疾移切)
   - zi6 (per 《廣韻》疾智切)
   ==
