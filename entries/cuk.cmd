@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cuk
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -81,6 +81,10 @@ A
   ==
   - $趣1 (for "urge" sense)
   ==
+T
+  ==
+  - cuk1 (per 《廣韻》七玉切)
+  ==
 F
   [[Not present]]
 W
@@ -109,6 +113,10 @@ R
   ⼼ + 10
 U
   U+6149
+T
+  ==
+  - cuk1 (per 《集韻》勑六切 for 慉 misprinted ⿰巾畜)
+  ==
 V
   ==
   - huk1 (per 《廣韻》許竹切)
@@ -158,6 +166,10 @@ R
   ⼿ + 10
 U
   U+6410
+T
+  ==
+  - cuk1 (per 《集韻》勑六切)
+  ==
 F
   ==
   - (F1.64 搐) 宰制也
@@ -179,6 +191,10 @@ R
   ⽊ + 3
 U
   U+675F
+T
+  ==
+  - cuk1 (per 《廣韻》書玉切)
+  ==
 F
   ==
   - (F1.64 ::[束]::) ::[束]縛約[束]又[束]脩[束]帶::
@@ -233,6 +249,10 @@ U
 A
   ==
   - ${𣙙=⿰木敕}1
+  ==
+T
+  ==
+  - cuk1 (per 《廣韻》桑谷切)
   ==
 F
   ==
@@ -293,6 +313,10 @@ R
   ⽥ + 5
 U
   U+755C
+T
+  ==
+  - cuk1 (per ::《廣韻》丑六[...]切::)
+  ==
 F
   ==
   - (F1.64 畜) 畜養
@@ -383,6 +407,10 @@ U
 H
   May appear with components as the right component of 値 or 值 (assumed here),
   depending on the font.
+T
+  ==
+  - cuk1 (per 《廣韻》初六切 and 丑六切)
+  ==
 F
   ==
   - (F1.64 矗) 聳上也高起也又直也齊也
@@ -409,6 +437,10 @@ U
 A
   ==
   - $蔟1 (for "collect" sense)
+  ==
+T
+  ==
+  - cuk1 (per 《廣韻》千木切)
   ==
 V
   ==
@@ -462,6 +494,10 @@ A
   ==
   - ${𫂙=⿱𥫗敕}1
   ==
+T
+  ==
+  - cuk1 (per 《集韻》蘇谷切 for {𫂙=⿱𥫗敕})
+  ==
 F
   [[Not present]]
 W
@@ -513,6 +549,10 @@ A
   - $畜1
   - 稸
   ==
+T
+  ==
+  - cuk1 (per 《廣韻》丑六切)
+  ==
 F
   ==
   - (F1.64 蓄) 積也藏也
@@ -555,6 +595,10 @@ R
   ⾋ + 11
 U
   U+850C
+T
+  ==
+  - cuk1 (per 《廣韻》桑谷切)
+  ==
 F
   ==
   - (F1.64 蔌) 果名
@@ -598,6 +642,10 @@ R
   ⾋ + 11
 U
   U+851F
+T
+  ==
+  - cuk1 (per 《廣韻》千木切)
+  ==
 V
   ==
   - zuk6 (per Fan Wan)
@@ -644,6 +692,10 @@ R
   ⾓ + 7
 U
   U+89EB
+T
+  ==
+  - cuk1 (per 《集韻》蘇谷切)
+  ==
 F
   ==
   - (F1.65 ::[觫]::) ::觳[觫]恐懼貌::
@@ -725,6 +777,10 @@ A
   - 踧
   - $顣1
   ==
+T
+  ==
+  - cuk1 (per Fan Wan)
+  ==
 V
   ==
   - cik1 (per 《集韻》倉厯切 for "contracted" sense)
@@ -785,6 +841,10 @@ A
   - $蹙1
   - 蹵
   ==
+T
+  ==
+  - cuk1 (per 《廣韻》七宿切)
+  ==
 V
   ==
   - zuk1 (alternative per 《廣韻》子六切)
@@ -831,6 +891,10 @@ U
 A
   ==
   - $遬1
+  ==
+T
+  ==
+  - cuk1 (per 《廣韻》桑谷切)
   ==
 F
   ==
@@ -883,6 +947,10 @@ R
   ⾡ + 11
 U
   U+906C
+T
+  ==
+  - cuk1 (per 《廣韻》桑谷切)
+  ==
 F
   ==
   - (F1.65 遬) 齊遬
@@ -951,6 +1019,10 @@ H
 A
   ==
   - {𫗧=⿰饣束} (Mainland simplified)
+  ==
+T
+  ==
+  - cuk1 (per 《廣韻》桑谷切)
   ==
 F
   ==
