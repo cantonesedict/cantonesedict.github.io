@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cung
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -92,6 +92,10 @@ H
 A
   ==
   - {𠑽=⿱亠兄}
+  ==
+T
+  ==
+  - cung1 (per 《廣韻》昌終切)
   ==
 F
   ==
@@ -186,6 +190,10 @@ A
   - $怱1
   - $悤1
   ==
+T
+  ==
+  - cung1 (per 《廣韻》倉紅切 for 怱 and 忩)
+  ==
 F
   ==
   - (F1.58 ::[怱]::) ::[怱]忙急遽也::
@@ -217,6 +225,10 @@ R
   ⼼ + 4
 U
   U+5FE1
+T
+  ==
+  - cung1 (per 《廣韻》敕中切)
+  ==
 F
   [[Not present]]
 W
@@ -277,6 +289,10 @@ U
 H
   May appear with 𠫓 having 3~strokes (+5) or 4~strokes (+6 assumed here),
   depending on the font.
+T
+  ==
+  - cung1 (per 《廣韻》昌終切)
+  ==
 F
   ==
   - (F1.58 㤝) 心動貌
@@ -327,6 +343,10 @@ A
   ==
   - 偅
   ==
+T
+  ==
+  - cung1 (per 《廣韻》尺容切)
+  ==
 F
   ==
   - (F1.58 憧) 意不定也
@@ -362,6 +382,10 @@ U
 A
   ==
   - 枞 (Mainland simplified)
+  ==
+T
+  ==
+  - cung1 (per 《廣韻》七恭切)
   ==
 V
   ==
@@ -413,6 +437,10 @@ A
   ==
   - $冲1
   - $翀1 (for "soar" sense)
+  ==
+T
+  ==
+  - cung1 (per Fan Wan)
   ==
 V
   ==
@@ -483,6 +511,8 @@ R
   ⽔ + 7
 U
   U+6D8C
+T
+  [[Not applicable]]
 F
   ==
   - (F1.58 涌) ::涌[{𣽸=⿰氵窖}]小海者也::
@@ -549,6 +579,10 @@ A
   ==
   - ${𤧚=⿰𤣩怱}1
   ==
+T
+  ==
+  - cung1 (per 《廣韻》倉紅切 for {𤧚=⿰𤣩怱})
+  ==
 F
   ==
   - (F1.58 ::[{𤧚=⿰𤣩怱}]::) 石似玉
@@ -577,6 +611,10 @@ A
   ==
   - $冲1
   - $沖1
+  ==
+T
+  ==
+  - cung1 (per 《廣韻》敕中切)
   ==
 V
   ==
@@ -618,6 +656,10 @@ R
   ⽹ + 12
 U
   U+7F7F
+T
+  ==
+  - cung1 (per 《廣韻》尺容切)
+  ==
 V
   ==
   - tung4 (alternative per 《廣韻》徒紅切)
@@ -658,6 +700,10 @@ R
   ⽻ + 4
 U
   U+7FC0
+T
+  ==
+  - cung1 (per 《集韻》敕中切)
+  ==
 V
   ==
   - cung4 (per 《廣韻》直弓切)
@@ -680,11 +726,6 @@ W
     [[Alternative form of 沖 (for the "soar" sense). See $沖cung1.]]
     --
   ====
-C
-  ==
-  - The reading _(1)ch(')ung_ (cung1) is not unattested;
-    《集韻》 has the reading 敕中切, explained 上飛也.
-  ==
 $$
 
 ### 聦1 | _(1)Ts(')ung_ [[cung1]]
@@ -729,6 +770,10 @@ A
   - 聡
   - $聦1
   - 聪
+  ==
+T
+  ==
+  - cung1 (per 《廣韻》倉紅切 for 聦)
   ==
 F
   ==
@@ -807,6 +852,10 @@ A
   - 䓗
   - $葱1
   ==
+T
+  ==
+  - cung1 (per 《廣韻》倉紅切 for 葱)
+  ==
 F
   [[Not present]]
 W
@@ -867,6 +916,10 @@ U
 A
   ==
   - 冲 (Mainland simplified)
+  ==
+T
+  ==
+  - cung1 (per 《廣韻》尺容切)
   ==
 V
   ==
@@ -933,6 +986,10 @@ R
   ⾐ + 4
 U
   U+8877
+T
+  ==
+  - cung1 (per Fan Wan)
+  ==
 V
   ==
   - zung1 (per 《廣韻》陟弓切)
@@ -1020,6 +1077,10 @@ A
   - $騘1
   - 骢 (Mainland simplified)
   ==
+T
+  ==
+  - cung1 (per 《廣韻》倉紅切 for 騘)
+  ==
 F
   ==
   - (F1.58 ::[騘]::) ::[鐵]色馬::
@@ -1063,6 +1124,10 @@ U
 A
   ==
   - $塚2 (for "mound" sense)
+  ==
+T
+  ==
+  - cung2 (per Fan Wan 冢 misprinted as 冡)
   ==
 V
   ==
@@ -1120,6 +1185,10 @@ A
   ==
   - 冢 (Mainland simplified)
   ==
+T
+  ==
+  - cung2 (per Fan Wan 塚 misprinted as 塜)
+  ==
 V
   ==
   - zung2 (per 《廣韻》知隴切)
@@ -1170,6 +1239,10 @@ A
   - {𠖥=⿱冖龍}
   - 龍
   - 宠 (Mainland simplified)
+  ==
+T
+  ==
+  - cung2 (per 《廣韻》丑隴切)
   ==
 F
   ==
@@ -1241,6 +1314,10 @@ U
 H
   May appear with 𠫓 having 3~strokes (+5) or 4~strokes (+6 assumed here),
   depending on the font.
+T
+  ==
+  - cung3 (per Kangxi 音銃)
+  ==
 F
   [[Not present]]
 W
@@ -1279,6 +1356,10 @@ H
 A
   ==
   - 铳 (Mainland simplified)
+  ==
+T
+  ==
+  - cung3 (per 《廣韻》充仲切)
   ==
 F
   ==
@@ -1343,6 +1424,10 @@ A
   - 藂
   - 丛 (Mainland simplified)
   ==
+T
+  ==
+  - cung4 (per 《廣韻》徂紅切)
+  ==
 F
   ==
   - (F1.60 叢) 聚也又林木茂盛也
@@ -1395,6 +1480,10 @@ A
   ==
   - 从
   - 従
+  ==
+T
+  ==
+  - cung4 (per 《廣韻》疾容切)
   ==
 F
   ==
@@ -1486,6 +1575,10 @@ R
   ⼼ + 8
 U
   U+60B0
+T
+  ==
+  - cung4 (per 《廣韻》藏宗切)
+  ==
 V
   ==
   - zung1 (per Fan Wan)
@@ -1531,6 +1624,10 @@ A
   - 柗
   - 梥
   - 㮤
+  ==
+T
+  ==
+  - cung4 (per 《廣韻》祥容切)
   ==
 F
   ==
@@ -1659,9 +1756,13 @@ A
   ==
   - $潨4
   ==
+T
+  ==
+  - cung4 (per 《廣韻》徂紅切 and 藏宗切 for 潨)
+  ==
 V
   ==
-  - zung1 (alternative per 《廣韻》職戎切)
+  - zung1 (alternative per 《廣韻》職戎切 for 潨)
   ==
 F
   ==
@@ -1724,9 +1825,13 @@ A
   ==
   - $蟲4
   ==
+T
+  ==
+  - cung4 (per 《廣韻》直弓切)
+  ==
 V
   ==
-  - tung4 (per 《廣韻》徒冬切)
+  - tung4 (alternative per 《廣韻》徒冬切)
   ==
 F
   [[Not present]]
@@ -1756,6 +1861,10 @@ R
   ⽟ + 8
 U
   U+742E
+T
+  ==
+  - cung4 (per 《廣韻》藏宗切)
+  ==
 V
   ==
   - zung1 (per Fan Wan)
@@ -1785,6 +1894,10 @@ R
   ⽲ + 4
 U
   U+79CD
+T
+  ==
+  - cung4 (per 《廣韻》直弓切)
+  ==
 F
   ==
   - (F1.58 种 _(1)Ch(')ung_ (cung1)) 稚也又姓
@@ -1887,6 +2000,10 @@ A
   ==
   - $虫4
   ==
+T
+  ==
+  - cung4 (per 《廣韻》直弓切)
+  ==
 V
   ==
   - cung4-2 (vernacular rising-tone noun in 蠶蟲)
@@ -1936,6 +2053,10 @@ R
   ⾥ + 2
 U
   U+91CD
+T
+  ==
+  - cung4 (per 《廣韻》直容切)
+  ==
 F
   ==
   - (F1.60 重) ::復也[叠]也::
@@ -2003,6 +2124,10 @@ R
   ⾥ + 2
 U
   U+91CD
+T
+  ==
+  - cung5 (per 《廣韻》直隴切)
+  ==
 V
   ==
   - cung5-2 (rising second in vernacular 重重地)

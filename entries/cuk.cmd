@@ -115,7 +115,7 @@ U
   U+6149
 T
   ==
-  - cuk1 (per 《集韻》勑六切 for 慉 misprinted ⿰巾畜)
+  - cuk1 (per 《集韻》勑六切 for 慉 misprinted as ⿰巾畜)
   ==
 V
   ==
