@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faa
-* %date-modified --> 2026-12-14
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -58,6 +58,10 @@ U
 A
   ==
   - $華1
+  ==
+T
+  ==
+  - faa1 (per 《廣韻》呼瓜切)
   ==
 F
   ==
@@ -238,6 +242,10 @@ R
   ⼔ + 2
 U
   U+5316
+T
+  ==
+  - faa3 (per 《廣韻》呼霸切)
+  ==
 F
   ==
   - (F2.76 化) ::變化王化[敎]化::
