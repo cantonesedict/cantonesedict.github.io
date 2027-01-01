@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> coi
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -56,6 +56,8 @@ R
   ⼝ + 8
 U
   U+554B
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -127,6 +129,10 @@ A
   ==
   - $采2
   ==
+T
+  ==
+  - coi2 (per 《廣韻》倉宰切)
+  ==
 F
   ==
   - (F2.45 寀) 寮寀
@@ -161,6 +167,10 @@ U
 A
   ==
   - $采2
+  ==
+T
+  ==
+  - coi2 (per 《廣韻》倉宰切)
   ==
 F
   ==
@@ -252,6 +262,10 @@ A
   ==
   - $采2
   ==
+T
+  ==
+  - coi2 (per 《廣韻》倉宰切)
+  ==
 F
   ==
   - (F2.44 採) 取也
@@ -292,6 +306,10 @@ R
   ⽊ + 8
 U
   U+68CC
+T
+  ==
+  - coi2 (per 《集韻》此宰切)
+  ==
 V
   ==
   - coi3 (per 《廣韻》倉代切)
@@ -308,11 +326,6 @@ W
       like that of the chestnut or locust.
     ==
   ====
-C
-  ==
-  - The reading _(2)ts(')oi_ (coi2) is not unattested;
-    《集韻》 has the reading 此宰切, explained 木也 with example 漢書唐虞棌椽.
-  ==
 $$
 
 ### 睬2 | _(2)Ts(')oi_ [[coi2]]
@@ -326,6 +339,10 @@ A
   ==
   - 倸
   - $採2
+  ==
+T
+  ==
+  - coi2 (per Kangxi 此宰切)
   ==
 F
   [[Not present]]
@@ -354,6 +371,10 @@ U
 A
   ==
   - $彩2
+  ==
+T
+  ==
+  - coi2 (per 《廣韻》倉宰切)
   ==
 F
   ==
@@ -397,6 +418,10 @@ R
   ⾤ + 1
 U
   U+91C7
+T
+  ==
+  - coi2 (per 《廣韻》倉宰切)
+  ==
 F
   ==
   - (F2.44 采) 文采又采取
@@ -465,6 +490,10 @@ A
   ==
   - $采3
   ==
+T
+  ==
+  - coi3 (per 《廣韻》倉代切)
+  ==
 V
   ==
   - coi2 (per 《集韻》此宰切 for "mound" sense and alternative per Kangxi 倉宰切 for "fief" sense spelt 采)
@@ -510,6 +539,10 @@ R
   ⼟ + 10
 U
   U+585E
+T
+  ==
+  - coi3 (per 《廣韻》先代切)
+  ==
 F
   ==
   - (F2.45 塞 _Soi(3)_ (soi3)) 邊界也
@@ -550,6 +583,10 @@ U
 A
   ==
   - $采3
+  ==
+T
+  ==
+  - coi3 (per 《廣韻》倉代切)
   ==
 F
   ==
@@ -640,6 +677,10 @@ R
   ⾋ + 11
 U
   U+8521
+T
+  ==
+  - coi3 (per 《廣韻》倉大切)
+  ==
 V
   ==
   - saat3 (per 《集韻》桑割切 for "banish" and "kill" senses)
@@ -683,6 +724,10 @@ U
 A
   ==
   - 赛 (Mainland simplified)
+  ==
+T
+  ==
+  - coi3 (per 《廣韻》先代切)
   ==
 F
   ==
@@ -765,6 +810,10 @@ A
   ==
   - $材4
   - $財4
+  ==
+T
+  ==
+  - coi4 (per 《廣韻》昨哉切)
   ==
 V
   ==
@@ -851,6 +900,10 @@ A
   - $才4
   - $財4
   ==
+T
+  ==
+  - coi4 (per 《廣韻》昨哉切)
+  ==
 F
   ==
   - (F2.44 材) 人之可用者曰賢材木之可用者曰材料
@@ -911,6 +964,10 @@ A
   - $裁4
   - $財4
   ==
+T
+  ==
+  - coi4 (per 《廣韻》昨哉切)
+  ==
 F
   ==
   - (F2.44 纔) ::暫也[僅]也又剛纔方纔::
@@ -959,6 +1016,10 @@ A
   ==
   - $才4
   - $財4
+  ==
+T
+  ==
+  - coi4 (per 《廣韻》昨哉切)
   ==
 F
   ==
@@ -1022,6 +1083,10 @@ U
 A
   ==
   - 财 (Mainland simplified)
+  ==
+T
+  ==
+  - coi4 (per 《廣韻》昨哉切)
   ==
 F
   ==
