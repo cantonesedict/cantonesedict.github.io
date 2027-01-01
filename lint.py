@@ -1096,6 +1096,11 @@ CHARACTER_ENTRY_ALTERNATIVE_FORM_ITEM_PATTERN = re.compile(
 CHARACTER_ENTRY_ALTERNATIVE_FORM_CHARACTER_OR_LINK_GROUP = 'character_or_link'
 CHARACTER_ENTRY_ALTERNATIVE_FORM_QUALIFIER_GROUP = 'qualifier'
 
+CHARACTER_ENTRY_ETYMOLOGICAL_EQUIVALENTS_PATTERN = re.compile(
+    pattern=r'\(etymologically same as (?P<link>\S+)\)',
+)
+CHARACTER_ENTRY_ETYMOLOGICAL_EQUIVALENT_LINK_GROUP = 'link'
+
 CHARACTER_ENTRY_READING_VARIATION_ITEM_PATTERN = re.compile(
     pattern=r'^ [ ]+ - [ ] (?P<raw_jyutping> \S+ )',
     flags=re.MULTILINE | re.VERBOSE,
@@ -2883,6 +2888,7 @@ class CharacterEntry:
         e_content = content_from_key.get('E')
         alternative_forms = CharacterEntry.extract_alternative_forms(content_from_key.get('A'), jyutping)
         reading_attestations = CharacterEntry.extract_reading_variations(t_content)
+        etymological_equivalents = CharacterEntry.extract_etymological_equivalents(t_content, jyutping)
         reading_variations = CharacterEntry.extract_reading_variations(content_from_key.get('V'))
         williams_locators = CharacterEntry.extract_williams_locators(w_content)
         literary_renderings = CharacterEntry.extract_literary_renderings(l_content, character, page_heading_jyutping)
@@ -2927,6 +2933,7 @@ class CharacterEntry:
         self.w_content = w_content
         self.p_content = p_content
         self.alternative_forms = alternative_forms
+        self.etymological_equivalents = etymological_equivalents
         self.reading_variations = reading_variations
         self.williams_locators = williams_locators
         self.literary_renderings = literary_renderings
@@ -3419,6 +3426,19 @@ class CharacterEntry:
             if (
                 character_or_link := match.group(CHARACTER_ENTRY_ALTERNATIVE_FORM_CHARACTER_OR_LINK_GROUP),
                 qualifier := match.group(CHARACTER_ENTRY_ALTERNATIVE_FORM_QUALIFIER_GROUP),
+            )
+        ]
+
+    @staticmethod
+    def extract_etymological_equivalents(content: Optional[str], jyutping: str) -> Optional[list['AlternativeForm']]:
+        if content is None:
+            return None
+
+        return [
+            AlternativeForm(link, jyutping, qualifier='')
+            for match in CHARACTER_ENTRY_ETYMOLOGICAL_EQUIVALENTS_PATTERN.finditer(string=content)
+            if (
+                link := match.group(CHARACTER_ENTRY_ETYMOLOGICAL_EQUIVALENT_LINK_GROUP)
             )
         ]
 
@@ -4054,6 +4074,7 @@ class Linter:
             Linter.lint_page_entry_see_also_reciprocation(entry_pages)
             Linter.lint_character_entry_invariants(character_entries)
             Linter.lint_character_entry_alternative_form_reciprocation(character_entries)
+            Linter.lint_character_entry_etymological_equivalent_linkage(character_entries)
             Linter.lint_character_entry_reading_variation_reciprocation(character_entries)
             Linter.lint_character_entry_alternative_form_redirect_reciprocation(character_entries)
             Linter.lint_character_entry_reading_variation_redirect_reciprocation(character_entries)
@@ -4466,6 +4487,39 @@ class Linter:
                             f'alternative form `{alternative_form.content}` not linked under `{character_entry}` '
                             f'(suppress with `(Mainland simplified)` if appropriate)'
                         )
+
+    @staticmethod
+    def lint_character_entry_etymological_equivalent_linkage(character_entries: list['CharacterEntry']):
+        character_entry_from_jyutping_from_character = Utilities.collate_first_by_second_by_third(
+            (character_entry, character_entry.jyutping, character_entry.character)
+            for character_entry in character_entries
+        )
+
+        for character_entry in character_entries:
+            character = character_entry.character
+            jyutping = character_entry.jyutping
+
+            if (etymological_equivalents := character_entry.etymological_equivalents) is None:
+                continue
+
+            for alternative_form in etymological_equivalents:
+                other_character = alternative_form.character
+
+                if other_character == character:
+                    raise LintException(
+                        f'self-referential etymological equivalent `{alternative_form.content}` '
+                        f'under `{character_entry}`'
+                    )
+
+                other_jyutping = jyutping[:-1] + alternative_form.linked_tone
+
+                try:
+                    character_entry_from_jyutping_from_character[other_character][other_jyutping]
+                except KeyError:
+                    raise LintException(
+                        f'non-existent target for alternative form link `{alternative_form.content}` '
+                        f'under `{character_entry}`'
+                    )
 
     @staticmethod
     def lint_character_entry_reading_variation_reciprocation(character_entries: list['CharacterEntry']):
