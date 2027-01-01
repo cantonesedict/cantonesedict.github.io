@@ -128,7 +128,7 @@ E
 S
   ==
   - $反faan2
-  - $反faan6
+  - $反faan3
   ==
 $$
 
@@ -790,7 +790,7 @@ L
 S
   ==
   - $反faan1
-  - $反faan6
+  - $反faan3
   ==
 $$
 
@@ -943,6 +943,7 @@ $$
 <## tone-3-characters ##>
 <nav class="sideways characters">
 =={.modern}
+- $反3
 - $氾3
 - $汎3
 - $泛3
@@ -952,6 +953,49 @@ $$
 ==
 </nav>
 <## /tone-3-characters ##>
+
+###+ 反3 | _F(a/)n(3)_ [[faan3]]
+
+$$
+R
+  ⼜ + 2
+U
+  U+53CD
+T
+  ==
+  - faan3 (per 《集韻》方願切)
+  ==
+V
+  ==
+  - baan6 (alternative per 《集韻》部版切)
+  ==
+F
+  [[Not present]]
+W
+  [[Not present]]
+C
+  ==
+  - The relevant example for the sense supplemented below
+    is 威儀反反 from the Classic of Poetry.
+  - For both of the 《集韻》 readings, the explanation 難也 is extremely unsatisfactory.
+  ==
+P
+  ++
+  1. Used in 反反 (solemn, prudent).
+  ++
+L
+  ====
+  * 【反-voiced】 (baenX)
+    ==
+    - (_adjective-like_) solemn, prudent
+    ==
+  ====
+S
+  ==
+  - $反faan1
+  - $反faan2
+  ==
+$$
 
 ### 氾3 | _F(a/)n(3)_ [[faan3]]
 
@@ -2129,7 +2173,6 @@ $$
 <## tone-6-characters ##>
 <nav class="sideways characters">
 =={.modern}
-- $反6
 - ($梵6)
 - ($氾6)
 - ($泛6)
@@ -2141,39 +2184,6 @@ $$
 ==
 </nav>
 <## /tone-6-characters ##>
-
-###+ 反6 | _F(a/)n(6)_ [[faan6]]
-
-$$
-R
-  ⼜ + 2
-U
-  U+53CD
-V
-  ==
-  - faan3 (alternative per 《集韻》方願切)
-  ==
-F
-  [[Not present]]
-W
-  [[Not present]]
-P
-  ++
-  1. Used in 反反 (solemn, prudent).
-  ++
-L
-  ====
-  * 【反-voiced】 (baenX)
-    ==
-    - (_adjective-like_) solemn, prudent
-    ==
-  ====
-S
-  ==
-  - $反faan1
-  - $反faan2
-  ==
-$$
 
 ### 梵6 | _F(a/)n(6)_ [[faan6]]
 
