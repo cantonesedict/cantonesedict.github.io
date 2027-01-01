@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> faak
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-01
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -75,6 +75,8 @@ A
   ==
   - ${𢪎=⿰扌化}3 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
