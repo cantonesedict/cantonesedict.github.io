@@ -1635,7 +1635,7 @@ U
   U+892B
 T
   ==
-  - ci2 (per 《廣韻》敕豸切 for "fringe" sense and 敕里切 for "strip" sense)
+  - ci2 (per 《廣韻》敕里切)
   ==
 V
   ==
@@ -1651,7 +1651,7 @@ W
     ==
     - To take away insignia, to degrade;
     - ``to strip,`` to take off clothes, to denude [[Kangxi: 奪衣也]];
-    - a fringe [[Kangxi: ::衣絮[偏]也::]];
+    - ~~a fringe [[Kangxi: 衣絮編也]];~~
     - _~~(1)ch(')(i/)~~ ``(2)ch(')(i/)`` k(a/)k(8)_
         [[ci2 gaak3 褫革]]
         to dismiss from office;
@@ -1660,6 +1660,11 @@ W
         plush, felt.
     ==
   ====
+C
+  ==
+  - Williams' "a fringe": Here, Williams has been misled by Kangxi 《廣韻》衣絮編也,
+    which is a typo for 衣絮偏也.
+  ==
 L
   ====
   * 【褫】 (drje, drjeX, trhjeX)
