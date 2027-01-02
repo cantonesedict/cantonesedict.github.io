@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> cap
-* %date-modified --> 2026-12-31
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -262,7 +262,7 @@ T
   ==
 V
   ==
-  - zap1 (per 《廣韻》子入切 for spinous-grass sense and Kangxi 子入切 for "piled" sense)
+  - zap1 (per 《廣韻》子入切 for "thatch" sense and Kangxi 子入切 for "piled" sense)
   ==
 F
   ==
@@ -273,8 +273,8 @@ W
   - [[Page~558 #2: 葺(7)]]
     ==
     - To put in order, to repair [[Kangxi: 修補也]];
-    - to cover, to thatch [[Kangxi: 覆也, 苫也]];
-    - a spinous grass [[Kangxi: 茨也]];
+    - to cover [[Kangxi: 覆也, 苫也]], to thatch [[Kangxi: 茨也]];
+    - ~~a spinous grass;~~
     - _(1)sau ts(')ap(7)_
         [[sau1 cap1 修葺]]
         to refit, as a house;
