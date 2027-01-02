@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fok
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -63,6 +63,10 @@ R
   ⼿ + 16
 U
   U+6509
+T
+  ==
+  - fok3 (per 《廣韻》虚郭切)
+  ==
 F
   ==
   - (F1.103 攉) 手反覆也搖手曰揮反手曰攉
@@ -100,6 +104,10 @@ R
   ⼿ + 20
 U
   U+652B
+T
+  ==
+  - fok3 (per Fan Wan)
+  ==
 V
   ==
   - gwok3 (per 《廣韻》居縛切)
@@ -138,6 +146,10 @@ R
   ⽬ + 15
 U
   U+77CD
+T
+  ==
+  - fok3 (per 《廣韻》怳縛切)
+  ==
 V
   ==
   - gwok3 (per 《廣韻》居縛切)
@@ -211,6 +223,10 @@ R
   ⾋ + 16
 U
   U+85FF
+T
+  ==
+  - fok3 (per 《廣韻》虚郭切)
+  ==
 F
   ==
   - (F1.103 藿) 藿香草名
@@ -243,6 +259,10 @@ R
   ⾜ + 20
 U
   U+8EA9
+T
+  ==
+  - fok3 (per Fan Wan)
+  ==
 V
   ==
   - gwok3 (per 《廣韻》居縛切)
@@ -292,6 +312,10 @@ A
   ==
   - 䦆 (Mainland simplified)
   ==
+T
+  ==
+  - fok3 (per Fan Wan)
+  ==
 V
   ==
   - gwok3 (per 《廣韻》居縛切)
@@ -320,6 +344,10 @@ U
 A
   ==
   - 靃
+  ==
+T
+  ==
+  - fok3 (per 《廣韻》虚郭切)
   ==
 F
   ==
