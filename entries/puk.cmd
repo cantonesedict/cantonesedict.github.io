@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> puk
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -53,6 +53,10 @@ R
   ⼈ + 2
 U
   U+4EC6
+T
+  ==
+  - puk1 (per 《集韻》普木切)
+  ==
 V
   ==
   - pok3 (per Williams)
@@ -78,9 +82,6 @@ W
   ====
 C
   ==
-  - The reading _p(')uk(7)_ (puk1) is not unattested;
-    《集韻》 has the reading 普木切, explained 僵也, as an alternative reading
-    of the classical word 仆, to fall prostrate (for which see $仆fu6).
   - Williams' reading _p(')ok(8)_ (pok3) is now obsolete, but is interesting to note,
     as it is an alternative expected reading from 《集韻》普木切.
   - The use of 仆 _p(')uk(7)_ (puk1) in 仆街 (see below)
@@ -88,7 +89,7 @@ C
   ==
 P
   ++
-  1. To fall prostrate.
+  1. To fall prostrate (Kangxi: 偃也僵也).
       ==
       - 仆咗喺度 (puk1 zo2 hai2 dou6): "[He's] fallen forwards."
       ==

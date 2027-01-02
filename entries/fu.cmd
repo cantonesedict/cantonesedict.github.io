@@ -3173,6 +3173,10 @@ R
   ⼤ + 1
 U
   U+592B
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 夫) 發語詞
@@ -3217,6 +3221,10 @@ R
   ⼿ + 4
 U
   U+6276
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 扶) 扶持引也
@@ -3277,6 +3285,10 @@ R
   ⽵ + 5
 U
   U+7B26
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 符) ::[合]也劵也又符節::
@@ -3333,6 +3345,10 @@ R
   ⾋ + 4
 U
   U+8299
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   [[Not present]]
 W
@@ -3379,6 +3395,10 @@ R
   ⾋ + 5
 U
   U+82FB
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 苻) ::草名又[萑]苻::
@@ -3431,6 +3451,10 @@ R
   ⾍ + 4
 U
   U+86A8
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 蚨) 靑蚨蟲名
@@ -3455,6 +3479,10 @@ R
   ⾵ + 4
 U
   U+98AB
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
+  ==
 F
   ==
   - (F2.11 颫) 大風也
@@ -3483,6 +3511,10 @@ A
   ==
   - $鳬4
   - 凫 (Mainland simplified)
+  ==
+T
+  ==
+  - fu4 (per 《廣韻》防無切)
   ==
 F
   ==
@@ -3559,6 +3591,10 @@ A
   ==
   - 媍
   - 妇 (Mainland simplified)
+  ==
+T
+  ==
+  - fu5 (per 《廣韻》房久切)
   ==
 V
   ==
@@ -3672,12 +3708,13 @@ R
   ⼈ + 2
 U
   U+4EC6
+T
+  ==
+  - fu6 (per Fan Wan)
+  ==
 V
   ==
-  - baak6 (per 《廣韻》蒲北切)
-  - fau3 (per 《廣韻》敷救切)
   - fu3 (per 《廣韻》芳遇切 and 敷救切)
-  - pau3 (per 《廣韻》匹候切)
   - puk1 (per 《集韻》普木切)
   ==
 F
@@ -3724,6 +3761,10 @@ U
 A
   ==
   - 仅
+  ==
+T
+  ==
+  - fu6 (per Fan Wan)
   ==
 V
   ==
@@ -3787,6 +3828,10 @@ R
   ⼈ + 10
 U
   U+5085
+T
+  ==
+  - fu6 (per Kangxi 符遇切 for "close", "reach", and "attach" senses, and per Williams for all senses)
+  ==
 V
   ==
   - fu3 (per 《廣韻》方遇切 for "assistant/tutor" and surname senses)
@@ -3870,6 +3915,10 @@ R
   ⽉ + 4
 U
   U+670D
+T
+  ==
+  - fu6 (per 《集韻》扶缶切)
+  ==
 F
   [[Not present]]
 W
@@ -3920,6 +3969,10 @@ R
   ⽗ + 0
 U
   U+7236
+T
+  ==
+  - fu6 (per 《廣韻》扶雨切)
+  ==
 V
   ==
   - fu6-2^ (vernacular rising-tone noun in 師父, 舅父)
@@ -4003,6 +4056,10 @@ A
   - $付6
   - $附6
   ==
+T
+  ==
+  - fu6 (per 《廣韻》符遇切)
+  ==
 F
   ==
   - (F2.17 祔) 合食先祖曰祔食又合葬曰祔
@@ -4042,6 +4099,10 @@ R
   ⾁ + 8
 U
   U+8150
+T
+  ==
+  - fu6 (per 《廣韻》扶雨切)
+  ==
 F
   ==
   - (F2.17 腐) 腐爛又腐腐
@@ -4097,6 +4158,10 @@ A
   - $赴6
   - 讣 (Mainland simplified)
   ==
+T
+  ==
+  - fu6 (per Fan Wan)
+  ==
 V
   ==
   - fu3 (per 《廣韻》芳遇切)
@@ -4140,6 +4205,10 @@ H
 A
   ==
   - 负 (Mainland simplified)
+  ==
+T
+  ==
+  - fu6 (per 《廣韻》房久切)
   ==
 F
   ==
@@ -4214,6 +4283,10 @@ A
   ==
   - 赙 (Mainland simplified)
   ==
+T
+  ==
+  - fu6 (per 《廣韻》符遇切)
+  ==
 F
   ==
   - (F2.17 賻) 以貨財助喪事曰賻
@@ -4243,6 +4316,10 @@ R
   ⾛ + 2
 U
   U+8D74
+T
+  ==
+  - fu6 (per Fan Wan)
+  ==
 V
   ==
   - fu3 (per 《廣韻》芳遇切)
@@ -4328,6 +4405,10 @@ A
   - 䩉 (for jawbone/cheek senses)
   - 辅 (Mainland simplified)
   ==
+T
+  ==
+  - fu6 (per 《廣韻》扶雨切)
+  ==
 F
   ==
   - (F2.17 輔) 扶助也又輔弼官也又四輔星名又車輔兩旁夾車木也
@@ -4373,6 +4454,10 @@ A
   - $傅6 (for "attach" and "close" senses)
   - 坿 (for "add to" sense)
   - $柎6
+  ==
+T
+  ==
+  - fu6 (per 《廣韻》符遇切)
   ==
 F
   ==
@@ -4452,6 +4537,10 @@ A
   ==
   - 驸 (Mainland simplified)
   ==
+T
+  ==
+  - fu6 (per 《廣韻》符遇切)
+  ==
 F
   ==
   - (F2.17 駙) 駙馬王親也
@@ -4480,6 +4569,10 @@ U
 A
   ==
   - 鲋 (Mainland simplified)
+  ==
+T
+  ==
+  - fu6 (per 《廣韻》符遇切)
   ==
 F
   ==
