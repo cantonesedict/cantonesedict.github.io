@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> gam
-* %date-modified --> 2026-10-27
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -283,6 +283,8 @@ A
   ==
   - 咁 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -482,6 +484,10 @@ A
   - {𡄎=⿰口錦} (for Cantonese particle of partiality)
   - 锦 (Mainland simplified)
   ==
+T
+  ==
+  - gam2 (per 《廣韻》居飲切)
+  ==
 F
   ==
   - (F2.37 錦) 五色絲所織
@@ -582,6 +588,8 @@ R
   ⼝ + 5
 U
   U+5481
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
