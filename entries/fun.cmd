@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fun
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -89,6 +89,10 @@ A
   ==
   - $寛1
   - 宽 (Mainland simplified)
+  ==
+T
+  ==
+  - fun1 (per 《廣韻》苦官切)
   ==
 F
   ==
@@ -196,6 +200,10 @@ A
   - $讙1
   - 驩
   ==
+T
+  ==
+  - fun1 (per 《廣韻》呼官切)
+  ==
 F
   ==
   - (F2.77 歡) 喜歡悅也
@@ -265,6 +273,10 @@ R
   ⾔ + 18
 U
   U+8B99
+T
+  ==
+  - fun1 (per 《廣韻》呼官切)
+  ==
 V
   ==
   - hyun1 (alternative per ::《廣韻》況[袁]切::)
@@ -299,6 +311,10 @@ A
   - 犿
   - $獾1
   - 䝔
+  ==
+T
+  ==
+  - fun1 (per 《廣韻》呼官切 for "he-wolf" sense, and for "wild-boar" sense spelt 獾)
   ==
 F
   [[Not present]]
@@ -375,6 +391,10 @@ A
   - $欵2
   - 歀
   - 㱁
+  ==
+T
+  ==
+  - fun2 (per 《廣韻》苦管切)
   ==
 F
   ==
@@ -483,6 +503,10 @@ A
   ==
   - $款2
   - 窽
+  ==
+T
+  ==
+  - fun2 (per 《廣韻》苦管切)
   ==
 F
   ==
