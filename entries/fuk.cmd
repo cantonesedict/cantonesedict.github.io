@@ -70,6 +70,10 @@ A
   ==
   - 䋹
   ==
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 F
   ==
   - (F1.64 幅) ::布之一片曰一幅又[邊]幅::
@@ -176,6 +180,10 @@ U
 H
   May appear with radical component 示 or 礻 (assumed here),
   depending on the font.
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 V
   ==
   - fau3 (per 《集韻》敷救切 for "store" sense)
@@ -267,6 +275,10 @@ R
   ⾁ + 9
 U
   U+8179
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 F
   ==
   - (F1.64 腹) 腹心
@@ -329,6 +341,10 @@ R
   ⾋ + 9
 U
   U+844D
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 F
   ==
   - (F1.64 葍) 惡菜
@@ -358,6 +374,10 @@ R
   ⾍ + 9
 U
   U+8760
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 F
   ==
   - (F1.64 蝠) ::蝙蝠卽蝠飛[鼠]::
@@ -389,6 +409,10 @@ U
 A
   ==
   - $蝠1
+  ==
+T
+  ==
+  - fuk1 (per 《廣韻》芳福切)
   ==
 F
   [[Not present]]
@@ -441,6 +465,10 @@ A
   - $復1
   - 复 (Mainland simplified)
   ==
+T
+  ==
+  - fuk1 (per 《廣韻》方六切 for "lined-garment" sense and 《集韻》芳六切 for "repeat" sense)
+  ==
 V
   ==
   - fau6 (per 《廣韻》扶富切 for "repeat" sense)
@@ -489,6 +517,10 @@ A
   ==
   - $復1
   - 复 (Mainland simplified for "reply" sense)
+  ==
+T
+  ==
+  - fuk1 (per 《廣韻》芳福切 for "overturn" sense)
   ==
 V
   ==
@@ -609,6 +641,10 @@ A
   ==
   - $輻1
   ==
+T
+  ==
+  - fuk1 (per 《廣韻》方六切 for "axle-tie" sense)
+  ==
 V
   ==
   - fuk6 (per 《廣韻》房六切 for "axle-housing" sense)
@@ -659,6 +695,10 @@ A
   ==
   - 辐 (Mainland simplified)
   ==
+T
+  ==
+  - fuk1 (per 《廣韻》方六切)
+  ==
 F
   ==
   - (F1.64 ::[輻]::) ::[輻]輳::
@@ -700,6 +740,10 @@ U
 A
   ==
   - 䫝
+  ==
+T
+  ==
+  - fuk1 (per Fan Wan)
   ==
 V
   ==
@@ -756,6 +800,10 @@ R
   ⼈ + 4
 U
   U+4F0F
+T
+  ==
+  - fuk6 (per 《廣韻》房六切)
+  ==
 V
   ==
   - buk6 (vernacular)
@@ -831,6 +879,10 @@ A
   - $伏6
   - $服6
   ==
+T
+  ==
+  - fuk6 (per 《廣韻》房六切)
+  ==
 V
   ==
   - baak6 (alternative per 《廣韻》蒲北切)
@@ -890,9 +942,13 @@ A
   ==
   - 复
   ==
+T
+  ==
+  - fuk6 (per 《廣韻》房六切 for "return" and other senses)
+  ==
 V
   ==
-  - fau6 (per 《廣韻》扶富切 for "again" sense)
+  - fau6 (per 《廣韻》扶富切 for "again" and other senses)
   ==
 F
   ==
@@ -925,12 +981,35 @@ W
     ==
   ====
 C
-  ==
+  ====
+  - The demarcation of senses depends on who you ask:
+    ==
+    - 《廣韻》 has two readings:
+      ++
+      1. 房六切 _fuk(9)_ (fuk6) for "return" (返也), "repeat" (重也),
+         and a proper name sense; and
+      2. 扶富切 _fau(6)_ (fau6) for "again" (又也), which is fine,
+         but also for some other senses which seem like they should be entering,
+         namely "return" (返也往來也), "reply" (白也), and "report" (吿也).
+      ++
+    - Kangxi has three readings:
+      ++
+      1. 房六切 _fuk(9)_ (fuk6) for "return", "reply/report", "restore",
+         and proper name senses;
+      2. 方六切 _fuk(7)_ (fuk1) for "repeat"; and
+      3. 浮富切 _fau(6)_ (fau6) for "again".
+      ++
+      This is a cleaner split, but I would argue that the second reading
+      方六切 _fuk(7)_ (fuk1) should either be folded into 房六切 _fuk(9)_ (fuk6),
+      or be considered an alternative form of $覆fuk1.
+    ==
+    Note that in modern Cantonese,
+    almost nobody reads _fau(6)_ (fau6) for the "again" sense.
   - Fan Wan entry: Fixed incomplete strokes in 返, 答, and 重.
   - Williams' 復信: Corrected _san(3)_ (san3) to _sun(3)_ (seon3).
   - Williams' 復仇: Normalised _(4)ch(')au_ (cau4) to _(4)shau_ (sau4).
   - For the modern word meaning "reply", see $覆fuk1.
-  ==
+  ====
 L
   ====
   * 【復-departing】 (bjuwH)
@@ -964,6 +1043,10 @@ A
   ==
   - $伏6 (for "submit" sense)
   - 𠬝
+  ==
+T
+  ==
+  - fuk6 (per 《廣韻》房六切)
   ==
 F
   ==
@@ -1077,6 +1160,10 @@ R
   ⾋ + 6
 U
   U+832F
+T
+  ==
+  - fuk6 (per 《廣韻》房六切)
+  ==
 F
   ==
   - (F1.66 茯) ::茯[苓藥]名::
@@ -1111,6 +1198,10 @@ R
   ⾐ + 6
 U
   U+88B1
+T
+  ==
+  - fuk6 (per Kangxi 房六切)
+  ==
 F
   ==
   - (F1.66 袱) 包袱
