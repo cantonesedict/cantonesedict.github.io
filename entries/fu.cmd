@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fu
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -120,6 +120,10 @@ A
   ==
   - $孚1
   ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   ==
   - (F2.8 俘) ::[囚]也對敵被擒之人孚穀殼曰俘葢車中所[獲]者未也::
@@ -181,6 +185,10 @@ R
   ⼑ + 6
 U
   U+5233
+T
+  ==
+  - fu1 (per 《廣韻》苦胡切)
+  ==
 F
   [[Not present]]
 W
@@ -219,9 +227,13 @@ A
   - $虖1
   - $謼1
   ==
+T
+  ==
+  - fu1 (per 《廣韻》荒烏切)
+  ==
 V
   ==
-  - fu3 (per 《廣韻》荒故切 for "call" and "shout" senses spelt 謼)
+  - fu3 (alternative per 《廣韻》荒故切 for "call" and "shout" senses spelt 謼)
   ==
 F
   ==
@@ -286,6 +298,10 @@ R
   ⼝ + 11
 U
   U+5611
+T
+  ==
+  - fu1 (per 《廣韻》荒烏切)
+  ==
 V
   ==
   - fu3 (alternative per 《集韻》荒故切)
@@ -334,6 +350,10 @@ R
   ⼤ + 1
 U
   U+592B
+T
+  ==
+  - fu1 (per 《廣韻》甫無切)
+  ==
 F
   ==
   - (F2.8 夫) 男子之稱也
@@ -424,6 +444,10 @@ R
   ⽖ + 3
 U
   U+5B5A
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   ==
   - (F2.8 孚) 誠信足以孚契于人
@@ -480,6 +504,10 @@ A
   ==
   - $孚1
   ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   [[Not present]]
 W
@@ -523,6 +551,10 @@ R
   ⼼ + 5
 U
   U+6024
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   ==
   - (F2.8 怤) 急性也思也悅也
@@ -547,6 +579,10 @@ U
 A
   ==
   - $膚1
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》甫無切)
   ==
 F
   [[Not present]]
@@ -582,6 +618,10 @@ A
   - $傅1
   - $尃1
   - $旉1
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
   ==
 F
   ==
@@ -668,6 +708,10 @@ R
   ⽊ + 5
 U
   U+67AF
+T
+  ==
+  - fu1 (per 《廣韻》苦胡切)
+  ==
 F
   ==
   - (F2.8 枯) 枯槁
@@ -712,6 +756,10 @@ A
   ==
   - $桴1
   ==
+T
+  ==
+  - fu1 (per 《正韻牋》芳無切)
+  ==
 V
   ==
   - fau4 (per 《廣韻》縛謀切)
@@ -740,9 +788,6 @@ W
   ====
 C
   ==
-  - The reading _(1)f(u/)_ (fu1) is not unattested;
-    《正韻牋》 has the reading 芳無切 for both 枹 and 桴,
-    with the explanation including the "drumstick" sense in both cases.
   - Fan Wan entry: Corrected malformed 擊.
   ==
 L
@@ -769,6 +814,10 @@ U
 A
   ==
   - $跗1
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》甫無切 for "foot" sense)
   ==
 F
   ==
@@ -820,6 +869,10 @@ A
   ==
   - $柎1 (for "raft" sense)
   - $泭1 (for "raft" sense)
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切 for "ridgepole" sense, and for "raft" sense spelt 泭)
   ==
 V
   ==
@@ -898,6 +951,10 @@ A
   ==
   - 泘
   ==
+T
+  ==
+  - fu1 (per 《廣韻》荒烏切)
+  ==
 F
   [[Not present]]
 W
@@ -967,6 +1024,10 @@ A
   ==
   - $玞1
   ==
+T
+  ==
+  - fu1 (per 《廣韻》甫無切 for 玞)
+  ==
 F
   ==
   - (F2.8 砆) 碔砆石之似玉者
@@ -997,6 +1058,10 @@ U
 A
   ==
   - $粰1
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
   ==
 F
   [[Not present]]
@@ -1049,6 +1114,10 @@ U
 A
   ==
   - 肤
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》甫無切)
   ==
 F
   ==
@@ -1136,6 +1205,10 @@ A
   - $孚1
   - $苻1
   ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   ==
   - (F2.8 莩) 葭也
@@ -1213,6 +1286,10 @@ R
   ⾜ + 4
 U
   U+8DBA
+T
+  ==
+  - fu1 (per 《廣韻》甫無切)
+  ==
 F
   ==
   - (F2.8 趺) ::[跏]趺[僧]家屈足盤坐之謂::
@@ -1250,6 +1327,10 @@ U
 A
   ==
   - $趺1
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》甫無切 for "instep" sense)
   ==
 V
   ==
@@ -1294,6 +1375,10 @@ R
   ⾢ + 7
 U
   U+90DB
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
+  ==
 F
   ==
   - (F2.8 郛) 郭也
@@ -1325,6 +1410,10 @@ U
 A
   ==
   - {𫓧=⿰钅夫} (Mainland simplified)
+  ==
+T
+  ==
+  - fu1 (per 《集韻》風無切)
   ==
 F
   ==
@@ -1361,6 +1450,10 @@ R
   ⾻ + 5
 U
   U+9AB7
+T
+  ==
+  - fu1 (per 《集韻》空胡切)
+  ==
 F
   [[Not present]]
 W
@@ -1390,6 +1483,10 @@ A
   - 麬
   - $麱1
   - 䴸
+  ==
+T
+  ==
+  - fu1 (per 《廣韻》芳無切)
   ==
 F
   ==
@@ -1502,6 +1599,10 @@ A
   - $府2
   - 頫
   ==
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   ==
   - (F2.13 俯) 俯仰低頭也
@@ -1559,6 +1660,10 @@ R
   ⼴ + 5
 U
   U+5E9C
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   ==
   - (F2.13 府) 府縣官府又藏也聚也藏貨財曰府
@@ -1625,6 +1730,10 @@ A
   ==
   - $撫2
   ==
+T
+  ==
+  - fu2 (per 《廣韻》芳武切)
+  ==
 F
   ==
   - (F2.13 撫) ::安慰也又[擊]也::
@@ -1685,6 +1794,10 @@ A
   ==
   - $拊2
   - 抚 (Mainland simplified)
+  ==
+T
+  ==
+  - fu2 (per 《廣韻》芳武切)
   ==
 F
   ==
@@ -1761,6 +1874,10 @@ A
   ==
   - $鈇2
   ==
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   ==
   - (F2.13 斧) ::斧[鉞]::
@@ -1817,6 +1934,10 @@ R
   ⽗ + 0
 U
   U+7236
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   [[Not present]]
 W
@@ -1850,6 +1971,10 @@ U
 A
   ==
   - $虎2
+  ==
+T
+  ==
+  - fu2 (per 《廣韻》呼古切)
   ==
 F
   ==
@@ -1895,6 +2020,10 @@ U
 A
   ==
   - $父2 (for honorific suffix sense)
+  ==
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
   ==
 V
   ==
@@ -1954,10 +2083,14 @@ R
   ⽵ + 12
 U
   U+7C20
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 V
   ==
-  - fu1 (per 《廣韻》甫無切)
-  - fu3 (per 《廣韻》芳遇切)
+  - fu1 (alternative per 《廣韻》甫無切)
+  - fu3 (alternative per 《廣韻》芳遇切)
   ==
 F
   ==
@@ -1993,6 +2126,10 @@ R
   ⾁ + 7
 U
   U+812F
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 V
   ==
   - pou2 (vernacular)
@@ -2046,6 +2183,10 @@ A
   ==
   - $府2
   ==
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   ==
   - (F2.13 腑) 腑肺
@@ -2089,6 +2230,10 @@ R
   ⾋ + 4
 U
   U+82E6
+T
+  ==
+  - fu2 (per 《廣韻》康杜切)
+  ==
 V
   ==
   - fu3 (per Kangxi 苦故切 in 苦船, 苦車)
@@ -2174,6 +2319,10 @@ A
   ==
   - 乕
   ==
+T
+  ==
+  - fu2 (per 《廣韻》呼古切)
+  ==
 F
   ==
   - (F2.13 虎) ::虎[狼]猛[獸]也::
@@ -2243,6 +2392,10 @@ A
   - 釡
   - $鬴2
   ==
+T
+  ==
+  - fu2 (per Fan Wan)
+  ==
 V
   ==
   - fu6 (per 《廣韻》扶雨切)
@@ -2287,6 +2440,10 @@ U
 A
   ==
   - {𫓧=⿰钅夫} (Mainland simplified)
+  ==
+T
+  ==
+  - fu2 (per Kangxi 匪父切)
   ==
 V
   ==
@@ -2343,6 +2500,10 @@ R
   ⿋ + 7
 U
   U+9EFC
+T
+  ==
+  - fu2 (per 《廣韻》方矩切)
+  ==
 F
   ==
   - (F2.13 黼) ::黼[黻]黼[白]黑相[次]之[紋]::
@@ -2428,6 +2589,10 @@ A
   ==
   - 褔 (for classifier(?) sense)
   ==
+T
+  ==
+  - fu3 (per 《廣韻》敷救切)
+  ==
 F
   ==
   - (F2.16 副) ::佐也[貳]也稱也又后夫人祭服之首飾::
@@ -2501,6 +2666,8 @@ A
   ==
   - $付3
   ==
+T
+  [[Not applicable]]
 V
   ==
   - fu6 (per Fan Wan for 付)
@@ -2527,6 +2694,10 @@ U
 A
   ==
   - 冨
+  ==
+T
+  ==
+  - fu3 (per 《廣韻》方副切)
   ==
 F
   ==
@@ -2598,6 +2769,10 @@ A
   ==
   - 库 (Mainland simplified)
   ==
+T
+  ==
+  - fu3 (per 《廣韻》苦故切)
+  ==
 F
   ==
   - (F2.16 庫) 貯財之府
@@ -2639,6 +2814,10 @@ R
   ⽃ + 4
 U
   U+623D
+T
+  ==
+  - fu3 (per 《廣韻》荒故切 for noun sense)
+  ==
 V
   ==
   - fu2 (alternative per 《廣韻》呼古切 for noun sense)
@@ -2691,6 +2870,10 @@ R
   ⾐ + 6
 U
   U+88B4
+T
+  ==
+  - fu3 (per 《廣韻》苦故切)
+  ==
 F
   [[Not present]]
 W
@@ -2718,6 +2901,10 @@ A
   - $絝3
   - $袴3
   - 裤 (Mainland simplified)
+  ==
+T
+  ==
+  - fu3 (etymologically same as $袴3)
   ==
 F
   ==
@@ -2775,6 +2962,10 @@ A
   ==
   - 䝾
   - 赋 (Mainland simplified)
+  ==
+T
+  ==
+  - fu3 (per 《廣韻》方遇切)
   ==
 F
   ==
@@ -2862,9 +3053,13 @@ A
   ==
   - $虖4
   ==
+T
+  ==
+  - fu4 (per 《廣韻》戸吳切)
+  ==
 V
   ==
-  - wu4 (per Fan Wan)
+  - wu4 (alternative, uncommon)
   ==
 F
   ==
