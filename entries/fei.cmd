@@ -206,6 +206,10 @@ C
   ==
   - Fan Wan entry: Corrected 終 to 絳.
   ==
+S
+  ==
+  - ($緋fei2)
+  ==
 $$
 
 ###+ 菲1 | _(1)F(i/)_ [[fei1]]
@@ -605,6 +609,7 @@ $$
 - $棐2
 - $榧2
 - $篚2
+- ($緋2)
 - $翡2
 - $菲2
 - $蜚2
@@ -921,6 +926,27 @@ L
     - (_noun-like_) bamboo-basket
     ==
   ====
+$$
+
+###+ 緋2 | _(2)F(i/)_ [[fei2]]
+
+$$.
+R
+  ⽷ + 8
+U
+  U+7DCB
+F
+  [[Not present]]
+W
+  [[Not present]]
+P
+  ++
+  1. Reading variation (in 緋聞). **See $緋fei1 for the canonical entry.**
+  ++
+S
+  ==
+  - $緋fei1
+  ==
 $$
 
 ###+ 翡2 | _(2)F(i/)_ [[fei2]]
