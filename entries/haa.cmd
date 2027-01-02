@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> haa
-* %date-modified --> 2026-12-14
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -62,6 +62,8 @@ R
   ⼝ + 6
 U
   U+54C8
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -101,9 +103,13 @@ R
   ⼝ + 9
 U
   U+35C7
+T
+  ==
+  - haa1 (per 《集韻》虚加切 for "throat" sense)
+  ==
 V
   ==
-  - haa4 (alternative per 《集韻》何加切)
+  - haa4 (alternative per 《集韻》何加切 for "throat" sense)
   ==
 F
   [[Not present]]
@@ -145,6 +151,14 @@ R
   ⽧ + 9
 U
   U+7615
+A
+  ==
+  - 疨
+  ==
+T
+  ==
+  - haa1 (per 《集韻》虚加切)
+  ==
 F
   ==
   - (F2.74 瘕) ::瘕[嗽]::
@@ -213,6 +227,10 @@ A
   - $㗇1 (for Cantonese "bully" sense)
   - $鰕1
   - 虾 (Mainland simplified)
+  ==
+T
+  ==
+  - haa1 (per 《集韻》虚加切)
   ==
 F
   ==
@@ -325,6 +343,8 @@ R
   ⼝ + 3
 U
   U+5413
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -414,6 +434,10 @@ A
   ==
   - $瘕4
   ==
+T
+  ==
+  - haa4 (per 《廣韻》胡加切)
+  ==
 F
   ==
   - (F2.74 瑕) ::玉之[玷]也::
@@ -494,6 +518,10 @@ R
   ⾋ + 13
 U
   U+8578
+T
+  ==
+  - haa4 (per 《廣韻》胡加切)
+  ==
 F
   ==
   - (F2.74 蕸) ::芙[蕖葉]::
@@ -554,6 +582,10 @@ A
   - $蛤4
   - 虾 (Mainland simplified)
   ==
+T
+  ==
+  - haa4 (per 《廣韻》胡加切)
+  ==
 V
   ==
   - haa1 (common)
@@ -608,6 +640,10 @@ A
   - $瑕4
   - $霞4
   ==
+T
+  ==
+  - haa4 (per 《廣韻》胡加切)
+  ==
 F
   ==
   - (F2.74 遐) 遠也
@@ -653,6 +689,10 @@ U
 A
   ==
   - 赮
+  ==
+T
+  ==
+  - haa4 (per 《廣韻》胡加切)
   ==
 F
   ==
@@ -711,6 +751,8 @@ A
   ==
   - $吓5 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -745,6 +787,8 @@ R
   ⼝ + 3
 U
   U+5413
+T
+  [[Not applicable]]
 V
   ==
   - haa5-2^ (for Cantonese "during" suffix sense)
@@ -856,6 +900,10 @@ U
 A
   ==
   - 丅
+  ==
+T
+  ==
+  - haa6 (per 《廣韻》胡雅切 for positional/directional sense and 胡駕切 for verb sense)
   ==
 V
   ==
@@ -1015,6 +1063,10 @@ A
   ==
   - 昰
   ==
+T
+  ==
+  - haa6 (per 《廣韻》胡雅切 for adjective/proper-name senses and 胡駕切 for "summer" sense)
+  ==
 F
   ==
   - (F2.76 夏) ::春夏又[大]也::
@@ -1086,6 +1138,10 @@ A
   - $厦6
   - $夏6
   ==
+T
+  ==
+  - haa6 (per 《廣韻》胡雅切)
+  ==
 F
   ==
   - (F2.76 厦) 屋也
@@ -1123,6 +1179,10 @@ R
   ⽇ + 9
 U
   U+6687
+T
+  ==
+  - haa6 (per 《廣韻》胡駕切)
+  ==
 V
   ==
   - haa4 (common)

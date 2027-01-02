@@ -987,7 +987,7 @@ C
     - 《廣韻》 has two readings:
       ++
       1. 房六切 _fuk(9)_ (fuk6) for "return" (返也), "repeat" (重也),
-         and a proper name sense; and
+         and a proper-name sense; and
       2. 扶富切 _fau(6)_ (fau6) for "again" (又也), which is fine,
          but also for some other senses which seem like they should be entering,
          namely "return" (返也往來也), "reply" (白也), and "report" (吿也).
@@ -995,7 +995,7 @@ C
     - Kangxi has three readings:
       ++
       1. 房六切 _fuk(9)_ (fuk6) for "return", "reply/report", "restore",
-         and proper name senses;
+         and proper-name senses;
       2. 方六切 _fuk(7)_ (fuk1) for "repeat"; and
       3. 浮富切 _fau(6)_ (fau6) for "again".
       ++
