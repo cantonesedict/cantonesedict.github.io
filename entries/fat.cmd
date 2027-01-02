@@ -1030,8 +1030,6 @@ W
   ====
 C
   ==
-  - The reading _fat(7)_ (fat1) is not unattested for the "barbarian-clothing" sense;
-    《集韻》 has the reading 敷勿切, explained 蠻夷衣.
   - Fan Wan entry: The headword 袚 is a misprint of $祓1.
   - Williams' "short tunic worn in southern China": This is a poor rendering of Kangxi ::蠻[夷]服也::.
   ==

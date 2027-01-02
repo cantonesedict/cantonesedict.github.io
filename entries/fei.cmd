@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fei
-* %date-modified --> 2026-10-28
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -89,6 +89,10 @@ R
   ⼥ + 3
 U
   U+5983
+T
+  ==
+  - fei1 (per 《廣韻》芳非切)
+  ==
 F
   ==
   - (F1.35 ::妃::) ::[妃]嬪::
@@ -140,6 +144,10 @@ R
   ⼾ + 8
 U
   U+6249
+T
+  ==
+  - fei1 (per 《廣韻》甫微切)
+  ==
 F
   ==
   - (F1.35 扉) 戸也
@@ -172,6 +180,10 @@ A
   ==
   - 绯 (Mainland simplified)
   ==
+T
+  ==
+  - fei1 (per 《廣韻》甫微切)
+  ==
 V
   ==
   - fei2 (common in 緋聞)
@@ -203,6 +215,10 @@ R
   ⾋ + 8
 U
   U+83F2
+T
+  ==
+  - fei1 (per 《廣韻》芳非切)
+  ==
 F
   [[Not present]]
 W
@@ -244,6 +260,10 @@ R
   ⾍ + 8
 U
   U+871A
+T
+  ==
+  - fei1 (etymologically same as $飛1)
+  ==
 F
   ==
   - (F1.35 蜚) 古飛字聲名顯播也
@@ -277,6 +297,10 @@ R
   ⾐ + 8
 U
   U+88F6
+T
+  ==
+  - fei1 (per 《廣韻》芳非切)
+  ==
 F
   ==
   - (F1.35 ::[裶]::) 曳衣也又衣長貌
@@ -309,6 +333,10 @@ A
   ==
   - 䬠
   ==
+T
+  ==
+  - fei1 (per 《廣韻》芳非切)
+  ==
 F
   ==
   - (F1.35 霏) 雨雪之貌
@@ -336,6 +364,10 @@ R
   ⾮ + 0
 U
   U+975E
+T
+  ==
+  - fei1 (per 《廣韻》甫微切)
+  ==
 F
   ==
   - (F1.35 非) 不是也
@@ -410,6 +442,10 @@ A
   ==
   - $蜚1
   - 飞 (Mainland simplified)
+  ==
+T
+  ==
+  - fei1 (per 《廣韻》甫微切)
   ==
 F
   ==
@@ -519,6 +555,10 @@ A
   - $匪1 (for walking-related senses)
   - {𬴂=⿰马非} (Mainland simplified)
   ==
+T
+  ==
+  - fei1 (per 《廣韻》芳非切 for "walking/trotting" sense and 甫微切 for "outside-horse" sense)
+  ==
 F
   ==
   - (F1.35 騑) 馬行不止
@@ -581,6 +621,10 @@ R
   ⼕ + 8
 U
   U+532A
+T
+  ==
+  - fei2 (per 《廣韻》府尾切)
+  ==
 F
   ==
   - (F1.39 匪) 非也
@@ -665,6 +709,10 @@ R
   ⼼ + 8
 U
   U+60B1
+T
+  ==
+  - fei2 (per 《廣韻》敷尾切)
+  ==
 F
   ==
   - (F1.39 悱) 口欲言而未能也
@@ -699,6 +747,10 @@ U
 A
   ==
   - $匪2
+  ==
+T
+  ==
+  - fei2 (per 《廣韻》敷尾切)
   ==
 F
   ==
@@ -739,6 +791,10 @@ R
   ⽊ + 8
 U
   U+68D0
+T
+  ==
+  - fei2 (per 《廣韻》府尾切)
+  ==
 F
   ==
   - (F1.39 棐) ::篤棐[輔]也::
@@ -793,6 +849,10 @@ A
   ==
   - $棐2
   ==
+T
+  ==
+  - fei2 (per 《廣韻》府尾切 for "nutmeg yew" sense)
+  ==
 F
   [[Not present]]
 W
@@ -831,6 +891,10 @@ A
   - $匪2
   - $棐2
   ==
+T
+  ==
+  - fei2 (per 《廣韻》府尾切)
+  ==
 F
   ==
   - (F1.39 篚) 筐篚箱屬圓曰篚
@@ -866,6 +930,8 @@ R
   ⽻ + 8
 U
   U+7FE1
+T
+  [[None; fei2 is common]]
 V
   ==
   - fai6 (per 《廣韻》扶沸切)
@@ -901,6 +967,10 @@ U
 A
   ==
   - $棐2 (for "scant" sense)
+  ==
+T
+  ==
+  - fei2 (per 《廣韻》敷尾切)
   ==
 V
   ==
@@ -966,6 +1036,10 @@ R
   ⾍ + 8
 U
   U+871A
+T
+  ==
+  - fei2 (per 《正韻牋》敷尾切 for "grasshopper" and "animal" senses)
+  ==
 V
   ==
   - fai3 (alternative per 《正韻牋》芳未切 for "grasshopper" sense)
@@ -986,8 +1060,6 @@ W
   ====
 C
   ==
-  - The reading _(2)f(i/)_ (fei2) is not unattested;
-    《正韻牋》 has the reading 敷尾切, encompassing the "grasshopper" and "animal" senses.
   - 《廣韻》府尾切 _(2)f(i/)_ (fei2) is unhelpfully explained 蟲名咸蜚.
   ==
 P
@@ -1019,6 +1091,10 @@ A
   - $非2
   - 诽 (Mainland simplified)
   ==
+T
+  ==
+  - fei2 (per 《集韻》::[妃]尾切:: and 府尾切)
+  ==
 V
   ==
   - fai3 (per 《廣韻》方味切)
@@ -1038,11 +1114,6 @@ W
         to slander.
     ==
   ====
-C
-  ==
-  - The reading _(2)f(i/)_ (fei2) is not unattested;
-    《集韻》 has the readings ::[妃]尾切:: and 府尾切, both explained 謗也.
-  ==
 L
   ====
   * 【誹】 (pj+j, pj+jH)
@@ -1099,6 +1170,10 @@ A
   ==
   - $肥4
   ==
+T
+  ==
+  - fei4 (per 《廣韻》符非切 for ⿲氵月⿴㔾丶)
+  ==
 F
   ==
   - (F1.39 淝) ::地名又水[名]::
@@ -1129,6 +1204,10 @@ R
   ⽧ + 8
 U
   U+75F1
+T
+  ==
+  - fei4 (per 《廣韻》符非切)
+  ==
 F
   [[Not present]]
 W
@@ -1159,6 +1238,10 @@ R
   ⾁ + 4
 U
   U+80A5
+T
+  ==
+  - fei4 (per 《廣韻》符非切 for ⿰月⿴㔾丶)
+  ==
 V
   ==
   - fei4-2 (in 阿肥, and rising second in vernacular 肥肥地)
@@ -1254,6 +1337,10 @@ R
   ⾁ + 8
 U
   U+8153
+T
+  ==
+  - fei4 (per 《廣韻》符非切)
+  ==
 F
   ==
   - (F1.39 腓) ::足肚也又？也[詩]小人所腓又病也百卉具腓又庇也牛羊腓字之::
@@ -1301,6 +1388,10 @@ A
   ==
   - 贲 (Mainland simplified)
   ==
+T
+  ==
+  - fei4 (per 《廣韻》符非切)
+  ==
 F
   [[Not present]]
 W
@@ -1347,6 +1438,10 @@ A
   ==
   - $菲6
   ==
+T
+  ==
+  - fei6 (per ::《廣韻》扶[沸]切::)
+  ==
 V
   ==
   - fai6 (alternative)
@@ -1388,6 +1483,10 @@ R
   ⽝ + 5
 U
   U+72D2
+T
+  ==
+  - fei6 (per ::《廣韻》扶[沸]切::)
+  ==
 V
   ==
   - fai3 (common)
