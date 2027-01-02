@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> haak
-* %date-modified --> 2026-10-25
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -62,6 +62,10 @@ A
   ==
   - 焃
   - 爀
+  ==
+T
+  ==
+  - haak1 (per 《廣韻》呼格切)
   ==
 V
   ==
@@ -156,6 +160,10 @@ A
   ==
   - 䘔
   ==
+T
+  ==
+  - haak3 (per 《廣韻》苦格切)
+  ==
 V
   ==
   - kaak1 (alternative)
@@ -191,6 +199,10 @@ A
   - 哧
   - $赫3
   - 吓 (Mainland simplified)
+  ==
+T
+  ==
+  - haak3 (per 《廣韻》呼格切)
   ==
 V
   ==
@@ -253,6 +265,10 @@ R
   ⼧ + 6
 U
   U+5BA2
+T
+  ==
+  - haak3 (per 《廣韻》苦格切)
+  ==
 F
   ==
   - (F2.90 客) ::旅客又[寄]居曰客::
@@ -382,6 +398,8 @@ A
   ==
   - 嗄 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
