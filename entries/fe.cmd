@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fe
-* %date-modified --> 2026-09-22
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -62,6 +62,8 @@ R
   ⼝ + 8
 U
   U+5561
+T
+  [[Not applicable]]
 V
   ==
   - fei1 (uncommon)
@@ -144,6 +146,8 @@ A
   ==
   - $啡4 (for Cantonese "diarrhoea" sense)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - fe4-2 (rising second in 淝淝)
