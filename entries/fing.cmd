@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fing
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -93,6 +93,8 @@ A
   ==
   - $捹1 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -169,6 +171,8 @@ A
   ==
   - $捹3 (Cantonese)
   ==
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -249,6 +253,8 @@ A
   ==
   - $捹6 (Cantonese)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - fang6 (alternative mostly for "spend recklessly" sense)
