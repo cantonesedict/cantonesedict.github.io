@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> co
-* %date-modified --> 2026-11-01
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -242,7 +242,7 @@ T
   ==
 V
   ==
-  - co4 (per 《廣韻》昨何切)
+  - co4 (per 《廣韻》昨何切 for 嵳)
   ==
 F
   ==
