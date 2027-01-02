@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fung
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -75,6 +75,10 @@ U
 H
   May appear with first stroke ㇒ (assumed here) or ㇐,
   depending on the font.
+T
+  ==
+  - fung1 (per 《廣韻》敷容切)
+  ==
 V
   ==
   - fung4 (alternative per 《集韻》符風切)
@@ -118,6 +122,10 @@ R
   ⼨ + 6
 U
   U+5C01
+T
+  ==
+  - fung1 (per 《廣韻》府容切)
+  ==
 F
   ==
   - (F1.58 封) ::[緘]也培也又封贈::
@@ -230,6 +238,10 @@ A
   ==
   - $峯1
   ==
+T
+  ==
+  - fung1 (per 《廣韻》敷容切 for 峯)
+  ==
 F
   ==
   - (F1.58 峯) 山之尖頂
@@ -264,6 +276,10 @@ U
 A
   ==
   - 枫 (Mainland simplified)
+  ==
+T
+  ==
+  - fung1 (per 《廣韻》方戎切)
   ==
 F
   ==
@@ -321,6 +337,10 @@ A
   - 㶻
   - 㷭
   ==
+T
+  ==
+  - fung1 (per 《廣韻》敷容切)
+  ==
 F
   ==
   - (F1.58 烽) 烽火置薪火於高處[賊]至則焚之以相吿曰烽火
@@ -362,6 +382,10 @@ A
   - $風1
   - 疯 (Mainland simplified)
   ==
+T
+  ==
+  - fung1 (per 《集韻》方馮切)
+  ==
 F
   ==
   - (F1.58 瘋) 大疾
@@ -398,6 +422,10 @@ R
   ⾋ + 9
 U
   U+8451
+T
+  ==
+  - fung1 (per 《廣韻》府容切)
+  ==
 F
   ==
   - (F1.58 葑) 葑菲菜名
@@ -443,6 +471,10 @@ A
   - 䗬
   - $蠭1
   - $鋒1 (for "swarming" sense)
+  ==
+T
+  ==
+  - fung1 (per 《廣韻》敷容切)
   ==
 F
   ==
@@ -565,6 +597,10 @@ A
   - $豊1
   - 丰 (Mainland simplified)
   ==
+T
+  ==
+  - fung1 (per ::《廣韻》敷[隆]切::)
+  ==
 F
   ==
   - (F1.58 豐) ::大也[盛]也又豐熟::
@@ -637,6 +673,10 @@ A
   ==
   - 鄷
   ==
+T
+  ==
+  - fung1 (per ::《廣韻》敷[隆]切::)
+  ==
 F
   ==
   - (F1.58 鄷) 鄷都山又地名
@@ -679,6 +719,10 @@ A
   - $蠭1
   - 鏠
   - 锋 (Mainland simplified)
+  ==
+T
+  ==
+  - fung1 (per 《廣韻》敷容切)
   ==
 F
   ==
@@ -741,6 +785,10 @@ A
   - $丰1 (for "manner/demeanour" senses)
   - 凬
   - 风 (Mainland simplified)
+  ==
+T
+  ==
+  - fung1 (per 《廣韻》方戎切)
   ==
 F
   ==
@@ -971,6 +1019,10 @@ A
   ==
   - $泛2 (for "overturn/overthrow" sense)
   ==
+T
+  ==
+  - fung2 (per 《廣韻》方勇切)
+  ==
 F
   [[Not present]]
 W
@@ -1017,6 +1069,10 @@ R
   ⾋ + 9
 U
   U+8451
+T
+  ==
+  - fung3 (per 《廣韻》方用切)
+  ==
 F
   [[Not present]]
 W
@@ -1042,6 +1098,10 @@ A
   ==
   - $風3
   - 讽 (Mainland simplified)
+  ==
+T
+  ==
+  - fung3 (per 《廣韻》方鳳切)
   ==
 F
   ==
@@ -1103,6 +1163,10 @@ A
   - 凬
   - 风 (Mainland simplified)
   ==
+T
+  ==
+  - fung3 (per 《廣韻》方鳳切)
+  ==
 F
   ==
   - (F1.61 諷 _(2)Fung_ (fung2)) ::[譏]諷又諷諫::
@@ -1154,6 +1218,10 @@ A
   ==
   - 沨 (Mainland simplified)
   ==
+T
+  ==
+  - fung4 (per 《廣韻》房戎切 for noise sense)
+  ==
 V
   ==
   - faan3 (per 《集韻》孚梵切 for "neutral/even-sounding" sense)
@@ -1199,10 +1267,14 @@ A
   - 綘
   - 缝 (Mainland simplified)
   ==
+T
+  ==
+  - fung4 (per 《廣韻》符容切 for verb sense)
+  ==
 V
   ==
   - fung4-2 (vernacular rising-tone noun in 裁縫)
-  - fung6 (per 《廣韻》扶用切 for noun senses)
+  - fung6 (per 《廣韻》扶用切 for noun sense)
   ==
 F
   ==
@@ -1263,6 +1335,10 @@ R
   ⾡ + 7
 U
   U+9022
+T
+  ==
+  - fung4 (per 《廣韻》符容切)
+  ==
 F
   ==
   - (F1.59 逢) 遇也迎也
@@ -1328,6 +1404,10 @@ A
   ==
   - 冯 (Mainland simplified)
   ==
+T
+  ==
+  - fung4 (per 《廣韻》房戎切)
+  ==
 V
   ==
   - fung4-2 (vernacular rising-tone for endearment)
@@ -1377,6 +1457,10 @@ U
 A
   ==
   - $奉6
+  ==
+T
+  ==
+  - fung6 (per 《廣韻》扶用切)
   ==
 V
   ==
@@ -1434,6 +1518,10 @@ R
   ⼿ + 5
 U
   U+5949
+T
+  ==
+  - fung6 (per 《廣韻》扶隴切)
+  ==
 F
   ==
   - (F1.62 奉) 承也進也又奉侍奉養
@@ -1526,6 +1614,10 @@ U
 A
   ==
   - 凤
+  ==
+T
+  ==
+  - fung6 (per 《廣韻》馮貢切)
   ==
 V
   ==
