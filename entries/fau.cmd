@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fau
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -58,6 +58,8 @@ R
   ⼟ + 4
 U
   U+574F
+T
+  [[Not applicable]]
 F
   ==
   - (F1.50 坏) 一坏之土
@@ -140,6 +142,10 @@ R
   ⼝ + 4
 U
   U+5426
+T
+  ==
+  - fau2 (per 《廣韻》方久切)
+  ==
 F
   ==
   - (F1.53 否) 不然之詞
@@ -197,6 +203,10 @@ A
   ==
   - 𦈢
   - 缻
+  ==
+T
+  ==
+  - fau2 (per 《廣韻》方久切)
   ==
 F
   ==
@@ -296,6 +306,10 @@ R
   ⽔ + 7
 U
   U+6D6E
+T
+  ==
+  - fau4 (per 《廣韻》縛謀切)
+  ==
 V
   ==
   - fau4-2 (rising second in vernacular 浮浮地)
@@ -397,6 +411,10 @@ R
   ⽷ + 4
 U
   U+7D11
+T
+  ==
+  - fau4 (per Fan Wan)
+  ==
 V
   ==
   - fau1 (per 《廣韻》匹尤切 and 甫鳩切)
@@ -439,6 +457,10 @@ R
   ⽹ + 4
 U
   U+7F58
+T
+  ==
+  - fau4 (per 《廣韻》縛謀切)
+  ==
 F
   ==
   - (F1.50 ::[罘]:: _(1)Fau_ (fau1)) ::[罘罳]屏風也::
@@ -471,6 +493,10 @@ R
   ⾋ + 4
 U
   U+82A3
+T
+  ==
+  - fau4 (per 《廣韻》縛謀切)
+  ==
 F
   ==
   - (F1.53 芣 _(2)Fau_ (fau2))
@@ -512,6 +538,10 @@ R
   ⾍ + 7
 U
   U+8709
+T
+  ==
+  - fau4 (per 《廣韻》縛謀切)
+  ==
 F
   ==
   - (F1.52 蜉) 蜉蝣虫名
@@ -563,6 +593,10 @@ R
   ⼈ + 4
 U
   U+4F0F
+T
+  ==
+  - fau6 (per 《廣韻》扶富切)
+  ==
 F
   [[Not present]]
 W
@@ -604,6 +638,10 @@ R
   ⼟ + 8
 U
   U+57E0
+T
+  ==
+  - fau6 (per Fan Wan)
+  ==
 V
   ==
   - bou6 (per Kangxi 同步)
@@ -659,6 +697,10 @@ A
   - ${𧌓=⿰虫阜}6
   - 䘀
   - $阜6
+  ==
+T
+  ==
+  - fau6 (per 《廣韻》房久切 for 䘀)
   ==
 F
   [[Not present]]
@@ -736,6 +778,10 @@ A
   - 峊
   - 阝 (character component on left) <## TODO: 耳仔邊 ji5 ##>
   - 𨸏
+  ==
+T
+  ==
+  - fau6 (per 《廣韻》房久切)
   ==
 F
   ==
