@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fui
-* %date-modified --> 2026-11-12
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -65,10 +65,14 @@ A
   ==
   - 㚝
   ==
+T
+  ==
+  - fui1 (per 《廣韻》苦圭切)
+  ==
 V
   ==
   - gwai1 (per Fan Wan)
-  - kwai1 (alternative)
+  - kwai1 (alternative per 《廣韻》苦圭切)
   ==
 F
   ==
@@ -109,6 +113,10 @@ R
   ⼼ + 6
 U
   U+6062
+T
+  ==
+  - fui1 (per 《廣韻》苦回切)
+  ==
 F
   ==
   - (F2.80 恢) 大也又恢復
@@ -148,6 +156,10 @@ R
   ⼼ + 7
 U
   U+609D
+T
+  ==
+  - fui1 (per Kangxi 苦回切)
+  ==
 F
   ==
   - (F2.80 悝) 病憂也悲也大也又人名衞孔悝
@@ -187,6 +199,10 @@ U
 H
   May appear as either ⿸𠂇火 (assumed here) or ⿸厂火,
   depending on the font.
+T
+  ==
+  - fui1 (per 《廣韻》呼恢切)
+  ==
 F
   ==
   - (F2.80 灰) 火灰石灰
@@ -256,6 +272,10 @@ R
   ⾍ + 3
 U
   U+867A
+T
+  ==
+  - fui1 (per 《廣韻》呼恢切)
+  ==
 F
   ==
   - (F2.80 虺) 虺隤馬罷病不能升高之病又音委
@@ -301,6 +321,10 @@ A
   - $悝1
   - 诙 (Mainland simplified)
   ==
+T
+  ==
+  - fui1 (per 《廣韻》苦回切)
+  ==
 F
   ==
   - (F2.80 詼) 詼諧調戲也
@@ -331,6 +355,10 @@ R
   ⽃ + 10
 U
   U+9B41
+T
+  ==
+  - fui1 (per 《廣韻》苦回切)
+  ==
 F
   ==
   - (F2.80 魁) 凡爲首者皆曰魁
@@ -509,6 +537,10 @@ A
   ==
   - {𠧩=⿰每卜}
   ==
+T
+  ==
+  - fui3 (per 《廣韻》荒内切 for "repent" sense)
+  ==
 V
   ==
   - fui2 (per 《廣韻》呼罪切 for "regret" sense)
@@ -574,6 +606,10 @@ R
   ⽇ + 7
 U
   U+6666
+T
+  ==
+  - fui3 (per 《廣韻》荒内切)
+  ==
 F
   ==
   - (F2.82 晦) ::不明也又月[盡]謂之晦::
@@ -619,6 +655,10 @@ A
   ==
   - 诲 (Mainland simplified)
   ==
+T
+  ==
+  - fui3 (per 《廣韻》荒内切)
+  ==
 F
   ==
   - (F2.82 誨) ::[敎]訓也::
@@ -656,6 +696,15 @@ R
   ⾯ + 12
 U
   U+9767
+A
+  ==
+  - 沬
+  - 頮
+  ==
+T
+  ==
+  - fui3 (per 《廣韻》荒内切)
+  ==
 F
   [[Not present]]
 W
