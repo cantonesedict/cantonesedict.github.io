@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> haai
-* %date-modified --> 2026-11-23
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -56,6 +56,10 @@ R
   ⼿ + 9
 U
   U+63E9
+T
+  ==
+  - haai1 (per 《廣韻》口皆切)
+  ==
 F
   ==
   - (F2.25 揩) ::[虛佳切擦]也[磨]也::
@@ -129,6 +133,8 @@ A
   ==
   - $鞋4 (for Cantonese "rough" sense)
   ==
+T
+  [[Not applicable]]
 V
   ==
   - haai4-2 (rising second in vernacular 嚡嚡地)
@@ -220,6 +226,10 @@ A
   - 龤
   - 谐 (Mainland simplified)
   ==
+T
+  ==
+  - haai4 (per 《廣韻》戸皆切)
+  ==
 F
   ==
   - (F2.26 諧) 和也合也
@@ -273,6 +283,10 @@ A
   - {𩋔=⿰革佳}
   - {𩋘=⿰革隹}
   - 鞵
+  ==
+T
+  ==
+  - haai4 (per 《廣韻》戸佳切 and 戸皆切)
   ==
 V
   ==
@@ -388,6 +402,10 @@ A
   ==
   - $解5
   ==
+T
+  ==
+  - haai5 (per 《廣韻》胡買切)
+  ==
 V
   ==
   - haai6 (recast to departing)
@@ -433,6 +451,10 @@ A
   - 蚧
   - $蠏5
   - 䲒
+  ==
+T
+  ==
+  - haai5 (per 《廣韻》胡買切)
   ==
 F
   ==
@@ -535,6 +557,10 @@ A
   - $解5
   - 迦
   ==
+T
+  ==
+  - haai5 (per 《集韻》下買切 for "carefree" sense)
+  ==
 V
   ==
   - haai6 (per 《廣韻》胡懈切)
@@ -555,9 +581,6 @@ W
   ====
 C
   ==
-  - The reading _(5)h(a/)i_ (haai5) is not unattested
-    for the "carefree" sense (supplemented below);
-    《集韻》 has the reading 下買切, explained 邂逅解説皃.
   - Fan Wan entry: Fixed third stroke in 會.
     The component 牛 of the headword is printed as 㐄.
   - Williams also prints the component 牛 of the headword as 㐄.
@@ -633,6 +656,10 @@ A
   ==
   - $解6
   ==
+T
+  ==
+  - haai6 (per Kangxi 俗讀匣母非)
+  ==
 V
   ==
   - gaai3 (per 《廣韻》古隘切)
@@ -657,8 +684,8 @@ W
   ====
 C
   ==
-  - The reading _h(a/)i(6)_ (haai6) is not unattested,
-    though Kangxi considers it vulgar and erroneous (俗讀匣母非).
+  - Note that Kangxi considers _h(a/)i(6)_ (haai6) not only vulgar,
+    but *erroneous* (per the 非 in 俗讀匣母非).
   - Fan Wan entry: The component 牛 of the headword is printed as 㐄.
   - Williams also prints the component 牛 of the headword as 㐄.
   ==
@@ -683,6 +710,10 @@ R
   ⽊ + 7
 U
   U+68B0
+T
+  ==
+  - haai6 (per 《廣韻》胡介切)
+  ==
 F
   ==
   - (F2.28 械) ::器械機械又[桎]梏也::
@@ -732,6 +763,10 @@ A
   ==
   - 䪥
   ==
+T
+  ==
+  - haai6 (per 《廣韻》胡介切)
+  ==
 F
   ==
   - (F2.28 ::[薤]::) ::[葷菜]山上有[薤]者下有金::
@@ -764,6 +799,10 @@ R
   ⾓ + 6
 U
   U+89E3
+T
+  ==
+  - haai6 (per 《廣韻》胡買切)
+  ==
 V
   ==
   - haai5 (alternative)
@@ -829,6 +868,10 @@ U
 A
   ==
   - {𬹼=⿰齿介} (Mainland simplified)
+  ==
+T
+  ==
+  - haai6 (per 《廣韻》胡介切)
   ==
 F
   ==
