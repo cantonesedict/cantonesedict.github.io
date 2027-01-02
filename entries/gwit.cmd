@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> gwit
-* %date-modified --> 2026-11-22
+* %date-modified --> 2027-01-03
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -53,6 +53,8 @@ R
   ⼝ + 8
 U
   U+20D6F
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
