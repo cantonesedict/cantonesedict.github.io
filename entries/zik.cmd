@@ -365,7 +365,7 @@ H
   depending on the font.
 V
   ==
-  - zat1 (per 《廣韻》資悉切 for "fired-brick" and "ember" senses)
+  - zat1 (per 《廣韻》資悉切 for "fired-brick")
   - zik6 (per 《廣韻》秦力切 for "abhor" senses)
   ==
 F
