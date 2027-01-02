@@ -5,8 +5,8 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> gek
-* %date-modified --> 2026-10-25
-* %copyright-prior-years -->
+* %date-modified --> 2027-01-03
+* %copyright-prior-years --> 2026--
 
 %%%
 
@@ -57,6 +57,8 @@ R
   ⼁ + 3
 U
   U+4E2E
+T
+  [[Not applicable]]
 V
   ==
   - gik1 (alternative)
