@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zik
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -2121,7 +2121,7 @@ A
 V
   ==
   - ze3 (common for "mat" and "borrow" senses)
-  - ze6 (per 《廣韻》慈夜切 for "mat" and "borrow" senses and Kangxi 慈夜切 for "generous" sense)
+  - ze6 (per 《廣韻》慈夜切 for "mat" sense and Kangxi 慈夜切 for "borrow" and "generous" senses)
   ==
 F
   ==
@@ -2140,7 +2140,7 @@ W
   - [[Page~570 #4: 藉(9)]]
     ==
     - A mat on which things can be presented [[Kangxi: 祭藉也]];
-    - to borrow;
+    - to borrow [[Kangxi: 助者藉也, 猶人相借力助之也]];
     - ~~to assist, to help;~~
     - to use for a while;
     - to borrow from, to avail of, to make a means;
