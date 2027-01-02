@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fat
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -99,6 +99,8 @@ R
   ⼝ + 8
 U
   U+553F
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -149,6 +151,10 @@ R
   ⼸ + 2
 U
   U+5F17
+T
+  ==
+  - fat1 (per Kangxi 分勿切)
+  ==
 F
   ==
   - (F1.86 弗) 不也
@@ -195,6 +201,10 @@ A
   - $佛1
   - $拂1
   - $髴1
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》敷勿切)
   ==
 F
   ==
@@ -245,6 +255,10 @@ A
   ==
   - $曶1
   - 芴
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》呼骨切)
   ==
 F
   ==
@@ -319,6 +333,10 @@ A
   - $忽1
   - $曶1
   ==
+T
+  ==
+  - fat1 (per 《廣韻》呼骨切)
+  ==
 F
   ==
   - (F1.86 惚) 恍惚
@@ -348,6 +366,10 @@ R
   ⼿ + 5
 U
   U+62C2
+T
+  ==
+  - fat1 (per 《廣韻》敷勿切)
+  ==
 F
   ==
   - (F1.86 拂) 拭也
@@ -412,6 +434,10 @@ R
   ⼿ + 8
 U
   U+39FE
+T
+  ==
+  - fat1 (per 《廣韻》苦骨切 for "hit" sense and 《集韻》呼骨切 for all senses)
+  ==
 F
   [[Not present]]
 W
@@ -452,6 +478,10 @@ U
 A
   ==
   - $㫚1
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》呼骨切)
   ==
 V
   ==
@@ -528,6 +558,10 @@ A
   ==
   - $弗1
   ==
+T
+  ==
+  - fat1 (per 《廣韻》敷勿切)
+  ==
 V
   ==
   - fai3 (alternative per ::《廣韻》方[肺]切::)
@@ -576,6 +610,10 @@ R
   ⽳ + 8
 U
   U+7A9F
+T
+  ==
+  - fat1 (per 《廣韻》苦骨切)
+  ==
 V
   ==
   - gwat6 (uncommon)
@@ -644,6 +682,10 @@ A
   ==
   - $曶1
   ==
+T
+  ==
+  - fat1 (per 《廣韻》呼骨切)
+  ==
 F
   ==
   - (F1.86 笏) ::[簪]笏牙簡也::
@@ -698,6 +740,10 @@ A
   - $黻1
   - 绂 (Mainland simplified)
   ==
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
+  ==
 F
   ==
   - (F1.86 紱) 綬也
@@ -744,6 +790,10 @@ A
   - $綍1
   - $茀1
   - 绋 (Mainland simplified)
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
   ==
 F
   ==
@@ -794,6 +844,10 @@ R
   ⽷ + 7
 U
   U+7D8D
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
+  ==
 V
   ==
   - but6 (per Fan Wan)
@@ -839,6 +893,10 @@ U
 A
   ==
   - $紼1 (for "knee-cover" sense)
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
   ==
 F
   ==
@@ -891,6 +949,10 @@ U
 A
   ==
   - $祓1 (for "good-fortune" sense)
+  ==
+T
+  ==
+  - fat1 (per 《廣韻》敷勿切)
   ==
 V
   ==
@@ -947,6 +1009,10 @@ R
   ⾐ + 5
 U
   U+889A
+T
+  ==
+  - fat1 (per 《集韻》敷勿切 for "barbarian-clothing" sense and 分物切 for children's clothing sense)
+  ==
 V
   ==
   - but3 (per 《廣韻》北末切 for "barbarian-clothing" and "knee-cover" senses)
@@ -990,6 +1056,10 @@ A
   - $黻1
   - 韨 (Mainland simplified)
   ==
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
+  ==
 F
   ==
   - (F1.86 韍) ::以韋爲之所以[蔽膝]::
@@ -1026,6 +1096,10 @@ R
   ⾽ + 5
 U
   U+9AF4
+T
+  ==
+  - fat1 (per 《廣韻》分勿切 for ⿸髟弗 for "head ornament" sense)
+  ==
 V
   ==
   - fai3 (per Kangxi 芳味切 for "dishevelled" sense)
@@ -1055,6 +1129,10 @@ R
   ⿋ + 5
 U
   U+9EFB
+T
+  ==
+  - fat1 (per 《廣韻》分勿切)
+  ==
 F
   ==
   - (F1.86 黻) ::[黼]黻::
@@ -1120,6 +1198,12 @@ R
   ⼃ + 4
 U
   U+4E4F
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房法切)
+  ==
 F
   ==
   - (F2.73 乏 _F(a/)t(9)_ (faat6)) ::貧乏[窮]乏[匱]也::
@@ -1169,6 +1253,12 @@ R
   ⼈ + 4
 U
   U+4F10
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
+  ==
 F
   ==
   - (F2.72 伐 _F(a/)t(9)_ (faat6)) 征伐殺伐又誇功也
@@ -1226,6 +1316,10 @@ R
   ⼈ + 5
 U
   U+4F5B
+T
+  ==
+  - fat6 (per 《廣韻》符弗切)
+  ==
 F
   ==
   - (F1.88 佛) ::仙佛以空虚[寂滅]爲敎::
@@ -1292,6 +1386,10 @@ A
   - $佛6
   - $拂6
   ==
+T
+  ==
+  - fat6 (per 《廣韻》符弗切)
+  ==
 F
   [[Not present]]
 W
@@ -1319,6 +1417,10 @@ U
 A
   ==
   - $佛6
+  ==
+T
+  ==
+  - fat6 (per 《集韻》符勿切)
   ==
 V
   ==
@@ -1386,6 +1488,16 @@ R
   ⽊ + 12
 U
   U+6A43
+A
+  ==
+  - 栰
+  ==
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
+  ==
 F
   [[Not present]]
 W
@@ -1422,6 +1534,12 @@ A
   ==
   - $伐6
   ==
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
+  ==
 F
   [[Not present]]
 W
@@ -1448,7 +1566,14 @@ U
   U+7B4F
 A
   ==
+  - 栰
   - $橃6
+  ==
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
   ==
 F
   ==
@@ -1484,6 +1609,12 @@ U
 A
   ==
   - 罚 (Mainland simplified)
+  ==
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
   ==
 F
   ==
@@ -1538,6 +1669,12 @@ A
   ==
   - $伐6
   - 阀 (Mainland simplified)
+  ==
+T
+  [[None; fat6 is common]]
+V
+  ==
+  - faat6 (per 《廣韻》房越切)
   ==
 F
   ==
