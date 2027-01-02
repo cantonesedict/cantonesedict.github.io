@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fo
-* %date-modified --> 2026-11-12
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -58,6 +58,10 @@ R
   ⽃ + 5
 U
   U+79D1
+T
+  ==
+  - fo1 (per 《廣韻》苦禾切)
+  ==
 F
   ==
   - (F2.58 科) 科坎科等又科甲
@@ -141,6 +145,10 @@ R
   ⽳ + 8
 U
   U+7AA0
+T
+  ==
+  - fo1 (per 《廣韻》苦禾切)
+  ==
 V
   ==
   - wo1 (per Fan Wan, common)
@@ -198,6 +206,10 @@ A
   ==
   - $科1
   ==
+T
+  ==
+  - fo1 (per 《廣韻》苦禾切)
+  ==
 F
   ==
   - (F2.58 蝌) ::蝌蚪虫名又字[體]也::
@@ -248,6 +260,10 @@ A
   ==
   - $夥2 (for "companion/company" senses)
   - $火2
+  ==
+T
+  ==
+  - fo2 (etymologically same as $火2)
   ==
 V
   ==
@@ -349,9 +365,13 @@ R
   ⼟ + 8
 U
   U+5801
+T
+  ==
+  - fo2 (per 《廣韻》苦果切)
+  ==
 V
   ==
-  - fo3 (alternative per 《廣韻》苦卧切 for "dust-rising" sense)
+  - fo3 (alternative per 《廣韻》苦臥切 for "dust-rising" sense)
   ==
 F
   [[Not present]]
@@ -374,6 +394,10 @@ U
 A
   ==
   - 㚌
+  ==
+T
+  ==
+  - fo2 (per Fan Wan)
   ==
 V
   ==
@@ -407,6 +431,10 @@ U
 A
   ==
   - 灬 (character component on bottom)
+  ==
+T
+  ==
+  - fo2 (per 《廣韻》呼果切)
   ==
 F
   ==
@@ -549,6 +577,10 @@ A
   - $堁2 (for "clod" sense)
   - 颗 (Mainland simplified)
   ==
+T
+  ==
+  - fo2 (per 《廣韻》苦果切)
+  ==
 F
   ==
   - (F2.60 顆) 小頭物也一顆猶一個一粒也
@@ -594,6 +626,10 @@ U
 A
   ==
   - 课 (Mainland simplified)
+  ==
+T
+  ==
+  - fo3 (per 《廣韻》苦臥切)
   ==
 F
   ==
@@ -660,6 +696,10 @@ U
 A
   ==
   - 货 (Mainland simplified)
+  ==
+T
+  ==
+  - fo3 (per 《廣韻》呼臥切)
   ==
 F
   ==
