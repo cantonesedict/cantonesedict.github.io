@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fong
-* %date-modified --> 2026-12-14
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -76,6 +76,10 @@ R
   ⼟ + 4
 U
   U+574A
+T
+  ==
+  - fong1 (per 《廣韻》府良切)
+  ==
 F
   ==
   - (F1.96 坊) ::邑[里]之名::
@@ -128,6 +132,10 @@ U
 A
   ==
   - $荒1
+  ==
+T
+  ==
+  - fong1 (per 《集韻》呼光切 for ⿰忄⿳艹亡巛)
   ==
 F
   ==
@@ -199,6 +207,10 @@ A
   ==
   - $枋1 (for "boats abreast" and "raft" senses)
   - $舫1 (for "boats abreast" and "raft" sense)
+  ==
+T
+  ==
+  - fong1 (per 《廣韻》府良切)
   ==
 F
   ==
@@ -325,6 +337,10 @@ R
   ⽊ + 4
 U
   U+678B
+T
+  ==
+  - fong1 (per 《廣韻》府良切)
+  ==
 F
   ==
   - (F1.96 枋) 木枋門枋
@@ -388,6 +404,10 @@ R
   ⾁ + 3
 U
   U+8093
+T
+  ==
+  - fong1 (per 《廣韻》呼光切)
+  ==
 F
   ==
   - (F1.96 ::[肓]::) ::膏[肓]心之上鬲之下也::
@@ -444,6 +464,10 @@ R
   ⾋ + 4
 U
   U+82B3
+T
+  ==
+  - fong1 (per 《廣韻》敷方切)
+  ==
 F
   ==
   - (F1.96 芳) 芬芳香草
@@ -496,6 +520,10 @@ U
 A
   ==
   - {𮎰=⿱艹㠩}
+  ==
+T
+  ==
+  - fong1 (per 《廣韻》呼光切)
   ==
 F
   ==
@@ -575,6 +603,10 @@ R
   ⾎ + 3
 U
   U+8841
+T
+  ==
+  - fong1 (per 《廣韻》呼光切)
+  ==
 F
   ==
   - (F1.96 慌) 衁也
@@ -613,6 +645,10 @@ A
   - 詤
   - {𧧢=⿰訁巟}
   - 谎 (Mainland simplified)
+  ==
+T
+  ==
+  - fong1 (per 《廣韻》呼光切 for {𧧢=⿰訁巟})
   ==
 V
   ==
@@ -687,6 +723,10 @@ A
   - $倣2
   - $放2
   ==
+T
+  ==
+  - fong2 (per 《廣韻》分网切 for 倣 and 放)
+  ==
 F
   ==
   - (F1.99 倣) 依也效也
@@ -707,7 +747,7 @@ W
         much alike.
     ==
     --
-    [[Alternative form of 彷. See $彷fong2.]]
+    [[Otherwise, an alternative form of 彷. **See $彷fong2 for the canonical entry.**]]
     --
   - [[Page~57 #4: 放(3) _Fong(3)_ (fong3); here corrected to _(2)Fong_ (fong2) and normalised to 仿]]
     ==
@@ -762,9 +802,13 @@ R
   ⼱ + 10
 U
   U+5E4C
+T
+  ==
+  - fong2 (per Williams)
+  ==
 V
   ==
-  - wong5 (per 《廣韻》胡廣切)
+  - fong5 (per 《廣韻》胡廣切)
   ==
 F
   [[Not present]]
@@ -798,6 +842,10 @@ A
   - $仿2
   - 㧍
   - $髣2
+  ==
+T
+  ==
+  - fong2 (per 《廣韻》妃兩切)
   ==
 F
   ==
@@ -847,6 +895,10 @@ A
   - $恍2
   - $況2
   ==
+T
+  ==
+  - fong2 (per 《廣韻》許昉切)
+  ==
 F
   ==
   - (F1.99 怳) ::[惝]怳失意也::
@@ -894,6 +946,10 @@ A
   ==
   - $怳2
   - $慌2 (for "vague/unclear" senses)
+  ==
+T
+  ==
+  - fong2 (per 《集韻》虎晃切)
   ==
 F
   ==
@@ -952,6 +1008,10 @@ U
 A
   ==
   - 荒
+  ==
+T
+  ==
+  - fong2 (per 《廣韻》呼晃切)
   ==
 F
   ==
@@ -1020,6 +1080,10 @@ R
   ⽇ + 4
 U
   U+6609
+T
+  ==
+  - fong2 (per 《廣韻》分网切)
+  ==
 F
   ==
   - (F1.99 ::[昉]::) 始也且初明也
@@ -1105,6 +1169,10 @@ A
   ==
   - 纺 (Mainland simplified)
   ==
+T
+  ==
+  - fong2 (per 《廣韻》妃兩切)
+  ==
 F
   ==
   - (F1.99 紡) 紡績
@@ -1147,6 +1215,10 @@ U
 A
   ==
   - $枋2
+  ==
+T
+  ==
+  - fong2 (per Fan Wan)
   ==
 V
   ==
@@ -1212,9 +1284,13 @@ A
   ==
   - 访 (Mainland simplified)
   ==
+T
+  ==
+  - fong2 (per Kangxi ::[妃]罔切::)
+  ==
 V
   ==
-  - fong3 (per ::《廣韻》敷[亮]切::)
+  - fong3 (per ::《廣韻》敷亮切::)
   ==
 F
   ==
@@ -1243,8 +1319,6 @@ W
   ====
 C
   ==
-  - The reading _(2)fong_ (fong2) is not unattested;
-    Kangxi has ::又《正字通》{𡚱=⿰女巳}罔切芳上聲義同::.
   - Fan Wan entry: Corrected malformed bottom-right component of 謁.
   - Williams' 訪問: Now "interview".
   ==
@@ -1392,6 +1466,10 @@ A
   ==
   - $方3
   ==
+T
+  ==
+  - fong3 (per 《廣韻》甫妄切)
+  ==
 V
   ==
   - fong2 (per Kangxi 分兩切 for "reach" sense)
@@ -1513,6 +1591,10 @@ A
   ==
   - $况3
   ==
+T
+  ==
+  - fong3 (per 《廣韻》許訪切)
+  ==
 F
   ==
   - (F1.100 况) ::矧也又譬擬又[佳]况::
@@ -1584,6 +1666,10 @@ A
   - $况3
   - $況3
   - 贶 (Mainland simplified)
+  ==
+T
+  ==
+  - fong3 (per 《廣韻》許訪切)
   ==
 V
   ==
@@ -1671,6 +1757,8 @@ R
   ⼥ + 4
 U
   U+59A8
+T
+  [[None; fong4 is common]]
 V
   ==
   - fong1 (per 《廣韻》敷方切)
@@ -1717,6 +1805,10 @@ R
   ⼾ + 4
 U
   U+623F
+T
+  ==
+  - fong4 (per 《廣韻》符方切)
+  ==
 V
   ==
   - fong4-2 (vernacular rising-tone noun for "room" sense)
@@ -1811,6 +1903,10 @@ A
   - $坊4
   - 埅
   ==
+T
+  ==
+  - fong4 (per 《廣韻》符方切)
+  ==
 V
   ==
   - fong1 (per 《集韻》分房切 for "match" sense)
@@ -1875,6 +1971,10 @@ A
   ==
   - 鰟
   - 鲂 (Mainland simplified)
+  ==
+T
+  ==
+  - fong4 (per 《廣韻》符方切)
   ==
 F
   ==
