@@ -315,7 +315,12 @@ U
   U+755C
 T
   ==
-  - cuk1 (per ::《廣韻》丑六[...]切::)
+  - cuk1 (per Kangxi 昌六反 for "livestock" sense and Fan Wan for "rear" sense)
+  ==
+V
+  ==
+  - cau3 (per 《廣韻》丑救切 for "livestock" sense)
+  - huk1 (per 《廣韻》許竹切 for "rear" sense)
   ==
 F
   ==
@@ -370,6 +375,8 @@ C
       (又許宥許六丑六三切 and 又丑六許救二切 respectively),
       and it is unclear whether these are intended as cross-references
       or as genuine alternatives for the senses given.
+      Note that no entry for 畜 is present under 丑六切 _ch(')uk(7)_ (cuk1),
+      so this question cannot be settled.
     - Kangxi has a hodgepodge:
       ++
       1. 丑六切 _ch(')uk(7)_ (cuk1) for "rearing-field" (田畜也),
