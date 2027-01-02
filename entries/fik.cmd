@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> fik
-* %date-modified --> 2026-12-26
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> "2023, 2025--"
 
 %%%
@@ -63,6 +63,8 @@ U
 H
   May appear as either ⿰口卉 (+5 assumed here) or ⿰口𠦄 (+6),
   depending on the font.
+T
+  [[Not applicable]]
 F
   [[Not present]]
 W
@@ -113,6 +115,8 @@ R
   ⼿ + 8
 U
   U+639D
+T
+  [[Not applicable]]
 V
   ==
   - fak6 (alternative)
