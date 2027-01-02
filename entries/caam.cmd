@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> caam
-* %date-modified --> 2026-12-30
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -743,7 +743,7 @@ W
   ====
 C
   ==
-  - Strictly, the pre-merger reading should be _(4)ch(')(a/)m_ per 《廣韻》鋤銜切.
+  - Strictly, the pre-merger reading should be _(4)ch(')(a/)m_ per 《集韻》鋤銜切.
   ==
 S
   ==

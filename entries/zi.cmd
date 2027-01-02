@@ -5,7 +5,7 @@ OrdinaryDictionaryReplacement: #.properties-override
 - queue_position: AFTER #.boilerplate.properties-override
 - apply_mode: SEQUENTIAL
 * %title --> zi
-* %date-modified --> 2027-01-01
+* %date-modified --> 2027-01-02
 * %copyright-prior-years --> 2023--
 
 %%%
@@ -5716,10 +5716,10 @@ C
     ::B1.w127b1002 (:直之切:) (:治:) 水名出東萊(:亦理也:)::
     """"
     """"
-    ::B4.w408a0405 (:直利切:) (:治:) (:治理也又直之切:)::
+    ::B4.w408a0405 (:直利切:) (:治:) (:理也又直之切:)::
     """"
     """"
-    ::B4.w409b0706 (:直吏切:) (:治:) (:治理也又丈之切:)::
+    ::B4.w409b0706 (:直吏切:) (:治:) (:理也又丈之切:)::
     """"
     Nevertheless, the distinction in reading between the verb "govern"
     and the adjective "governed" is not made up.
